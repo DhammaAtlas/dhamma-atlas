@@ -1,0 +1,61 @@
+name: Static migration reader tests
+on:
+  push:
+    branches: [migration/verify-20261222]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --prefix "$RUNNER_TEMP" --ignore-scripts playwright-core@1.56.1
+      - name: Test desktop and mobile with local resources only
+        run: |
+          set -eu
+          python3 -m http.server 4100 --bind 127.0.0.1 >/dev/null 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          cat > "$RUNNER_TEMP/test.cjs" <<'JS'
+          const {chromium}=require('playwright-core'),assert=require('node:assert/strict'),fs=require('fs')
+          ;(async()=>{
+            const b=await chromium.launch({channel:'chrome',headless:true})
+            try {
+              const atlas=fs.existsSync('index.html')
+              for(const width of [390,1440]){
+                const p=await b.newPage({viewport:{width,height:850}})
+                let errors=[]
+                p.on('pageerror',e=>errors.push(e.message))
+                await p.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:4100/')?r.continue():r.abort())
+                const res=await p.goto('http://127.0.0.1:4100/'+(atlas?'index.html':'Waharaka-study.html'))
+                assert.equal(res.status(),200)
+                if(atlas){
+                  await p.waitForSelector('#sky',{timeout:6000})
+                  await p.getByRole('button',{name:'Topics',exact:true}).click({timeout:5000})
+                  assert.match(await p.locator('#panel').innerText(),/All topics/i)
+                  await p.evaluate(()=>{for(let i=0;i<82;i++){selectNode(i);if(!document.querySelector('#panel').innerText.includes(N[i].si))throw Error('Missing concept '+i)};chapters();path();home();read(13)})
+                  assert(await p.locator('#reader').isVisible())
+                  await p.evaluate(()=>read(395))
+                  assert.equal(await p.evaluate(()=>pg),395)
+                }else{
+                  assert.equal(await p.locator('section').count(),16)
+                  await p.locator('a[href="#p2"]').first().click({timeout:5000})
+                  assert(p.url().endsWith('#p2'))
+                  assert(await p.locator('#p2').isVisible())
+                  assert(await p.evaluate(()=>Array.from(document.querySelectorAll('a[href^="#"]')).every(a=>document.getElementById(a.hash.slice(1)))))
+                }
+                assert.deepEqual(errors,[])
+                console.log('Passed reader checks at',width)
+                await p.close()
+              }
+            } finally {await b.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1})
+          JS
+          node "$RUNNER_TEMP/test.cjs"
