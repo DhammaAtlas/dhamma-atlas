@@ -10,8 +10,8 @@
 
 | Path | Purpose |
 | --- | --- |
-| `index.html`, `styles.css`, `portal.js` | Zero-dependency, bilingual (English / සිංහල), Day/Night public landing portal linking Tipiṭaka Cosmos, Jātaka Cosmos, Tipiṭaka Release Assets, and the public read-only MCP endpoint. |
-| `stats.json`, `scripts/sync-stats.mjs` | Automatically synced verified release counts pulled from `tipitaka-knowledge-graph` and `jataka-knowledge-graph` via `.github/workflows/sync-stats.yml`. |
+| `index.html`, `styles.css`, `portal.js` | Zero-dependency, bilingual (English / සිංහල), Day/Night public landing portal with lazy-loaded Universal Search across Tipiṭaka concepts and Jātaka stories, linking all public explorers and the read-only MCP endpoint. |
+| `stats.json`, `search-index.json`, `scripts/` | Automatically synced verified release counts and compact 753-entry quote-free universal search index refreshed daily via `.github/workflows/sync-stats.yml`. |
 | `legacy-reader/index.html` | Preserved verbatim archive of the original December 2026 single-file Sinhala book reader and 82-concept rotatable map, kept accessible at `/legacy-reader/`. |
 | `firebase.json`, `.firebaserc` | Multi-site Firebase Hosting config targeting `dhamma-atlas-nibbana.web.app`. |
 

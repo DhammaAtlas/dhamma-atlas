@@ -3,10 +3,28 @@
     en: {
       skip: "Skip to explorers",
       brandSub: "ධම්ම ඇට්ලස් · Open Buddhist Knowledge",
+      navSearch: "Search",
       navExplorers: "Explorers",
       navEcosystem: "Data & MCP",
       navPrinciples: "Principles",
       navGithub: "GitHub ↗",
+      searchEyebrow: "Universal Discovery · 753 Indexed Entries",
+      searchTitle: "Search Across Tipiṭaka & Jātaka",
+      searchSub:
+        "Jump directly to any canonical Tipiṭaka concept or Sinhala Jātaka catalogue entry in English, සිංහල, or Pāli.",
+      searchPlaceholder: "Search Nibbāna, තණ්හා, sati, JA28, Vessantara, 001…",
+      scopeAll: "All (753)",
+      scopeConcepts: "Tipiṭaka Concepts (203)",
+      scopeJatakas: "Jātaka Catalogue (550)",
+      scopeVerified: "Verified Readers (30)",
+      tryLabel: "Try:",
+      searchLoading: "Loading index…",
+      searchError: "Unable to load search index right now.",
+      searchNoMatch:
+        "No match in the 203 indexed canonical concepts or 550 Sinhala Jātaka catalogue entries. Absence here does not imply absence from Buddhist texts.",
+      badgeTipitaka: "Tipiṭaka Cosmos ↗",
+      badgeJatakaVerified: "Jātaka Cosmos · Verified ↗",
+      badgeJatakaQueued: "Jātaka Catalogue · Queued ↗",
       themeDay: "Parchment",
       themeNight: "Celestial",
       heroEyebrow: "Evidence-First Digital Humanities",
@@ -76,10 +94,28 @@
     si: {
       skip: "ගවේෂණ යෙදුම් වෙත යන්න",
       brandSub: "DhammaAtlas · විවෘත බෞද්ධ දැනුම් සිතියම",
+      navSearch: "සොයන්න",
       navExplorers: "ගවේෂණ යෙදුම්",
       navEcosystem: "දත්ත සහ MCP",
       navPrinciples: "මූලධර්ම",
       navGithub: "GitHub ↗",
+      searchEyebrow: "සමස්ත ගවේෂණය · ඇතුළත් කිරීම් 753",
+      searchTitle: "ත්‍රිපිටකය සහ ජාතක කතා තුළ සොයන්න",
+      searchSub:
+        "ඉංග්‍රීසි, සිංහල හෝ පාලි භාෂාවෙන් ඕනෑම ත්‍රිපිටක සංකල්පයක් හෝ ජාතක කතාවක් වෙත සෘජුව පිවිසෙන්න.",
+      searchPlaceholder: "Nibbāna, තණ්හා, සති, JA28, වෙස්සන්තර, 001 සොයන්න…",
+      scopeAll: "සියල්ල (753)",
+      scopeConcepts: "ත්‍රිපිටක සංකල්ප (203)",
+      scopeJatakas: "ජාතක නාමාවලිය (550)",
+      scopeVerified: "සත්‍යාපිත පාඨක (30)",
+      tryLabel: "උදාහරණ:",
+      searchLoading: "සූචිය පූරණය වෙමින් පවතී…",
+      searchError: "සෙවුම් සූචිය පූරණය කිරීමට නොහැකි විය.",
+      searchNoMatch:
+        "සුචිගත සංකල්ප 203 සහ ජාතක නාමාවලිය 550 තුළ ගැළපීමක් හමු නොවීය.",
+      badgeTipitaka: "ත්‍රිපිටක කොස්මෝස් ↗",
+      badgeJatakaVerified: "ජාතක කොස්මෝස් · සත්‍යාපිතයි ↗",
+      badgeJatakaQueued: "ජාතක නාමාවලිය · පොරොත්තු ↗",
       themeDay: "පුස්කොළ තේමාව",
       themeNight: "අඳුරු තේමාව",
       heroEyebrow: "මූලාශ්‍ර-මූලික ඩිජිටල් මානව ශාස්ත්‍ර",
@@ -291,6 +327,225 @@
         const sel = window.getSelection();
         sel.removeAllRanges();
         sel.addRange(range);
+      }
+    });
+  }
+
+  // Universal Search (lazy-loaded on first focus, keystroke, or chip click)
+  const searchInput = document.getElementById("universal-search");
+  const searchClear = document.getElementById("search-clear");
+  const searchStatus = document.getElementById("search-status");
+  const searchResults = document.getElementById("search-results");
+  const scopeButtons = Array.from(document.querySelectorAll("[data-scope]"));
+  const tryButtons = Array.from(document.querySelectorAll("[data-try]"));
+
+  let searchIndex = null;
+  let searchLoading = null;
+  let activeScope = "all";
+
+  function fold(text) {
+    return String(text || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase();
+  }
+
+  function escapeHtml(text) {
+    return String(text || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function ensureSearchIndex() {
+    if (searchIndex) return Promise.resolve(searchIndex);
+    if (searchLoading) return searchLoading;
+    searchStatus.textContent = I18N[currentLang].searchLoading;
+    searchLoading = fetch("./search-index.json", { cache: "no-cache" })
+      .then((res) => {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then((data) => {
+        searchIndex = data;
+        return data;
+      })
+      .catch(() => {
+        searchLoading = null;
+        searchStatus.textContent = I18N[currentLang].searchError;
+        return null;
+      });
+    return searchLoading;
+  }
+
+  function rankUniversal(index, query, scope) {
+    const q = query.trim();
+    const qLower = q.normalize("NFC").toLowerCase();
+    const qFold = fold(q);
+    const numQ = /^\d+$/.test(q) ? Number(q) : null;
+    const hits = [];
+
+    if (scope === "all" || scope === "concepts") {
+      for (const c of index.concepts || []) {
+        let score = 0;
+        if (!q) continue;
+        const fields = [c.id, c.en, c.si, c.pi, ...(c.al || [])];
+        for (const f of fields) {
+          const fl = String(f).normalize("NFC").toLowerCase();
+          const ff = fold(f);
+          if (fl === qLower || ff === qFold) score = Math.max(score, 100);
+          else if (fl.startsWith(qLower) || ff.startsWith(qFold)) score = Math.max(score, 65);
+          else if (fl.includes(qLower) || ff.includes(qFold)) score = Math.max(score, 35);
+        }
+        if (score > 0) hits.push({ kind: "concept", score, item: c });
+      }
+    }
+
+    if (scope === "all" || scope === "jatakas" || scope === "verified") {
+      for (const j of index.jatakas || []) {
+        if (scope === "verified" && !j.id) continue;
+        let score = q ? 0 : scope === "verified" ? 40 : 0;
+        if (q) {
+          if (numQ !== null && j.n === numQ) score = 100;
+          if (j.id && j.id.toLowerCase() === qLower) score = 100;
+          const fields = [j.id || "", j.en, j.si, j.pi, ...(j.th || [])];
+          for (const f of fields) {
+            if (!f) continue;
+            const fl = String(f).normalize("NFC").toLowerCase();
+            const ff = fold(f);
+            if (fl === qLower || ff === qFold) score = Math.max(score, 95);
+            else if (fl.startsWith(qLower) || ff.startsWith(qFold)) score = Math.max(score, 60);
+            else if (fl.includes(qLower) || ff.includes(qFold)) score = Math.max(score, 30);
+          }
+        }
+        if (score > 0) {
+          hits.push({ kind: j.id ? "jataka_verified" : "jataka_queued", score: score + (j.id ? 5 : 0), item: j });
+        }
+      }
+    }
+
+    hits.sort((a, b) => b.score - a.score);
+    return hits;
+  }
+
+  async function runSearch() {
+    if (!searchInput) return;
+    const q = searchInput.value.trim();
+    searchClear.hidden = !q;
+
+    if (!q && activeScope !== "verified") {
+      searchResults.hidden = true;
+      searchResults.innerHTML = "";
+      searchStatus.textContent = "";
+      return;
+    }
+
+    const index = await ensureSearchIndex();
+    if (!index) return;
+
+    const hits = rankUniversal(index, q, activeScope);
+    const dict = I18N[currentLang];
+    const si = currentLang === "si";
+
+    if (!hits.length) {
+      searchResults.hidden = true;
+      searchResults.innerHTML = "";
+      searchStatus.textContent = dict.searchNoMatch;
+      return;
+    }
+
+    const shown = hits.slice(0, 12);
+    searchStatus.textContent = si
+      ? `ගැළපීම් ${hits.length}න් ${shown.length}ක් පෙන්වයි`
+      : `Showing ${shown.length} of ${hits.length} matches`;
+
+    searchResults.innerHTML = shown
+      .map((h) => {
+        if (h.kind === "concept") {
+          const c = h.item;
+          const href = `https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${si ? "si" : "en"}`;
+          const mainTitle = si ? c.si : c.en;
+          const subTitle = si ? `${c.pi} · ${c.en}` : `${c.pi} · ${c.si}`;
+          const aliasLine = c.al && c.al.length ? c.al.slice(0, 3).join(", ") : c.id;
+          return `<a class="result-card" href="${href}" target="_blank" rel="noopener noreferrer">
+            <div class="result-top"><span class="result-badge result-badge-verified">${escapeHtml(dict.badgeTipitaka)}</span><span>${escapeHtml(c.id)}</span></div>
+            <div class="result-title">${escapeHtml(mainTitle)}</div>
+            <div class="result-sub">${escapeHtml(subTitle)}</div>
+            <div class="result-meta">${escapeHtml(aliasLine)}</div>
+          </a>`;
+        }
+        const j = h.item;
+        const numLabel = "#" + String(j.n).padStart(3, "0");
+        if (h.kind === "jataka_verified") {
+          const href = `https://dhamma-atlas-jataka.web.app/?story=${encodeURIComponent(j.id)}&lang=${si ? "si" : "en"}`;
+          const mainTitle = si ? j.si : j.en;
+          const subTitle = si ? `${j.pi} · ${j.en}` : `${j.si} · ${j.pi}`;
+          const meta = `${j.id.toUpperCase()} · ${numLabel}${j.th && j.th.length ? " · " + j.th.slice(0, 2).join(", ") : ""}`;
+          return `<a class="result-card" href="${href}" target="_blank" rel="noopener noreferrer">
+            <div class="result-top"><span class="result-badge result-badge-verified">${escapeHtml(dict.badgeJatakaVerified)}</span><span>${escapeHtml(j.id.toUpperCase())}</span></div>
+            <div class="result-title">${escapeHtml(mainTitle)}</div>
+            <div class="result-sub">${escapeHtml(subTitle)}</div>
+            <div class="result-meta">${escapeHtml(meta)}</div>
+          </a>`;
+        }
+        const href = "https://dhamma-atlas-jataka.web.app/#library";
+        const mainTitle = si && j.si ? j.si : j.en || j.si;
+        const subTitle = si ? j.en : j.si;
+        return `<a class="result-card" href="${href}" target="_blank" rel="noopener noreferrer">
+          <div class="result-top"><span class="result-badge result-badge-queued">${escapeHtml(dict.badgeJatakaQueued)}</span><span>${escapeHtml(numLabel)}</span></div>
+          <div class="result-title">${escapeHtml(mainTitle)}</div>
+          ${subTitle ? `<div class="result-sub">${escapeHtml(subTitle)}</div>` : ""}
+          <div class="result-meta">${si ? "සිංහල නාමාවලි අංකය " : "Sinhala Catalogue "}${escapeHtml(numLabel)}</div>
+        </a>`;
+      })
+      .join("");
+    searchResults.hidden = false;
+  }
+
+  if (searchInput) {
+    searchInput.placeholder = I18N[currentLang].searchPlaceholder;
+    searchInput.addEventListener("focus", () => { ensureSearchIndex(); });
+    searchInput.addEventListener("input", () => { runSearch(); });
+    searchInput.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        searchInput.value = "";
+        runSearch();
+      }
+    });
+    searchClear.addEventListener("click", () => {
+      searchInput.value = "";
+      searchInput.focus();
+      runSearch();
+    });
+    scopeButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeScope = btn.dataset.scope;
+        scopeButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.scope === activeScope)));
+        runSearch();
+      });
+    });
+    tryButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        searchInput.value = btn.dataset.try;
+        searchInput.focus();
+        runSearch();
+      });
+    });
+    langButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        searchInput.placeholder = I18N[currentLang].searchPlaceholder;
+        if (searchInput.value.trim() || activeScope === "verified") runSearch();
+      });
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey) {
+        const tag = document.activeElement?.tagName;
+        if (tag !== "INPUT" && tag !== "TEXTAREA" && tag !== "SELECT") {
+          e.preventDefault();
+          searchInput.focus();
+          searchInput.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
       }
     });
   }
