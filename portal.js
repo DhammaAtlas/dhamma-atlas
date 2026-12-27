@@ -14,13 +14,13 @@
       ctaVerify: "Verify a Quote →",
       ctaDaily: "Daily Study →",
       devPortalBtn: "Developers & URNs →",
-      searchEyebrow: "Universal Discovery · 777 Indexed Entries",
+      searchEyebrow: "Universal Discovery · 788 Indexed Entries",
       searchTitle: "Search Across Tipiṭaka, Jātaka & Historical Sites",
       searchSub:
-        "Jump directly to any canonical Tipiṭaka concept, Sinhala Jātaka catalogue entry, or South Asian historical site in English, සිංහල, or Pāli.",
-      searchPlaceholder: "Search Nibbāna, තණ්හා, JA28, Vessantara, Uruvelā, Anurādhapura…",
-      scopeAll: "All (777)",
-      scopeConcepts: "Tipiṭaka Concepts (203)",
+        "Jump directly to any canonical Tipiṭaka concept, Sinhala Jātaka catalogue entry, Pāli sutta reference (e.g. MN10, DN16), or South Asian historical site.",
+      searchPlaceholder: "Search Nibbāna, තණ්හා, JA28, MN10, Uruvelā, Anurādhapura…",
+      scopeAll: "All (788)",
+      scopeConcepts: "Tipiṭaka Concepts (214)",
       scopeJatakas: "Jātaka Catalogue (550)",
       scopeVerified: "Verified Readers (30)",
       scopePlaces: "Historical Sites (24)",
@@ -28,8 +28,9 @@
       searchLoading: "Loading index…",
       searchError: "Unable to load search index right now.",
       searchNoMatch:
-        "No match in the 203 canonical concepts, 550 Jātaka catalogue entries, or 24 historical sites. Absence here does not imply absence from Buddhist texts.",
+        "No match in the indexed canonical concepts, Jātaka catalogue entries, or historical sites. Absence here does not imply absence from Buddhist texts.",
       badgeTipitaka: "Tipiṭaka Cosmos ↗",
+      badgeSuttaRef: "Pāli Sutta Quick-Jump ↗",
       badgeJatakaVerified: "Jātaka Cosmos · Verified ↗",
       badgeJatakaQueued: "Jātaka Catalogue · Queued ↗",
       badgeHistorical: "Historical Atlas ↗",
@@ -56,9 +57,9 @@
       expTitle: "Interactive Knowledge Explorers",
       expNote:
         "Every public app pairs interactive 3D/2D exploration with source-pinned primary receipts and explicit coverage boundaries.",
-      tipitakaBadge: "Canonical Graph · v151",
+      tipitakaBadge: "Canonical Graph · v153",
       tipitakaDesc:
-        "A citation-first 3D Galaxy Cosmos and accessible 2D constellation connecting selected Buddha Jayanthi Tipiṭaka books, 203 canonical concepts, directed doctrinal claims, and bilingual Tipitaka.lk source receipts.",
+        "A citation-first 3D Galaxy Cosmos and accessible 2D constellation connecting selected Buddha Jayanthi Tipiṭaka books, 214 canonical concepts, directed doctrinal claims, and bilingual Tipitaka.lk source receipts.",
       mLinks: "verified links",
       mClaims: "semantic claim receipts",
       mHubs: "cross-text hubs",
@@ -119,13 +120,13 @@
       ctaVerify: "පාඨයක් පරීක්ෂා කරන්න →",
       ctaDaily: "දෛනික අධ්‍යයනය →",
       devPortalBtn: "සංවර්ධක ද්වාරය →",
-      searchEyebrow: "සමස්ත ගවේෂණය · ඇතුළත් කිරීම් 777",
+      searchEyebrow: "සමස්ත ගවේෂණය · ඇතුළත් කිරීම් 788",
       searchTitle: "ත්‍රිපිටකය, ජාතක සහ ඓතිහාසික ස්ථාන සොයන්න",
       searchSub:
-        "ඉංග්‍රීසි, සිංහල හෝ පාලි භාෂාවෙන් ඕනෑම ත්‍රිපිටක සංකල්පයක්, ජාතක කතාවක් හෝ ඓතිහාසික ස්ථානයක් වෙත සෘජුව පිවිසෙන්න.",
-      searchPlaceholder: "Nibbāna, තණ්හා, JA28, වෙස්සන්තර, උරුවෙලා, අනුරාධපුර සොයන්න…",
-      scopeAll: "සියල්ල (777)",
-      scopeConcepts: "ත්‍රිපිටක සංකල්ප (203)",
+        "ඉංග්‍රීසි, සිංහල හෝ පාලි භාෂාවෙන් ඕනෑම ත්‍රිපිටක සංකල්පයක්, ජාතක කතාවක්, සූත්‍ර යොමුවක් (උදා: MN10, DN16) හෝ ඓතිහාසික ස්ථානයක් වෙත සෘජුව පිවිසෙන්න.",
+      searchPlaceholder: "Nibbāna, තණ්හා, JA28, MN10, උරුවෙලා, අනුරාධපුර සොයන්න…",
+      scopeAll: "සියල්ල (788)",
+      scopeConcepts: "ත්‍රිපිටක සංකල්ප (214)",
       scopeJatakas: "ජාතක නාමාවලිය (550)",
       scopeVerified: "සත්‍යාපිත පාඨක (30)",
       scopePlaces: "ඓතිහාසික ස්ථාන (24)",
@@ -133,8 +134,9 @@
       searchLoading: "සූචිය පූරණය වෙමින් පවතී…",
       searchError: "සෙවුම් සූචිය පූරණය කිරීමට නොහැකි විය.",
       searchNoMatch:
-        "සුචිගත සංකල්ප 203, ජාතක නාමාවලිය 550 සහ ඓතිහාසික ස්ථාන 24 තුළ ගැළපීමක් හමු නොවීය.",
+        "සුචිගත සංකල්ප, ජාතක නාමාවලිය සහ ඓතිහාසික ස්ථාන තුළ ගැළපීමක් හමු නොවීය.",
       badgeTipitaka: "ත්‍රිපිටක කොස්මෝස් ↗",
+      badgeSuttaRef: "පාලි සූත්‍ර සෘජු යොමුව ↗",
       badgeJatakaVerified: "ජාතක කොස්මෝස් · සත්‍යාපිතයි ↗",
       badgeJatakaQueued: "ජාතක නාමාවලිය · පොරොත්තු ↗",
       badgeHistorical: "ඓතිහාසික සිතියම ↗",
@@ -161,9 +163,9 @@
       expTitle: "අන්තර්ක්‍රියාකාරී දැනුම් ගවේෂකයෝ",
       expNote:
         "සෑම පොදු යෙදුමක්ම 3D/2D ගවේෂණය සමඟ නිශ්චිත මූලාශ්‍ර යොමු සහ පැහැදිලි ආවරණ සීමා දක්වයි.",
-      tipitakaBadge: "ත්‍රිපිටක සිතියම · v151",
+      tipitakaBadge: "ත්‍රිපිටක සිතියම · v153",
       tipitakaDesc:
-        "බුද්ධ ජයන්ති ත්‍රිපිටක ග්‍රන්ථ, සම්මත ධර්ම සංකල්ප 203ක්, දිශානුගත අර්ථ සම්බන්ධතා සහ Tipitaka.lk ද්විභාෂා මූලාශ්‍ර යොමු සම්බන්ධ කරන 3D/2D දැනුම් සිතියම.",
+        "බුද්ධ ජයන්ති ත්‍රිපිටක ග්‍රන්ථ, සම්මත ධර්ම සංකල්ප 214ක්, දිශානුගත අර්ථ සම්බන්ධතා සහ Tipitaka.lk ද්විභාෂා මූලාශ්‍ර යොමු සම්බන්ධ කරන 3D/2D දැනුම් සිතියම.",
       mLinks: "සත්‍යාපිත සම්බන්ධතා",
       mClaims: "අර්ථ සම්බන්ධතා",
       mHubs: "ග්‍රන්ථ-අතර කේන්ද්‍ර",
@@ -228,11 +230,43 @@
 
   const fmt = (n) => (Number.isFinite(n) ? n.toLocaleString("en-GB") : String(n));
 
+  function syncDynamicSearchCounts(counts) {
+    if (!counts) return;
+    const c = counts.concepts || 0;
+    const j = counts.jatakas || 0;
+    const vj = counts.verified_jatakas || 0;
+    const p = counts.places || 0;
+    const total = c + j + p;
+    if (!total) return;
+
+    I18N.en.searchEyebrow = `Universal Discovery · ${fmt(total)} Indexed Entries`;
+    I18N.en.scopeAll = `All (${fmt(total)})`;
+    I18N.en.scopeConcepts = `Tipiṭaka Concepts (${fmt(c)})`;
+    I18N.en.scopeJatakas = `Jātaka Catalogue (${fmt(j)})`;
+    I18N.en.scopeVerified = `Verified Readers (${fmt(vj)})`;
+    I18N.en.scopePlaces = `Historical Sites (${fmt(p)})`;
+
+    I18N.si.searchEyebrow = `සමස්ත ගවේෂණය · ඇතුළත් කිරීම් ${fmt(total)}`;
+    I18N.si.scopeAll = `සියල්ල (${fmt(total)})`;
+    I18N.si.scopeConcepts = `ත්‍රිපිටක සංකල්ප (${fmt(c)})`;
+    I18N.si.scopeJatakas = `ජාතක නාමාවලිය (${fmt(j)})`;
+    I18N.si.scopeVerified = `සත්‍යාපිත පාඨක (${fmt(vj)})`;
+    I18N.si.scopePlaces = `ඓතිහාසික ස්ථාන (${fmt(p)})`;
+
+    const dict = I18N[currentLang];
+    ["searchEyebrow", "scopeAll", "scopeConcepts", "scopeJatakas", "scopeVerified", "scopePlaces"].forEach((key) => {
+      document.querySelectorAll(`[data-i18n="${key}"]`).forEach((el) => {
+        if (dict[key]) el.textContent = dict[key];
+      });
+    });
+  }
+
   function applyStats(stats) {
     if (!stats) return;
     liveStats = stats;
     const tip = stats.tipitaka || {};
     const jat = stats.jataka || {};
+    const hist = stats.historical_atlas || {};
     const lookup = {
       "tipitaka.canonical_books": tip.canonical_books,
       "tipitaka.exact_receipts": tip.exact_receipts,
@@ -242,6 +276,8 @@
       "jataka.catalogue_titles": jat.catalogue_titles,
       "jataka.verified_stories": jat.verified_stories,
       "jataka.complete_english_readers": jat.complete_english_readers,
+      "historical_atlas.total_places": hist.total_places,
+      "historical_atlas.transmission_stops": hist.transmission_stops,
     };
     document.querySelectorAll("[data-stat]").forEach((el) => {
       const val = lookup[el.getAttribute("data-stat")];
@@ -259,12 +295,28 @@
       I18N.en.tipitakaBadge = `Canonical Graph · ${tip.release}`;
       I18N.si.tipitakaBadge = `ත්‍රිපිටක සිතියම · ${tip.release}`;
     }
+    if (tip.canonical_concepts) {
+      I18N.en.tipitakaDesc =
+        `A citation-first 3D Galaxy Cosmos and accessible 2D constellation connecting selected Buddha Jayanthi Tipiṭaka books, ${fmt(tip.canonical_concepts)} canonical concepts, directed doctrinal claims, and bilingual Tipitaka.lk source receipts.`;
+      I18N.si.tipitakaDesc =
+        `බුද්ධ ජයන්ති ත්‍රිපිටක ග්‍රන්ථ, සම්මත ධර්ම සංකල්ප ${fmt(tip.canonical_concepts)}ක්, දිශානුගත අර්ථ සම්බන්ධතා සහ Tipitaka.lk ද්විභාෂා මූලාශ්‍ර යොමු සම්බන්ධ කරන 3D/2D දැනුම් සිතියම.`;
+    }
     if (jat.release) {
       I18N.en.jatakaBadge = `Narrative & Reader · ${jat.release}`;
       I18N.si.jatakaBadge = `ජාතක පාඨකය · ${jat.release}`;
     }
+    if (hist.release) {
+      I18N.en.historicalBadge = `Historical Gazetteer · ${hist.release.replace(/\.0$/, "")}`;
+      I18N.si.historicalBadge = `ඓතිහාසික ගැසටියරය · ${hist.release.replace(/\.0$/, "")}`;
+    }
+    syncDynamicSearchCounts({
+      concepts: tip.canonical_concepts || 214,
+      jatakas: jat.catalogue_titles || 550,
+      verified_jatakas: jat.verified_stories || 30,
+      places: hist.total_places || 24,
+    });
     const dict = I18N[currentLang];
-    ["statShards", "statVerified", "tipitakaBadge", "jatakaBadge"].forEach((key) => {
+    ["statShards", "statVerified", "tipitakaBadge", "tipitakaDesc", "jatakaBadge", "historicalBadge"].forEach((key) => {
       document.querySelectorAll(`[data-i18n="${key}"]`).forEach((el) => {
         if (dict[key]) el.textContent = dict[key];
       });
@@ -397,6 +449,7 @@
       })
       .then((data) => {
         searchIndex = data;
+        if (data?.counts) syncDynamicSearchCounts(data.counts);
         return data;
       })
       .catch(() => {
@@ -429,6 +482,64 @@
     shamatha: "calm_meditation",
   };
 
+  const DHP_VAGGAS = [
+    [1, 20], [21, 32], [33, 43], [44, 59], [60, 75], [76, 89], [90, 99],
+    [100, 115], [116, 128], [129, 145], [146, 156], [157, 166], [167, 178],
+    [179, 196], [197, 208], [209, 220], [221, 234], [235, 255], [256, 272],
+    [273, 289], [290, 305], [306, 319], [320, 333], [334, 359], [360, 382], [383, 423],
+  ];
+
+  function parsePaliSuttaRef(raw) {
+    const cleaned = String(raw || "").trim().replace(/^dhamma:tipitaka\//i, "");
+    const m = cleaned.match(/^(dn|mn|sn|an|ud|snp|iti|kp|dhp|thag|thig)\s*(\d+)(?:\.(\d+))?$/i);
+    if (!m) return null;
+    const prefix = m[1].toLowerCase();
+    const a = Number(m[2]);
+    const b = m[3] ? Number(m[3]) : null;
+
+    if (prefix === "dn" && a >= 1 && a <= 34 && !b) {
+      return { uid: `dn${a}`, scSlug: `dn${a}`, labelEn: `Dīgha Nikāya ${a}`, labelSi: `දීඝ නිකාය ${a}` };
+    }
+    if (prefix === "mn" && a >= 1 && a <= 152 && !b) {
+      return { uid: `mn${a}`, scSlug: `mn${a}`, labelEn: `Majjhima Nikāya ${a}`, labelSi: `මජ්ඣිම නිකාය ${a}` };
+    }
+    if (prefix === "sn" && a >= 1 && a <= 56 && b && b <= 999) {
+      return { uid: `sn${a}.${b}`, scSlug: `sn${a}.${b}`, labelEn: `Saṃyutta Nikāya ${a}.${b}`, labelSi: `සංයුත්ත නිකාය ${a}.${b}` };
+    }
+    if (prefix === "an" && a >= 1 && a <= 11 && b && b <= 999) {
+      return { uid: `an${a}.${b}`, scSlug: `an${a}.${b}`, labelEn: `Aṅguttara Nikāya ${a}.${b}`, labelSi: `අංගුත්තර නිකාය ${a}.${b}` };
+    }
+    if (prefix === "ud" && a >= 1 && a <= 8 && b && b <= 10) {
+      return { uid: `ud${a}.${b}`, scSlug: `ud${a}.${b}`, labelEn: `Udāna ${a}.${b}`, labelSi: `උදාන පාළි ${a}.${b}` };
+    }
+    if (prefix === "snp" && a >= 1 && a <= 5 && b && b <= 30) {
+      return { uid: `snp${a}.${b}`, scSlug: `snp${a}.${b}`, labelEn: `Sutta Nipāta ${a}.${b}`, labelSi: `සුත්ත නිපාතය ${a}.${b}` };
+    }
+    if (prefix === "iti" && a >= 1 && a <= 112 && !b) {
+      return { uid: `iti${a}`, scSlug: `iti${a}`, labelEn: `Itivuttaka ${a}`, labelSi: `ඉතිවුත්තකය ${a}` };
+    }
+    if (prefix === "kp" && a >= 1 && a <= 9 && !b) {
+      return { uid: `kp${a}`, scSlug: `kp${a}`, labelEn: `Khuddakapāṭha ${a}`, labelSi: `ඛුද්දකපාඨය ${a}` };
+    }
+    if (prefix === "thag" && a >= 1 && a <= 21 && b && b <= 120) {
+      return { uid: `thag${a}.${b}`, scSlug: `thag${a}.${b}`, labelEn: `Theragāthā ${a}.${b}`, labelSi: `ථෙරගාථා ${a}.${b}` };
+    }
+    if (prefix === "thig" && a >= 1 && a <= 16 && b && b <= 50) {
+      return { uid: `thig${a}.${b}`, scSlug: `thig${a}.${b}`, labelEn: `Therīgāthā ${a}.${b}`, labelSi: `ථෙරීගාථා ${a}.${b}` };
+    }
+    if (prefix === "dhp" && a >= 1 && a <= 423 && !b) {
+      const vagga = DHP_VAGGAS.find(([lo, hi]) => a >= lo && a <= hi);
+      if (!vagga) return null;
+      return {
+        uid: `dhp${a}`,
+        scSlug: `dhp${vagga[0]}-${vagga[1]}`,
+        labelEn: `Dhammapada Verse ${a} (vv. ${vagga[0]}–${vagga[1]})`,
+        labelSi: `ධම්මපදය ගාථා ${a} (${vagga[0]}–${vagga[1]})`,
+      };
+    }
+    return null;
+  }
+
   function rankUniversal(index, query, scope) {
     const q = query.trim();
     const qLower = q.normalize("NFC").toLowerCase();
@@ -436,6 +547,11 @@
     const qFold = PHONETIC_SYNONYMS[qFoldRaw] || qFoldRaw;
     const numQ = /^\d+$/.test(q) ? Number(q) : null;
     const hits = [];
+
+    const suttaRef = q ? parsePaliSuttaRef(q) : null;
+    if (suttaRef && (scope === "all" || scope === "concepts")) {
+      hits.push({ kind: "sutta_ref", score: 120, item: suttaRef });
+    }
 
     if (scope === "all" || scope === "concepts") {
       for (const c of index.concepts || []) {
@@ -531,6 +647,22 @@
 
     searchResults.innerHTML = shown
       .map((h) => {
+        if (h.kind === "sutta_ref") {
+          const s = h.item;
+          const scUrl = `https://suttacentral.net/${encodeURIComponent(s.scSlug)}`;
+          const mainTitle = si ? s.labelSi : s.labelEn;
+          const subTitle = si
+            ? `SuttaCentral (පාලි / ඉංග්‍රීසි / සිංහල) · Tipitaka.lk (බුද්ධ ජයන්ති)`
+            : `Direct verified primary-text jump · SuttaCentral & Tipitaka.lk`;
+          return `<div class="result-card">
+            <div class="result-top"><span class="result-badge result-badge-verified">${escapeHtml(dict.badgeSuttaRef)}</span><a href="https://tipitaka.lk/" target="_blank" rel="noopener noreferrer" style="font-size:0.72rem;text-decoration:none;">Tipitaka.lk ↗</a></div>
+            <a href="${scUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;">
+              <div class="result-title">${escapeHtml(mainTitle)}</div>
+              <div class="result-sub">${escapeHtml(subTitle)}</div>
+            </a>
+            <div class="result-meta"><code>dhamma:tipitaka/${escapeHtml(s.uid)}</code> · <a href="${scUrl}" target="_blank" rel="noopener noreferrer">SuttaCentral ↗</a></div>
+          </div>`;
+        }
         if (h.kind === "concept") {
           const c = h.item;
           const href = `https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${si ? "si" : "en"}`;
@@ -624,9 +756,11 @@
       });
     });
     document.addEventListener("keydown", (e) => {
-      if (e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey) {
+      const isSlash = e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey;
+      const isCmdK = (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k";
+      if (isSlash || isCmdK) {
         const tag = document.activeElement?.tagName;
-        if (tag !== "INPUT" && tag !== "TEXTAREA" && tag !== "SELECT") {
+        if (isCmdK || (tag !== "INPUT" && tag !== "TEXTAREA" && tag !== "SELECT")) {
           e.preventDefault();
           searchInput.focus();
           searchInput.scrollIntoView({ behavior: "smooth", block: "center" });

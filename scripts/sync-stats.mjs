@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 /**
  * Sync verified public release stats for the DhammaAtlas portal.
- * Reads Tipiṭaka INGESTION_QUEUE.json and Jātaka QUALITY_METRICS.json
- * from local sibling checkouts (when --local is passed) or GitHub raw URLs.
+ * Reads Tipiṭaka INGESTION_QUEUE.json, Jātaka QUALITY_METRICS.json,
+ * and Buddhist Historical Atlas manifest.json from local sibling checkouts
+ * (when --local is passed) or GitHub raw URLs.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,11 +19,15 @@ const TIPITAKA_README_URL =
   'https://raw.githubusercontent.com/DhammaAtlas/tipitaka-knowledge-graph/main/README.md';
 const JATAKA_URL =
   'https://raw.githubusercontent.com/DhammaAtlas/jataka-knowledge-graph/main/docs/QUALITY_METRICS.json';
+const HISTORICAL_MANIFEST_URL =
+  'https://raw.githubusercontent.com/DhammaAtlas/buddhist-historical-atlas/main/data/manifest.json';
 
 async function readJson(localRel, remoteUrl) {
   if (useLocal) {
     const abs = path.resolve(root, localRel);
-    return JSON.parse(fs.readFileSync(abs, 'utf8'));
+    if (fs.existsSync(abs)) {
+      return JSON.parse(fs.readFileSync(abs, 'utf8'));
+    }
   }
   const res = await fetch(remoteUrl);
   if (!res.ok) throw new Error(`Failed to fetch ${remoteUrl}: HTTP ${res.status}`);
@@ -32,7 +37,9 @@ async function readJson(localRel, remoteUrl) {
 async function readText(localRel, remoteUrl) {
   if (useLocal) {
     const abs = path.resolve(root, localRel);
-    return fs.readFileSync(abs, 'utf8');
+    if (fs.existsSync(abs)) {
+      return fs.readFileSync(abs, 'utf8');
+    }
   }
   const res = await fetch(remoteUrl);
   if (!res.ok) throw new Error(`Failed to fetch ${remoteUrl}: HTTP ${res.status}`);
@@ -50,10 +57,11 @@ function highestNumberField(obj, key) {
 }
 
 async function main() {
-  const [queue, tipReadme, jatakaMetrics] = await Promise.all([
+  const [queue, tipReadme, jatakaMetrics, histManifest] = await Promise.all([
     readJson('../tipitaka-knowledge-graph/docs/INGESTION_QUEUE.json', TIPITAKA_URL),
     readText('../tipitaka-knowledge-graph/README.md', TIPITAKA_README_URL),
     readJson('../jataka-knowledge-graph/docs/QUALITY_METRICS.json', JATAKA_URL),
+    readJson('../buddhist-historical-atlas/data/manifest.json', HISTORICAL_MANIFEST_URL),
   ]);
 
   const rel = queue.latest_release ?? {};
@@ -65,8 +73,12 @@ async function main() {
   const jatakaRelease = jatakaSiteNum ? `v${jatakaSiteNum}` : 'verified';
   const fba = jatakaMetrics.full_book_audit ?? {};
 
+  const canonicalConcepts = rel.canonical_lexical_targets ?? cand.canonical_entities ?? 214;
+  const historicalPlaces = histManifest.counts?.total_places ?? 24;
+  const historicalStops = histManifest.counts?.total_route_stops ?? 7;
+
   const stats = {
-    schema_version: 1,
+    schema_version: 2,
     tipitaka: {
       release: tipitakaRelease,
       canonical_books: rel.canonical_books ?? cand.canonical_books ?? 13,
@@ -75,7 +87,7 @@ async function main() {
       verified_edges: rel.verified_edges ?? cand.verified_edges ?? 29619,
       semantic_claims: rel.semantic_claims ?? cand.semantic_claim_receipts ?? 1189,
       cross_text_hubs: rel.cross_text_hubs ?? cand.cross_text_hubs ?? 198,
-      canonical_concepts: rel.canonical_lexical_targets ?? cand.canonical_entities ?? 203,
+      canonical_concepts: canonicalConcepts,
       completed_at: rel.completed_at ?? null,
     },
     jataka: {
@@ -84,6 +96,11 @@ async function main() {
       verified_stories: jatakaMetrics.source_verified_pilot_stories ?? 30,
       complete_english_readers: fba.full_english_edition ?? 16,
       modern_sinhala_drafts: fba.modern_sinhala_draft_complete ?? 15,
+    },
+    historical_atlas: {
+      release: `v${histManifest.package_version ?? '0.2.0'}`,
+      total_places: historicalPlaces,
+      transmission_stops: historicalStops,
     },
   };
 

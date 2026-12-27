@@ -4,10 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Verify a Quote or Citation · DhammaAtlas</title>
-  <meta name="description" content="Paste a viral Buddha quote, Pāli/Sinhala passage, or dhamma: URN to check known misattributions, resolve verified references, and inspect attested canonical concepts.">
+  <meta name="description" content="Paste a viral Buddha quote, Pāli/Sinhala passage, sutta code (e.g. MN10, AN3.65), or dhamma: URN to check documented misattributions, resolve verified references, and inspect attested canonical concepts.">
+  <meta name="theme-color" content="#0a0f1e">
   <link rel="canonical" href="https://dhamma-atlas-nibbana.web.app/verify/">
   <link rel="icon" type="image/svg+xml" href="../icon.svg">
   <link rel="manifest" href="../manifest.webmanifest">
+  <meta property="og:title" content="Is This Really in the Canon? · DhammaAtlas Quote Verifier">
+  <meta property="og:description" content="Check viral Buddha quotes, Pāli sutta citations, and dhamma: URNs against DhammaAtlas's zero-hallucination evidence indexes.">
+  <meta property="og:image" content="https://dhamma-atlas-nibbana.web.app/og-card.svg">
   <link rel="stylesheet" href="../styles.css">
   <style>
     .verify-wrap { max-width: 68rem; margin: 0 auto; padding: clamp(2rem, 5vw, 3.2rem) clamp(1rem, 4vw, 2.5rem); }
@@ -25,6 +29,8 @@
     .tag-fake { color: #f19980; }
     .tag-paraphrase { color: var(--gold); }
     .tag-verified { color: #65c29c; }
+    :root[data-theme="light"] .tag-fake { color: #b34227; }
+    :root[data-theme="light"] .tag-verified { color: #1d7a56; }
     .verdict h2 { font-family: var(--font-serif); font-size: 1.25rem; margin: 0.2rem 0 0.5rem; }
     .verdict p { margin: 0.35rem 0; color: var(--muted); font-size: 0.93rem; }
     .concept-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.75rem; }
@@ -40,43 +46,55 @@
         <span class="brand-seal" aria-hidden="true">☸</span>
         <span class="brand-text">
           <strong>DhammaAtlas</strong>
-          <small>Quote &amp; Citation Verifier</small>
+          <small data-i18n="brandSub">Quote &amp; Citation Verifier</small>
         </span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="../">Portal</a>
-        <a href="../daily/">Daily Study</a>
-        <a href="../developers/">Developers</a>
+        <a href="../" data-i18n="navPortal">Portal</a>
+        <a href="../daily/" data-i18n="navDaily">Daily Study</a>
+        <a href="../developers/" data-i18n="navDev">Developers</a>
         <a href="https://github.com/DhammaAtlas" target="_blank" rel="noopener">GitHub ↗</a>
       </nav>
+      <div class="controls" role="group" aria-label="Display controls">
+        <div class="segmented" role="group" aria-label="Language">
+          <button type="button" id="lang-en" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" id="lang-si" data-lang="si" aria-pressed="false">සිං</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false">
+          <span aria-hidden="true" id="theme-icon">☀</span>
+          <span data-i18n="themeDay">Parchment</span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main class="verify-wrap">
-    <p class="eyebrow">Evidence-First Verification · Zero Hallucination</p>
-    <h1 style="font-family:var(--font-serif);font-size:clamp(1.85rem,4vw,2.75rem);margin:0 0 0.6rem;">Is This Really in the Canon?</h1>
-    <p class="hero-lead" style="max-width:62ch;margin-bottom:1.4rem;">
-      Paste a viral "Buddha said…" quote, a Pāli or Sinhala passage, a Jātaka ID, or a <code>dhamma:</code> URN. DhammaAtlas checks our curated 18-entry misattribution ledger, resolves exact verified citations, and highlights attested canonical concepts across all 777 indexed entries.
+    <p class="eyebrow" data-i18n="eyebrow">Evidence-First Verification · Zero Hallucination</p>
+    <h1 style="font-family:var(--font-serif);font-size:clamp(1.85rem,4vw,2.75rem);margin:0 0 0.6rem;" data-i18n="heroTitle">Is This Really in the Canon?</h1>
+    <p class="hero-lead" style="max-width:62ch;margin-bottom:1.4rem;" data-i18n="heroLead">
+      Paste a viral "Buddha said…" quote, a Pāli or Sinhala passage, a sutta reference (like MN10 or AN3.65), a Jātaka ID, or a dhamma: URN. DhammaAtlas checks our curated 18-entry misattribution ledger, resolves exact verified citations, and highlights attested canonical concepts.
     </p>
 
     <section class="verify-box" aria-label="Quote and citation verifier">
-      <label for="verify-input" class="eyebrow" style="display:block;margin-bottom:0.45rem;">Paste quote, passage, or citation ID</label>
-      <textarea id="verify-input" placeholder="e.g. &quot;Holding on to anger is like drinking poison...&quot; or &quot;dhamma:jataka/ja28&quot; or &quot;තණ්හා සහ දුක්ඛ&quot;"></textarea>
+      <label for="verify-input" class="eyebrow" style="display:block;margin-bottom:0.45rem;" data-i18n="inputLabel">Paste quote, passage, sutta code, or citation ID</label>
+      <textarea id="verify-input" placeholder='e.g. "Holding on to anger is like drinking poison..." or "MN10" or "dhamma:jataka/ja28" or "තණ්හා සහ දුක්ඛ"'></textarea>
 
       <div class="verify-actions">
         <div style="display:flex;gap:0.55rem;flex-wrap:wrap;">
-          <button type="button" id="verify-run" class="btn btn-primary">Verify Passage</button>
-          <button type="button" id="verify-clear" class="btn btn-ghost">Clear</button>
+          <button type="button" id="verify-run" class="btn btn-primary" data-i18n="btnVerify">Verify Passage</button>
+          <button type="button" id="verify-share" class="btn btn-secondary" hidden data-i18n="btnShare">Copy Share Link</button>
+          <button type="button" id="verify-clear" class="btn btn-ghost" data-i18n="btnClear">Clear</button>
         </div>
         <span id="verify-status" style="font-size:0.84rem;color:var(--muted);" role="status" aria-live="polite"></span>
       </div>
 
       <div class="examples" aria-label="Sample verifications">
-        <span class="try-label">Try an example:</span>
+        <span class="try-label" data-i18n="tryLabel">Try an example:</span>
         <button type="button" class="try-chip" data-sample="Holding on to anger is like drinking poison and expecting the other person to die.">Fake quote (Anger)</button>
         <button type="button" class="try-chip" data-sample="We are what we think. All that we are arises with our thoughts.">Paraphrase (Dhp 1–2)</button>
         <button type="button" class="try-chip" data-sample="Believe nothing, no matter where you read it, unless it agrees with your own reason.">Distorted Kālāma</button>
         <button type="button" class="try-chip" data-sample="Be a lamp unto yourself.">Mistranslation (attadīpā)</button>
+        <button type="button" class="try-chip" data-sample="AN 3.65">Sutta: AN 3.65</button>
         <button type="button" class="try-chip" data-sample="dhamma:jataka/ja28">URN: ja28</button>
         <button type="button" class="try-chip" data-sample="dhamma:place/kapilavatthu">URN: kapilavatthu</button>
         <button type="button" class="try-chip" data-sample="තණ්හා නිරෝධය සහ සති පට්ඨාන නිබ්බාණ">Sinhala / Pāli terms</button>
@@ -88,7 +106,7 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p class="footer-note">
+      <p class="footer-note" data-i18n="footerNote">
         Checks run 100% locally in your browser against DhammaAtlas's quote-free verified indexes. Absence from this index never proves absence from Buddhist literature — always inspect the primary source.
       </p>
     </div>
