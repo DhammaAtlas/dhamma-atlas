@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Verified Study · DhammaAtlas</title>
+  <meta name="description" content="A daily verified Tipiṭaka concept, Jātaka tale, and classical historical site selected deterministically from DhammaAtlas's SHA-256-checked indexes.">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .daily-wrap { max-width: 72rem; margin: 0 auto; padding: clamp(2rem, 5vw, 3.2rem) clamp(1rem, 4vw, 2.5rem); }
+    .daily-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+    .daily-card { background: var(--panel); border: 1px solid var(--filigree); border-radius: var(--radius); padding: 1.45rem; display: flex; flex-direction: column; box-shadow: var(--shadow); }
+    .daily-card h2 { font-family: var(--font-serif); font-size: 1.45rem; margin: 0.35rem 0 0.2rem; }
+    .daily-sub { color: var(--gold); font-size: 0.92rem; margin: 0 0 0.85rem; }
+    .daily-desc { color: var(--muted); font-size: 0.92rem; margin: 0 0 1.2rem; flex-grow: 1; }
+    .urn-pill { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.76rem; color: var(--muted); background: var(--deep); border: 1px solid var(--line); padding: 0.25rem 0.5rem; border-radius: 5px; display: inline-block; margin-bottom: 0.8rem; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="../">
+        <span class="brand-seal" aria-hidden="true">☸</span>
+        <span class="brand-text">
+          <strong>DhammaAtlas</strong>
+          <small>Daily Verified Study</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../">Portal</a>
+        <a href="../verify/">Verify a Quote</a>
+        <a href="../developers/">Developers</a>
+        <a href="https://github.com/DhammaAtlas" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="daily-wrap">
+    <p class="eyebrow" id="daily-date">Daily Verified Selection</p>
+    <h1 style="font-family:var(--font-serif);font-size:clamp(1.85rem,4vw,2.75rem);margin:0 0 0.55rem;">Today's Verified Study Trio</h1>
+    <p class="hero-lead" style="max-width:60ch;margin-bottom:0.5rem;">
+      One canonical Tipiṭaka concept, one verified Jātaka story, and one classical South Asian historical site — selected deterministically each UTC day from DhammaAtlas's quote-free verified indexes.
+    </p>
+
+    <div id="daily-grid" class="daily-grid" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-note">Every card links straight to source-pinned primary receipts · <a href="../verify/">Verify a quote</a> · <a href="../">Portal</a></p>
+    </div>
+  </footer>
+
+  <script src="./daily.js" defer></script>
+</body>
+</html>

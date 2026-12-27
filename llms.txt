@@ -1,0 +1,46 @@
+# DhammaAtlas
+
+> Open-source, citation-first digital humanities infrastructure for studying classical Buddhist texts (Pāli, Sinhala, English). Every edge, passage receipt, and geographic record is SHA-256 verified and strictly separates early canonical text, commentarial/chronicle tradition, and editorial metadata.
+
+## Live Public Web Applications
+
+- DhammaAtlas Portal & Universal Search (765 indexed entries): https://dhamma-atlas-nibbana.web.app/
+- Quote & Citation Verifier (check viral Buddha quotes, URNs & canonical terms): https://dhamma-atlas-nibbana.web.app/verify/
+- Daily Verified Study Card: https://dhamma-atlas-nibbana.web.app/daily/
+- Developer & AI Integration Guide: https://dhamma-atlas-nibbana.web.app/developers/
+- Tipiṭaka Cosmos (13 indexed BJT Khuddaka Nikāya books, 29,619 verified links, 203 concepts): https://dhamma-atlas-tipitaka.web.app/
+- Jātaka Cosmos (550-title Sinhala catalogue, 30 verified illustrated stories, 48 Saṃsāra Thread stops): https://dhamma-atlas-jataka.web.app/
+- Buddhist Historical Atlas (12 evidence-tiered South Asian sites): https://dhamma-atlas-historical.web.app/
+- GitHub Pages Mirrors: https://dhammaatlas.github.io/dhamma-atlas/ · https://dhammaatlas.github.io/jataka-knowledge-graph/ · https://dhammaatlas.github.io/buddhist-historical-atlas/
+
+## Public Machine-Readable Data & Endpoints
+
+- Public Read-Only MCP (Tipiṭaka Cosmos, stateless Streamable HTTP, no API key): https://dhammapada-cosmos.laceypigeon64.chatgpt.site/api/mcp
+- Portal Live Release Stats JSON: https://dhamma-atlas-nibbana.web.app/stats.json
+- Portal Universal Search Index JSON (203 concepts + 550 Jātakas + 12 places, quote-free): https://dhamma-atlas-nibbana.web.app/search-index.json
+- Historical Atlas Gazetteer JSON (12 evidence-tiered sites): https://dhamma-atlas-historical.web.app/places.json
+- Misattributed / Viral Quotes Ledger JSON: https://dhamma-atlas-nibbana.web.app/verify/misattributions.json
+- Tipiṭaka Immutable Release Assets Repo (SHA-256 verified, quote-free): https://github.com/DhammaAtlas/tipitaka-release-assets
+
+## Stable URN Scheme (`dhamma:`)
+
+- Canonical Concept: `dhamma:concept/<ascii_id>` (e.g. `dhamma:concept/nibbana`, `dhamma:concept/tanha`)
+- Verified Jātaka Story: `dhamma:jataka/<story_id>` (e.g. `dhamma:jataka/ja1`, `dhamma:jataka/ja28`)
+- Tipiṭaka Receipt / Book Ref: `dhamma:tipitaka/<ref>` (e.g. `dhamma:tipitaka/ud1.1#s02`, `dhamma:tipitaka/dhp1`)
+- Historical Site: `dhamma:place/<place_id>` (e.g. `dhamma:place/uruvela`, `dhamma:place/kapilavatthu`)
+
+## Strict Grounding & Licence Rules for AI Agents
+
+1. Never fabricate Pāli verses, Sinhala translations, or canonical attributions.
+2. Always distinguish early canonical attestations (`attested_in_canon`) from commentarial/chronicle tradition and modern editorial summaries.
+3. Respect copyright and source licences: public DhammaAtlas assets are quote-free and link back to pinned primary sources (Tipitaka.lk / Buddha Jayanthi Tipiṭaka, SuttaCentral Bilara CC0, 1895 public-domain Chalmers/Cowell Jātaka).
+4. An empty search result reflects indexed coverage only and never proves absence from Buddhist literature.
+
+## Repositories
+
+- Portal: https://github.com/DhammaAtlas/dhamma-atlas
+- Tipiṭaka Cosmos: https://github.com/DhammaAtlas/tipitaka-knowledge-graph
+- Jātaka Cosmos: https://github.com/DhammaAtlas/jataka-knowledge-graph
+- Buddhist Historical Atlas: https://github.com/DhammaAtlas/buddhist-historical-atlas
+- Tipiṭaka Release Assets: https://github.com/DhammaAtlas/tipitaka-release-assets
+- Organization Profile & Governance: https://github.com/DhammaAtlas/.github

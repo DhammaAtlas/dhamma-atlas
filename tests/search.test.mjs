@@ -42,3 +42,21 @@ test('key Tipiṭaka concepts, Jātaka stories, and Historical Atlas sites are p
   assert.ok(kapila);
   assert.equal(kapila.as, 'debated');
 });
+
+test('misattributions ledger and llms.txt are valid and well-structured', () => {
+  const ledger = JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/misattributions.json'), 'utf8'));
+  assert.equal(ledger.schema_version, 1);
+  assert.ok(ledger.entries.length >= 10);
+  for (const e of ledger.entries) {
+    assert.ok(['fake_unattested', 'distorted_paraphrase'].includes(e.status), e.id);
+    assert.ok(e.patterns.length >= 1, e.id);
+    assert.ok(e.actual_origin_en.length > 10 && e.actual_origin_si.length > 10, e.id);
+    assert.ok(e.closest_canonical.url.startsWith('https://'), e.id);
+  }
+
+  const llms = fs.readFileSync(path.join(ROOT, 'llms.txt'), 'utf8');
+  assert.match(llms, /dhamma:concept\//);
+  assert.match(llms, /\/verify\//);
+  assert.match(llms, /\/daily\//);
+  assert.match(llms, /\/developers\//);
+});

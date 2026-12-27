@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "scope_note": "Curated scholarly reference ledger of widely circulated English and Sinhala quotes frequently misattributed to the Buddha or paraphrased loosely from canonical texts. Always inspect the primary Pāli source.",
+  "entries": [
+    {
+      "id": "we_are_what_we_think",
+      "status": "distorted_paraphrase",
+      "quote": "We are what we think. All that we are arises with our thoughts. With our thoughts we make the world.",
+      "patterns": ["we are what we think", "with our thoughts we make the world", "all that we are arises with our thoughts"],
+      "actual_origin_en": "Thomas Byrom's free 1976 poetic rendering of Dhammapada verses 1–2 (not a literal translation of Pāli 'manopubbaṅgamā dhammā').",
+      "actual_origin_si": "1976 දී තෝමස් බයිරන් විසින් ධම්මපද 1–2 ගාථා සඳහා කළ නිදහස් කාව්‍ය අනුවාදයකි; මුල් පාලි 'මනෝපුබ්බංගමා ධම්මා' පෙළේ වචනාර්ථ පරිවර්තනයක් නොවේ.",
+      "closest_canonical": {
+        "ref": "Dhammapada 1–2 (Yamakavagga)",
+        "concept_id": "citta",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=citta"
+      }
+    },
+    {
+      "id": "holding_onto_anger_poison",
+      "status": "fake_unattested",
+      "quote": "Holding on to anger is like drinking poison and expecting the other person to die.",
+      "patterns": ["holding on to anger is like drinking poison", "drinking poison and expecting the other person to die", "grasping a hot coal"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Modern aphorism popularized in 20th-century recovery and self-help literature (often linked to Malachy McCourt / AA sayings).",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. 20 වැනි සියවසේ නූතන ආප්තෝපදේශයකි.",
+      "closest_canonical": {
+        "ref": "Dhammapada Kodhavagga (Anger / Non-hostility)",
+        "concept_id": "kodha",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=kodha"
+      }
+    },
+    {
+      "id": "peace_comes_from_within",
+      "status": "fake_unattested",
+      "quote": "Peace comes from within. Do not seek it without.",
+      "patterns": ["peace comes from within", "do not seek it without"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Traced to modern 20th-century English compilations rather than any canonical sutta.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. නූතන ඉංග්‍රීසි සංග්‍රහවලින් පැතිරුණු ප්‍රකාශයකි.",
+      "closest_canonical": {
+        "ref": "Tranquillity & Nibbāna in Khuddaka Nikāya",
+        "concept_id": "nibbana",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=nibbana"
+      }
+    },
+    {
+      "id": "trouble_think_you_have_time",
+      "status": "fake_unattested",
+      "quote": "The trouble is, you think you have time.",
+      "patterns": ["the trouble is you think you have time", "think you have time"],
+      "actual_origin_en": "Written by Jack Kornfield in 'Buddha's Little Instruction Book' (1994), not a canonical saying of the Buddha.",
+      "actual_origin_si": "1994 දී ජැක් කෝන්ෆීල්ඩ් විසින් රචිත ප්‍රකාශයකි; බුද්ධ භාෂිත පිටක පාඨයක් නොවේ.",
+      "closest_canonical": {
+        "ref": "Dhammapada Appamādavagga (Heedfulness)",
+        "concept_id": "appamada",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=appamada"
+      }
+    },
+    {
+      "id": "do_not_dwell_in_the_past",
+      "status": "distorted_paraphrase",
+      "quote": "Do not dwell in the past, do not dream of the future, concentrate the mind on the present moment.",
+      "patterns": ["do not dwell in the past", "do not dream of the future", "concentrate the mind on the present moment"],
+      "actual_origin_en": "Loose modern English paraphrase of the Bhaddekaratta Sutta (MN 131), which teaches not chasing the past or longing for the future, and seeing present phenomena with insight.",
+      "actual_origin_si": "මජ්ඣිම නිකායේ භද්දේකරත්ත සූත්‍රයේ (MN 131) පෙළෙහි නූතන නිදහස් සාරාංශ අනුවාදයකි.",
+      "closest_canonical": {
+        "ref": "Mindfulness (Sati) across canonical texts",
+        "concept_id": "sati",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=sati"
+      }
+    },
+    {
+      "id": "believe_nothing_kalama",
+      "status": "distorted_paraphrase",
+      "quote": "Believe nothing, no matter where you read it, or who said it, unless it agrees with your own reason.",
+      "patterns": ["believe nothing no matter where you read it", "unless it agrees with your own reason", "do not believe in anything simply because"],
+      "actual_origin_en": "Widely distorted paraphrase of the Kesamutti (Kālāma) Sutta (AN 3.65). The actual Pāli sutta explicitly warns against relying on mere logic/opinion alone and asks listeners to verify what leads to freedom from greed, hatred, and delusion.",
+      "actual_origin_si": "අංගුත්තර නිකායේ කාලාම සූත්‍රයේ (AN 3.65) බහුලව විකෘති වූ අනුවාදයකි. මුල් සූත්‍රය හුදු තර්කය පමණක් නොව ලෝභ, ද්වේෂ, මෝහ දුරු වන කුසල දහම් ප්‍රත්‍යක්ෂයෙන් දැනගැනීම අවධාරණය කරයි.",
+      "closest_canonical": {
+        "ref": "Wholesome conduct (Kusala) & unwholesome roots",
+        "concept_id": "kusala",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=kusala"
+      }
+    },
+    {
+      "id": "three_things_cannot_be_hidden",
+      "status": "fake_unattested",
+      "quote": "Three things cannot be long hidden: the sun, the moon, and the truth.",
+      "patterns": ["three things cannot be long hidden", "the sun the moon and the truth"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Modern internet aphorism without a verified canonical source.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. සත්‍යාපිත මූලාශ්‍රයක් නොමැති නූතන ප්‍රකාශයකි.",
+      "closest_canonical": {
+        "ref": "Truth (Sacca) across canonical texts",
+        "concept_id": "sacca",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=sacca"
+      }
+    },
+    {
+      "id": "pain_inevitable_suffering_optional",
+      "status": "fake_unattested",
+      "quote": "Pain is inevitable. Suffering is optional.",
+      "patterns": ["pain is inevitable", "suffering is optional"],
+      "actual_origin_en": "Modern English aphorism (popularized by contemporary teachers and Haruki Murakami); not a verbatim sutta quote, though thematically reminiscent of the Sallatha Sutta (SN 36.6) on the two darts.",
+      "actual_origin_si": "නූතන ඉංග්‍රීසි ආප්තෝපදේශයකි; සෘජු සූත්‍ර පාඨයක් නොවන නමුත් සල්ලත්ථ සූත්‍රයේ (SN 36.6) දෙවැනි හුල පිළිබඳ උපමාවට සමාන අදහසකි.",
+      "closest_canonical": {
+        "ref": "Suffering (Dukkha) across canonical texts",
+        "concept_id": "dukkha",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=dukkha"
+      }
+    },
+    {
+      "id": "truly_loved_yourself_never_hurt",
+      "status": "distorted_paraphrase",
+      "quote": "If you truly loved yourself, you could never hurt another.",
+      "patterns": ["if you truly loved yourself", "you could never hurt another"],
+      "actual_origin_en": "Loose modern paraphrase of Udāna 5.1 / SN 3.8 (Mallikā Sutta): finding no one dearer than oneself, one who cherishes oneself should not harm another.",
+      "actual_origin_si": "උදාන 5.1 / සංයුත්ත නිකාය 3.8 (මල්ලිකා සූත්‍රය) පාඨයේ නූතන සරල අනුවාදයකි.",
+      "closest_canonical": {
+        "ref": "Loving-kindness (Mettā) & Udāna 5.1",
+        "concept_id": "metta",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=metta"
+      }
+    },
+    {
+      "id": "punished_by_your_anger",
+      "status": "fake_unattested",
+      "quote": "You will not be punished for your anger; you will be punished by your anger.",
+      "patterns": ["punished for your anger", "punished by your anger"],
+      "actual_origin_en": "Adapted from 19th-century American writer Elbert Hubbard ('Men are not punished for their sins, but by them'), not a canonical saying of the Buddha.",
+      "actual_origin_si": "19 වැනි සියවසේ ඇමරිකානු ලේඛක එල්බට් හබාඩ්ගේ ප්‍රකාශයකින් උපුටා ගත් අදහසකි; පාලි පිටක පාඨයක් නොවේ.",
+      "closest_canonical": {
+        "ref": "Anger (Kodha) & Kamma in Tipiṭaka Cosmos",
+        "concept_id": "kodha",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=kodha"
+      }
+    }
+  ]
+}
