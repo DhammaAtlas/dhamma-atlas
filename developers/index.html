@@ -4,15 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Developers &amp; AI Agents · DhammaAtlas</title>
-  <meta name="description" content="Machine-readable endpoints, stable dhamma: URNs, public read-only MCP setup, quote-free open datasets, and grounding rules for DhammaAtlas.">
+  <meta name="description" content="Machine-readable endpoints, stable dhamma: URNs, interactive BibTeX/RIS/CSL-JSON citation generator, public read-only MCP setup, and quote-free open datasets for DhammaAtlas.">
+  <meta name="theme-color" content="#0a0f1e">
+  <link rel="canonical" href="https://dhamma-atlas-nibbana.web.app/developers/">
+  <link rel="icon" type="image/svg+xml" href="../icon.svg">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta property="og:title" content="Developers & AI Agents · DhammaAtlas">
+  <meta property="og:description" content="Build and ground AI with quote-free SHA-256-verified Pāli & Sinhala Buddhist datasets, URNs, MCP servers, and scholarly citations.">
+  <meta property="og:image" content="https://dhamma-atlas-nibbana.web.app/og-card.svg">
   <link rel="stylesheet" href="../styles.css">
   <style>
     .dev-wrap { max-width: 68rem; margin: 0 auto; padding: clamp(2rem, 5vw, 3.5rem) clamp(1rem, 4vw, 2.5rem); }
     .dev-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.2rem; margin: 1.5rem 0 2.2rem; }
-    .dev-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.35rem; }
+    .dev-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.35rem; display: flex; flex-direction: column; }
     .dev-card h2 { font-family: var(--font-serif); font-size: 1.25rem; margin: 0 0 0.5rem; }
     .dev-card p { color: var(--muted); font-size: 0.92rem; margin: 0 0 0.85rem; }
-    pre { margin: 0.65rem 0 0; padding: 0.85rem 1rem; background: var(--deep); border: 1px solid var(--line); border-radius: 6px; overflow-x: auto; font-size: 0.8rem; color: var(--gold); }
+    .pre-wrap { position: relative; margin-top: auto; }
+    pre { margin: 0.65rem 0 0; padding: 0.85rem 4.5rem 0.85rem 1rem; background: var(--deep); border: 1px solid var(--line); border-radius: 6px; overflow-x: auto; font-size: 0.8rem; color: var(--gold); }
+    .pre-copy { position: absolute; top: 1.1rem; right: 0.5rem; font-size: 0.72rem; padding: 0.22rem 0.55rem; background: var(--panel); color: var(--ink); border: 1px solid var(--filigree); border-radius: 5px; cursor: pointer; }
+    .cite-box { background: var(--panel); border: 1px solid var(--filigree); border-radius: var(--radius); padding: clamp(1.2rem, 3vw, 1.7rem); margin: 1.5rem 0 2.4rem; box-shadow: var(--shadow); }
+    .cite-row { display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 0.7rem 0; }
+    .cite-input { flex: 1 1 16rem; background: var(--deep); color: var(--ink); border: 1px solid var(--filigree); border-radius: 6px; padding: 0.62rem 0.85rem; font: inherit; font-size: 0.95rem; }
+    .cite-tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.85rem 0 0.5rem; }
     table { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; font-size: 0.9rem; }
     th, td { text-align: left; padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
     th { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; }
@@ -36,6 +49,12 @@
         <a href="../llms.txt">llms.txt</a>
         <a href="https://github.com/DhammaAtlas" target="_blank" rel="noopener">GitHub ↗</a>
       </nav>
+      <div class="controls" role="group" aria-label="Display controls">
+        <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false">
+          <span aria-hidden="true" id="theme-icon">☀</span>
+          <span id="theme-label">Parchment</span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -43,46 +62,85 @@
     <p class="eyebrow">Open Verifiable Buddhist Knowledge Infrastructure</p>
     <h1 style="font-family:var(--font-serif);font-size:clamp(1.9rem,4vw,2.8rem);margin:0 0 0.75rem;">Build &amp; Ground AI with DhammaAtlas</h1>
     <p class="hero-lead" style="max-width:62ch;">
-      DhammaAtlas exposes quote-free, SHA-256-verified JSON datasets, a stateless public MCP endpoint, a stable <code>dhamma:</code> URN scheme, and a machine-readable <a href="../llms.txt"><code>/llms.txt</code></a> manifest so researchers and AI agents can retrieve verifiable citations without hallucinating scripture.
+      DhammaAtlas exposes quote-free, SHA-256-verified JSON datasets, stateless read-only MCP endpoints, a stable <code>dhamma:</code> URN scheme, and a machine-readable <a href="../llms.txt"><code>/llms.txt</code></a> manifest so researchers and AI agents can retrieve verifiable citations without hallucinating scripture.
     </p>
+
+    <section class="cite-box" aria-labelledby="cite-heading">
+      <p class="eyebrow">Zero-Hallucination Academic Citations</p>
+      <h2 id="cite-heading" style="font-family:var(--font-serif);margin:0 0 0.35rem;">Interactive Citation Generator</h2>
+      <p style="color:var(--muted);font-size:0.92rem;margin:0 0 0.7rem;">
+        Enter any verified <code>dhamma:</code> URN, concept ID, Jātaka ID, historical site ID, or Pāli sutta code to generate paste-ready Plain/APA, BibTeX, RIS, and CSL-JSON citations.
+      </p>
+      <div class="cite-row">
+        <input id="cite-input" class="cite-input" type="text" value="dhamma:concept/nibbana" aria-label="URN or identifier to cite" placeholder="dhamma:concept/nibbana, ja28, mandalay, an3.65…">
+        <button type="button" id="cite-run" class="btn btn-primary">Generate Citation</button>
+      </div>
+      <div class="examples" style="display:flex;flex-wrap:wrap;gap:0.4rem;align-items:center;">
+        <span class="try-label">Try:</span>
+        <button type="button" class="try-chip" data-cite="dhamma:concept/nibbana">dhamma:concept/nibbana</button>
+        <button type="button" class="try-chip" data-cite="dhamma:jataka/ja28">dhamma:jataka/ja28</button>
+        <button type="button" class="try-chip" data-cite="dhamma:place/mandalay">dhamma:place/mandalay</button>
+        <button type="button" class="try-chip" data-cite="dhamma:tipitaka/an3.65">dhamma:tipitaka/an3.65</button>
+        <button type="button" class="try-chip" data-cite="dhp100">dhp100</button>
+      </div>
+      <div class="cite-tabs" role="tablist" aria-label="Citation format">
+        <button type="button" class="chip" data-fmt="bibtex" aria-pressed="true">BibTeX</button>
+        <button type="button" class="chip" data-fmt="plain" aria-pressed="false">Plain / APA</button>
+        <button type="button" class="chip" data-fmt="ris" aria-pressed="false">RIS (Zotero / EndNote)</button>
+        <button type="button" class="chip" data-fmt="csl_json" aria-pressed="false">CSL-JSON</button>
+      </div>
+      <p id="cite-status" style="font-size:0.83rem;color:var(--muted);margin:0.35rem 0;" role="status" aria-live="polite"></p>
+      <div class="pre-wrap">
+        <pre id="cite-output"></pre>
+        <button type="button" id="cite-copy" class="pre-copy">Copy</button>
+      </div>
+    </section>
 
     <div class="dev-grid">
       <section class="dev-card">
         <p class="eyebrow">AI Discovery</p>
         <h2><code>/llms.txt</code> Manifest</h2>
         <p>Point any AI agent or crawler to our single plain-text index of live apps, JSON endpoints, URN grammar, and grounding rules.</p>
-        <pre>https://dhamma-atlas-nibbana.web.app/llms.txt</pre>
+        <div class="pre-wrap"><pre>https://dhamma-atlas-nibbana.web.app/llms.txt</pre><button type="button" class="pre-copy" data-copy-prev>Copy</button></div>
       </section>
 
       <section class="dev-card">
         <p class="eyebrow">Public Read-Only MCP</p>
         <h2>Tipiṭaka Streamable HTTP</h2>
         <p>Stateless, anonymous, no API key required. Returns verified concept search, directed paths, and Tipitaka.lk receipt links.</p>
-        <pre>claude mcp add --transport http tipitaka-public \
-  https://dhammapada-cosmos.laceypigeon64.chatgpt.site/api/mcp</pre>
+        <div class="pre-wrap"><pre>claude mcp add --transport http tipitaka-public \
+  https://dhammapada-cosmos.laceypigeon64.chatgpt.site/api/mcp</pre><button type="button" class="pre-copy" data-copy-prev>Copy</button></div>
       </section>
 
       <section class="dev-card">
-        <p class="eyebrow">Unified 11-Tool MCP (Public · MIT)</p>
+        <p class="eyebrow">Unified 11-Tool MCP (v0.4 · MIT)</p>
         <h2><a href="https://github.com/DhammaAtlas/dhamma-research-mcp" target="_blank" rel="noopener">dhamma-research-mcp ↗</a></h2>
-        <p>Zero-dependency stdio &amp; Streamable HTTP server spanning Ontology, Tipiṭaka, Jātaka, Historical Atlas, URN resolution, academic citations (BibTeX/RIS/CSL-JSON), and quote verification.</p>
-        <pre>git clone https://github.com/DhammaAtlas/dhamma-research-mcp.git
-node dhamma-research-mcp/src/server.mjs</pre>
+        <p>Zero-dependency stdio, Streamable HTTP, and Cloudflare Worker adapter spanning 214 concepts, Tipiṭaka, Jātaka, 30 historical sites, sutta URN resolution, citations, and 18-entry quote verification.</p>
+        <div class="pre-wrap"><pre>git clone https://github.com/DhammaAtlas/dhamma-research-mcp.git
+node dhamma-research-mcp/src/server.mjs</pre><button type="button" class="pre-copy" data-copy-prev>Copy</button></div>
+      </section>
+
+      <section class="dev-card">
+        <p class="eyebrow">Edge Serverless MCP (MIT)</p>
+        <h2>Cloudflare Worker Adapter</h2>
+        <p>Deploy the entire 11-tool read-only MCP gateway globally on Cloudflare Workers Free Tier with zero <code>node:fs</code> dependencies.</p>
+        <div class="pre-wrap"><pre>cd dhamma-research-mcp
+npx wrangler deploy</pre><button type="button" class="pre-copy" data-copy-prev>Copy</button></div>
       </section>
 
       <section class="dev-card">
         <p class="eyebrow">Reusable AI Skill (MIT)</p>
         <h2><a href="https://github.com/DhammaAtlas/dhamma-research-mcp/blob/main/skills/dhamma-atlas-research/SKILL.md" target="_blank" rel="noopener">dhamma-atlas-research SKILL.md ↗</a></h2>
         <p>Drop-in grounded Buddhist research skill for Claude Code, Codex, Antigravity, and Cursor enforcing tool-first verification, 3-layer evidence separation, and anti-hallucination citation rules.</p>
-        <pre>https://raw.githubusercontent.com/DhammaAtlas/dhamma-research-mcp/main/skills/dhamma-atlas-research/SKILL.md</pre>
+        <div class="pre-wrap"><pre>https://raw.githubusercontent.com/DhammaAtlas/dhamma-research-mcp/main/skills/dhamma-atlas-research/SKILL.md</pre><button type="button" class="pre-copy" data-copy-prev>Copy</button></div>
       </section>
 
       <section class="dev-card">
-        <p class="eyebrow">Shared Canonical Ontology (Public · MIT)</p>
+        <p class="eyebrow">Shared Canonical Ontology (v0.2 · MIT)</p>
         <h2><a href="https://github.com/DhammaAtlas/dhamma-ontology" target="_blank" rel="noopener">@dhamma-atlas/ontology ↗</a></h2>
-        <p>SHA-256-pinned registry of 203 canonical concepts and 82 contextual phrases with ASCII IDs, Sinhala-script Pāli, Sinhala, English, Romanized aliases, and JSON Schema.</p>
-        <pre>git clone https://github.com/DhammaAtlas/dhamma-ontology.git
-cd dhamma-ontology &amp;&amp; npm test</pre>
+        <p>SHA-256-pinned registry (Tipiṭaka v153) of 214 canonical concepts and 82 contextual phrases with ASCII IDs, Sinhala-script Pāli, Sinhala, English, Romanized aliases, and JSON Schema.</p>
+        <div class="pre-wrap"><pre>git clone https://github.com/DhammaAtlas/dhamma-ontology.git
+cd dhamma-ontology &amp;&amp; npm test</pre><button type="button" class="pre-copy" data-copy-prev>Copy</button></div>
       </section>
     </div>
 
@@ -94,7 +152,7 @@ cd dhamma-ontology &amp;&amp; npm test</pre>
       <tbody>
         <tr><td>Canonical Concept</td><td><code>dhamma:concept/&lt;ascii_id&gt;</code></td><td><code>dhamma:concept/nibbana</code></td></tr>
         <tr><td>Verified Jātaka Story</td><td><code>dhamma:jataka/&lt;story_id&gt;</code></td><td><code>dhamma:jataka/ja28</code></td></tr>
-        <tr><td>Tipiṭaka Receipt</td><td><code>dhamma:tipitaka/&lt;ref&gt;</code></td><td><code>dhamma:tipitaka/ud1.1#s02</code></td></tr>
+        <tr><td>Tipiṭaka Sutta / Receipt</td><td><code>dhamma:tipitaka/&lt;uid&gt;</code></td><td><code>dhamma:tipitaka/an3.65</code></td></tr>
         <tr><td>Historical Site</td><td><code>dhamma:place/&lt;place_id&gt;</code></td><td><code>dhamma:place/kapilavatthu</code></td></tr>
       </tbody>
     </table>
@@ -105,10 +163,11 @@ cd dhamma-ontology &amp;&amp; npm test</pre>
         <tr><th>Endpoint</th><th>Contents</th></tr>
       </thead>
       <tbody>
-        <tr><td><a href="../stats.json"><code>/stats.json</code></a></td><td>Daily-synced verified release versions &amp; corpus counts across Tipiṭaka Cosmos and Jātaka Cosmos.</td></tr>
-        <tr><td><a href="../search-index.json"><code>/search-index.json</code></a></td><td>Compact 765-entry quote-free index (203 canonical concepts, 550 Jātaka titles, 12 historical sites).</td></tr>
-        <tr><td><a href="../verify/misattributions.json"><code>/verify/misattributions.json</code></a></td><td>Curated ledger of famous misattributed &amp; paraphrased viral "Buddha quotes" with real sources and canonical parallels.</td></tr>
-        <tr><td><a href="https://dhamma-atlas-historical.web.app/places.json" target="_blank" rel="noopener"><code>historical/places.json</code> ↗</a></td><td>12-site South Asian historical gazetteer with separate canonical, chronicle, and archaeological layers.</td></tr>
+        <tr><td><a href="../stats.json"><code>/stats.json</code></a></td><td>Daily-synced verified release versions &amp; corpus counts across Tipiṭaka Cosmos, Jātaka Cosmos, and Historical Atlas.</td></tr>
+        <tr><td><a href="../search-index.json"><code>/search-index.json</code></a></td><td>Compact 794-entry quote-free index (214 canonical concepts, 550 Jātaka titles, 30 historical sites).</td></tr>
+        <tr><td><a href="../verify/misattributions.json"><code>/verify/misattributions.json</code></a></td><td>18-entry curated ledger of widely circulated misattributed &amp; paraphrased viral "Buddha quotes" with documented origins and canonical parallels.</td></tr>
+        <tr><td><a href="https://dhamma-atlas-historical.web.app/places.json" target="_blank" rel="noopener"><code>historical/places.json</code> ↗</a></td><td>30-site South &amp; Southeast Asian Theravāda historical gazetteer with separate canonical, chronicle, and archaeological layers.</td></tr>
+        <tr><td><a href="https://dhamma-atlas-historical.web.app/routes.json" target="_blank" rel="noopener"><code>historical/routes.json</code> ↗</a></td><td>9-stop Buddhist Councils &amp; Tipiṭaka transmission milestones (1st Council Rājagaha → 6th Council Yangon).</td></tr>
       </tbody>
     </table>
 
@@ -125,5 +184,7 @@ cd dhamma-ontology &amp;&amp; npm test</pre>
       <p class="footer-note">DhammaAtlas Open Digital Humanities · <a href="../">Back to Portal</a></p>
     </div>
   </footer>
+
+  <script src="./developers.js" defer></script>
 </body>
 </html>

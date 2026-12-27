@@ -19,8 +19,8 @@
     "modern_sinhala_drafts": 15
   },
   "historical_atlas": {
-    "release": "v0.2.0",
-    "total_places": 24,
-    "transmission_stops": 7
+    "release": "v0.3.0",
+    "total_places": 30,
+    "transmission_stops": 9
   }
 }

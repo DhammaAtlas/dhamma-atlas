@@ -15,10 +15,10 @@ test('search-index.json contains exact verified counts across all 3 public pilla
   assert.equal(data.counts.concepts, 214);
   assert.equal(data.counts.jatakas, 550);
   assert.equal(data.counts.verified_jatakas, 30);
-  assert.equal(data.counts.places, 24);
+  assert.equal(data.counts.places, 30);
   assert.equal(data.concepts.length, 214);
   assert.equal(data.jatakas.length, 550);
-  assert.equal(data.places.length, 24);
+  assert.equal(data.places.length, 30);
   assert.doesNotMatch(raw, /raw-sermons|waharaka-deshana-cosmos|cd_track/i);
 });
 
@@ -88,4 +88,8 @@ test('PWA manifest, SVG icon, and offline service worker are valid', () => {
   const dailyJs = fs.readFileSync(path.join(ROOT, 'daily/daily.js'), 'utf8');
   assert.match(dailyJs, /dhammaatlas_lang/);
   assert.match(dailyJs, /dhammaatlas_theme/);
+
+  const devJs = fs.readFileSync(path.join(ROOT, 'developers/developers.js'), 'utf8');
+  assert.match(devJs, /buildCitationBundle/);
+  assert.match(devJs, /dhammaatlas_theme/);
 });

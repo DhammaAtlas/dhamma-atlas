@@ -4,13 +4,13 @@
 
 ## Live Public Web Applications
 
-- DhammaAtlas Portal & Universal Search (788 indexed entries + Pāli sutta reference quick-jump): https://dhamma-atlas-nibbana.web.app/
+- DhammaAtlas Portal & Universal Search (794 indexed entries + Pāli sutta reference quick-jump): https://dhamma-atlas-nibbana.web.app/
 - Quote & Citation Verifier (check viral Buddha quotes, URNs & canonical terms): https://dhamma-atlas-nibbana.web.app/verify/
 - Daily Verified Study Card: https://dhamma-atlas-nibbana.web.app/daily/
 - Developer & AI Integration Guide: https://dhamma-atlas-nibbana.web.app/developers/
 - Tipiṭaka Cosmos (13 indexed BJT Khuddaka Nikāya books, 214 canonical concepts): https://dhamma-atlas-tipitaka.web.app/
 - Jātaka Cosmos (550-title Sinhala catalogue, 30 verified illustrated stories, 48 Saṃsāra Thread stops): https://dhamma-atlas-jataka.web.app/
-- Buddhist Historical Atlas (24 evidence-tiered South Asian sites + Councils & Tipiṭaka transmission overlay): https://dhamma-atlas-historical.web.app/
+- Buddhist Historical Atlas (30 evidence-tiered South & Southeast Asian sites + 9-stop Councils & Tipiṭaka transmission overlay): https://dhamma-atlas-historical.web.app/
 - GitHub Pages Mirrors: https://dhammaatlas.github.io/dhamma-atlas/ · https://dhammaatlas.github.io/jataka-knowledge-graph/ · https://dhammaatlas.github.io/buddhist-historical-atlas/
 
 ## Public Machine-Readable Data & Endpoints
@@ -20,9 +20,9 @@
 - Reusable Source-Grounded Buddhist Research AI Skill (`SKILL.md`): https://raw.githubusercontent.com/DhammaAtlas/dhamma-research-mcp/main/skills/dhamma-atlas-research/SKILL.md
 - Shared Canonical Ontology (214 concepts + 82 contextual phrases, SHA-256 pinned to v153): https://github.com/DhammaAtlas/dhamma-ontology
 - Portal Live Release Stats JSON: https://dhamma-atlas-nibbana.web.app/stats.json
-- Portal Universal Search Index JSON (214 concepts + 550 Jātakas + 24 places, quote-free): https://dhamma-atlas-nibbana.web.app/search-index.json
-- Historical Atlas Gazetteer JSON (24 evidence-tiered sites): https://dhamma-atlas-historical.web.app/places.json
-- Historical Atlas Councils & Transmission Routes JSON (7 milestones): https://dhamma-atlas-historical.web.app/routes.json
+- Portal Universal Search Index JSON (214 concepts + 550 Jātakas + 30 places, quote-free): https://dhamma-atlas-nibbana.web.app/search-index.json
+- Historical Atlas Gazetteer JSON (30 evidence-tiered sites): https://dhamma-atlas-historical.web.app/places.json
+- Historical Atlas Councils & Transmission Routes JSON (9 milestones, 1st–6th Councils): https://dhamma-atlas-historical.web.app/routes.json
 - Misattributed / Viral Quotes Ledger JSON (18 scholarly entries): https://dhamma-atlas-nibbana.web.app/verify/misattributions.json
 - Tipiṭaka Immutable Release Assets Repo (SHA-256 verified, quote-free): https://github.com/DhammaAtlas/tipitaka-release-assets
 
