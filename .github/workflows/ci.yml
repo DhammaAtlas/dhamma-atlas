@@ -1,0 +1,35 @@
+name: Verify DhammaAtlas Portal
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Check JS syntax across portal, verifier, daily, and service worker
+        run: |
+          node --check portal.js
+          node --check sw.js
+          node --check verify/verify.js
+          node --check daily/daily.js
+          node --check scripts/sync-stats.mjs
+          node --check scripts/build-search-index.mjs
+
+      - name: Run automated portal, index, and PWA tests
+        run: node --test tests/*.test.mjs

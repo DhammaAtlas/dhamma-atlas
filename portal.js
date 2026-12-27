@@ -407,10 +407,33 @@
     return searchLoading;
   }
 
+  const PHONETIC_SYNONYMS = {
+    nirvana: "nibbana",
+    karma: "kamma",
+    dharma: "dhamma",
+    trishna: "tanha",
+    tishna: "tanha",
+    prajna: "panna",
+    dhyana: "jhana",
+    anatman: "anatta",
+    anitya: "anicca",
+    shila: "sila",
+    maitri: "metta",
+    smriti: "sati",
+    arhat: "arahant",
+    samskara: "sankhara",
+    skandha: "five_aggregates",
+    shunyata: "emptiness",
+    pratityasamutpada: "dependent_origination",
+    vipashyana: "insight",
+    shamatha: "calm_meditation",
+  };
+
   function rankUniversal(index, query, scope) {
     const q = query.trim();
     const qLower = q.normalize("NFC").toLowerCase();
-    const qFold = fold(q);
+    const qFoldRaw = fold(q);
+    const qFold = PHONETIC_SYNONYMS[qFoldRaw] || qFoldRaw;
     const numQ = /^\d+$/.test(q) ? Number(q) : null;
     const hits = [];
 
@@ -511,15 +534,19 @@
         if (h.kind === "concept") {
           const c = h.item;
           const href = `https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${si ? "si" : "en"}`;
+          const dpdWord = (c.al && c.al[0]) || c.id.replace(/_/g, " ");
+          const dpdUrl = `https://dpdict.net/?q=${encodeURIComponent(dpdWord)}`;
           const mainTitle = si ? c.si : c.en;
           const subTitle = si ? `${c.pi} · ${c.en}` : `${c.pi} · ${c.si}`;
           const aliasLine = c.al && c.al.length ? c.al.slice(0, 3).join(", ") : c.id;
-          return `<a class="result-card" href="${href}" target="_blank" rel="noopener noreferrer">
-            <div class="result-top"><span class="result-badge result-badge-verified">${escapeHtml(dict.badgeTipitaka)}</span><span>${escapeHtml(c.id)}</span></div>
-            <div class="result-title">${escapeHtml(mainTitle)}</div>
-            <div class="result-sub">${escapeHtml(subTitle)}</div>
-            <div class="result-meta">${escapeHtml(aliasLine)}</div>
-          </a>`;
+          return `<div class="result-card">
+            <div class="result-top"><span class="result-badge result-badge-verified">${escapeHtml(dict.badgeTipitaka)}</span><a href="${dpdUrl}" target="_blank" rel="noopener noreferrer" style="font-size:0.72rem;text-decoration:none;">DPD ↗</a></div>
+            <a href="${href}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;">
+              <div class="result-title">${escapeHtml(mainTitle)}</div>
+              <div class="result-sub">${escapeHtml(subTitle)}</div>
+            </a>
+            <div class="result-meta">${escapeHtml(aliasLine)} · <code>dhamma:concept/${escapeHtml(c.id)}</code></div>
+          </div>`;
         }
         if (h.kind === "place") {
           const p = h.item;
@@ -605,6 +632,12 @@
           searchInput.scrollIntoView({ behavior: "smooth", block: "center" });
         }
       }
+    });
+  }
+
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
     });
   }
 })();

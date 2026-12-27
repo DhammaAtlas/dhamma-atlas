@@ -175,10 +175,10 @@
           <p>Each link opens the exact verified concept dossier and Tipitaka.lk primary-source receipts in Tipiṭaka Cosmos.</p>
           <div class="concept-pills">
             ${concepts
-              .map(
-                (c) =>
-                  `<a class="concept-pill" href="https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}" target="_blank" rel="noopener noreferrer"><strong>${esc(c.en)}</strong><span>${esc(c.pi)} · ${esc(c.si)}</span></a>`
-              )
+              .map((c) => {
+                const dpdWord = (c.al && c.al[0]) || c.id.replace(/_/g, " ");
+                return `<span class="concept-pill"><a href="https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;"><strong>${esc(c.en)}</strong> <span>${esc(c.pi)} · ${esc(c.si)}</span></a> · <a href="https://dpdict.net/?q=${encodeURIComponent(dpdWord)}" target="_blank" rel="noopener noreferrer" style="font-size:0.78rem;">DPD ↗</a></span>`;
+              })
               .join("")}
           </div>
         </article>

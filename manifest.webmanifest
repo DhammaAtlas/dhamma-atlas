@@ -1,0 +1,18 @@
+{
+  "name": "DhammaAtlas · Connected Buddhist Knowledge",
+  "short_name": "DhammaAtlas",
+  "description": "Offline-ready portal, universal search, quote verifier, and daily study card for Pāli and Sinhala Buddhist knowledge graphs.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0f1e",
+  "theme_color": "#0a0f1e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

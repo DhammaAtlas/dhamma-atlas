@@ -60,3 +60,16 @@ test('misattributions ledger and llms.txt are valid and well-structured', () => 
   assert.match(llms, /\/daily\//);
   assert.match(llms, /\/developers\//);
 });
+
+test('PWA manifest, SVG icon, and offline service worker are valid', () => {
+  const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.webmanifest'), 'utf8'));
+  assert.equal(manifest.display, 'standalone');
+  assert.ok(manifest.icons.some((i) => i.src === './icon.svg'));
+
+  const icon = fs.readFileSync(path.join(ROOT, 'icon.svg'), 'utf8');
+  assert.match(icon, /<svg/);
+
+  const sw = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
+  assert.match(sw, /search-index\.json/);
+  assert.match(sw, /legacy-reader/);
+});
