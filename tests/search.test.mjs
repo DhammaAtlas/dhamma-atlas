@@ -15,10 +15,10 @@ test('search-index.json contains exact verified counts across all 3 public pilla
   assert.equal(data.counts.concepts, 203);
   assert.equal(data.counts.jatakas, 550);
   assert.equal(data.counts.verified_jatakas, 30);
-  assert.equal(data.counts.places, 12);
+  assert.equal(data.counts.places, 24);
   assert.equal(data.concepts.length, 203);
   assert.equal(data.jatakas.length, 550);
-  assert.equal(data.places.length, 12);
+  assert.equal(data.places.length, 24);
   assert.doesNotMatch(raw, /raw-sermons|waharaka-deshana-cosmos|cd_track/i);
 });
 
@@ -46,7 +46,7 @@ test('key Tipiṭaka concepts, Jātaka stories, and Historical Atlas sites are p
 test('misattributions ledger and llms.txt are valid and well-structured', () => {
   const ledger = JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/misattributions.json'), 'utf8'));
   assert.equal(ledger.schema_version, 1);
-  assert.ok(ledger.entries.length >= 10);
+  assert.ok(ledger.entries.length >= 18);
   for (const e of ledger.entries) {
     assert.ok(['fake_unattested', 'distorted_paraphrase'].includes(e.status), e.id);
     assert.ok(e.patterns.length >= 1, e.id);
@@ -72,4 +72,8 @@ test('PWA manifest, SVG icon, and offline service worker are valid', () => {
   const sw = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
   assert.match(sw, /search-index\.json/);
   assert.match(sw, /legacy-reader/);
+
+  assert.match(fs.readFileSync(path.join(ROOT, 'robots.txt'), 'utf8'), /Sitemap:/);
+  assert.match(fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8'), /\/verify\//);
+  assert.match(fs.readFileSync(path.join(ROOT, 'og-card.svg'), 'utf8'), /DhammaAtlas/);
 });

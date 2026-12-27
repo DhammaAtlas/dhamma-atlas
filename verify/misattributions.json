@@ -131,6 +131,110 @@
         "concept_id": "kodha",
         "url": "https://dhamma-atlas-tipitaka.web.app/?node=kodha"
       }
+    },
+    {
+      "id": "thousands_of_candles",
+      "status": "fake_unattested",
+      "quote": "Thousands of candles can be lighted from a single candle, and the life of the candle will not be shortened. Happiness never decreases by being shared.",
+      "patterns": ["thousands of candles can be lighted from a single candle", "happiness never decreases by being shared", "life of the candle will not be shortened"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Modern English aphorism combining a 19th-century candle simile with contemporary inspirational writing.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. 19 වැනි සියවසේ ඉංග්‍රීසි උපමාවක් සහ නූතන ආප්තෝපදේශයක් එක්ව සැකසුණු ප්‍රකාශයකි.",
+      "closest_canonical": {
+        "ref": "Generosity (Dāna) across canonical texts",
+        "concept_id": "dana",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=dana"
+      }
+    },
+    {
+      "id": "no_way_to_happiness",
+      "status": "fake_unattested",
+      "quote": "There is no path to happiness; happiness is the path.",
+      "patterns": ["there is no path to happiness", "happiness is the path", "there is no way to happiness"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Adapted from A. J. Muste's 1967 statement on peace ('There is no way to peace; peace is the way') and popularized in modern mindfulness books.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. 1967 දී A. J. මස්ටේගේ සාමය පිළිබඳ ප්‍රකාශය ඇසුරින් සැකසුණු නූතන වාක්‍යයකි.",
+      "closest_canonical": {
+        "ref": "Noble Eightfold Path (Ariya Aṭṭhaṅgika Magga)",
+        "concept_id": "eightfold_path",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=eightfold_path"
+      }
+    },
+    {
+      "id": "root_of_suffering_attachment",
+      "status": "distorted_paraphrase",
+      "quote": "The root of suffering is attachment.",
+      "patterns": ["the root of suffering is attachment", "root of suffering is attachment"],
+      "actual_origin_en": "Oversimplified modern English summary of the Second Noble Truth. In the Pāli Canon, suffering's origination is analyzed specifically through taṇhā (craving) and upādāna (clinging) in dependent origination.",
+      "actual_origin_si": "දුක්ඛ සමුදය ආර්ය සත්‍යයේ අතිසරල නූතන ඉංග්‍රීසි සාරාංශයකි. පාලි පිටකයෙහි එය විශේෂයෙන් තණ්හා සහ උපාදාන ලෙස පටිච්චසමුප්පාදය තුළ විග්‍රහ කෙරේ.",
+      "closest_canonical": {
+        "ref": "Craving (Taṇhā) in Tipiṭaka Cosmos",
+        "concept_id": "tanha",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=tanha"
+      }
+    },
+    {
+      "id": "when_student_ready",
+      "status": "fake_unattested",
+      "quote": "When the student is ready, the teacher will appear.",
+      "patterns": ["when the student is ready", "the teacher will appear", "the master will appear"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Originates in late 19th-century Theosophical writings (e.g., Mabel Collins / Blavatsky circle).",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. 19 වැනි සියවසේ අගභාගයේ තියොසොෆිකල් ලේඛනවලින් බිහි වූ ප්‍රකාශයකි.",
+      "closest_canonical": {
+        "ref": "Dhamma & Canonical Guidance",
+        "concept_id": "dhamma",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=dhamma"
+      }
+    },
+    {
+      "id": "be_a_lamp_unto_yourself",
+      "status": "distorted_paraphrase",
+      "quote": "Be a lamp unto yourself.",
+      "patterns": ["be a lamp unto yourself", "be a light unto yourself", "be lamps unto yourselves"],
+      "actual_origin_en": "Classic 19th-century translation slip for Pāli 'attadīpā viharatha' (DN 16, Mahāparinibbāna Sutta). In this context Pāli 'dīpa' means 'island' (refuge amid a flood), not 'lamp' — 'live with yourself as an island, with the Dhamma as an island.'",
+      "actual_origin_si": "මහාපරිනිබ්බාන සූත්‍රයේ (DN 16) 'අත්තදීපා විහරථ ධම්මදීපා' පාඨයේ 19 වැනි සියවසේ සිදු වූ පරිවර්තන දෝෂයකි. මෙහි 'දීප' යන්නේ අර්ථය 'පහන' නොව සසර සැඩපහරේ පිහිට වන 'දූපත' (පිහිට) යන්නයි.",
+      "closest_canonical": {
+        "ref": "Dhamma as Island / Refuge (DN 16)",
+        "concept_id": "dhamma",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=dhamma"
+      }
+    },
+    {
+      "id": "what_you_think_you_become",
+      "status": "fake_unattested",
+      "quote": "What you think, you become. What you feel, you attract. What you imagine, you create.",
+      "patterns": ["what you think you become", "what you feel you attract", "what you imagine you create"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Modern New Thought / 'Law of Attraction' slogan that conflicts with canonical teachings on conditionality and non-self (anattā).",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. නූතන 'ආකර්ෂණ නීතිය' (Law of Attraction) ආදර්ශ පාඨයක් වන අතර එය අනත්ත හා පටිච්චසමුප්පාද දහමට පටහැනිය.",
+      "closest_canonical": {
+        "ref": "Non-Self (Anattā) & Mind (Citta)",
+        "concept_id": "anatta",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=anatta"
+      }
+    },
+    {
+      "id": "better_than_thousand_hollow_words",
+      "status": "distorted_paraphrase",
+      "quote": "Better than a thousand hollow words is one word that brings peace.",
+      "patterns": ["better than a thousand hollow words", "one word that brings peace"],
+      "actual_origin_en": "Condensed modern English paraphrase of Dhammapada 100 (Sahassavagga), which specifically contrasts a thousand meaningless words with a single meaningful word of Dhamma hearing which one attains peace.",
+      "actual_origin_si": "ධම්මපදයේ සහස්සවග්ගයේ 100 වැනි ගාථාවේ සංක්ෂිප්ත නූතන ඉංග්‍රීසි අනුවාදයකි; මුල් ගාථාව අර්ථවත් ධර්ම පදයකින් ලැබෙන උපශමනය අවධාරණය කරයි.",
+      "closest_canonical": {
+        "ref": "Dhammapada 100 & Dhamma Hub",
+        "concept_id": "dhamma",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=dhamma"
+      }
+    },
+    {
+      "id": "change_is_never_painful",
+      "status": "fake_unattested",
+      "quote": "Change is never painful, only the resistance to change is painful.",
+      "patterns": ["change is never painful", "only the resistance to change is painful"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Contemporary self-help / coaching aphorism; canonical suttas instead analyze impermanence (anicca) and clinging directly as bases of dukkha.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. නූතන උපදේශන ආප්තෝපදේශයකි; මුල් සූත්‍ර අනිච්චතාව සහ තණ්හාව සෘජුවම දුක්ඛයට හේතුව ලෙස විග්‍රහ කරයි.",
+      "closest_canonical": {
+        "ref": "Impermanence (Anicca) in Tipiṭaka Cosmos",
+        "concept_id": "anicca",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=anicca"
+      }
     }
   ]
 }
