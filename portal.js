@@ -8,23 +8,31 @@
       navEcosystem: "Data & MCP",
       navPrinciples: "Principles",
       navGithub: "GitHub ↗",
-      searchEyebrow: "Universal Discovery · 753 Indexed Entries",
-      searchTitle: "Search Across Tipiṭaka & Jātaka",
+      searchEyebrow: "Universal Discovery · 765 Indexed Entries",
+      searchTitle: "Search Across Tipiṭaka, Jātaka & Historical Sites",
       searchSub:
-        "Jump directly to any canonical Tipiṭaka concept or Sinhala Jātaka catalogue entry in English, සිංහල, or Pāli.",
-      searchPlaceholder: "Search Nibbāna, තණ්හා, sati, JA28, Vessantara, 001…",
-      scopeAll: "All (753)",
+        "Jump directly to any canonical Tipiṭaka concept, Sinhala Jātaka catalogue entry, or South Asian historical site in English, සිංහල, or Pāli.",
+      searchPlaceholder: "Search Nibbāna, තණ්හා, JA28, Vessantara, Uruvelā, Anurādhapura…",
+      scopeAll: "All (765)",
       scopeConcepts: "Tipiṭaka Concepts (203)",
       scopeJatakas: "Jātaka Catalogue (550)",
       scopeVerified: "Verified Readers (30)",
+      scopePlaces: "Historical Sites (12)",
       tryLabel: "Try:",
       searchLoading: "Loading index…",
       searchError: "Unable to load search index right now.",
       searchNoMatch:
-        "No match in the 203 indexed canonical concepts or 550 Sinhala Jātaka catalogue entries. Absence here does not imply absence from Buddhist texts.",
+        "No match in the 203 canonical concepts, 550 Jātaka catalogue entries, or 12 historical pilot sites. Absence here does not imply absence from Buddhist texts.",
       badgeTipitaka: "Tipiṭaka Cosmos ↗",
       badgeJatakaVerified: "Jātaka Cosmos · Verified ↗",
       badgeJatakaQueued: "Jātaka Catalogue · Queued ↗",
+      badgeHistorical: "Historical Atlas ↗",
+      historicalBadge: "Historical Gazetteer · v0.1",
+      historicalDesc:
+        "An evidence-tiered geographic atlas and accessible bilingual SVG map keeping early canonical attestations, commentarial/chronicle traditions, and archaeological status visibly separated across classical Buddhist sites.",
+      mSites: "pilot South Asian sites",
+      mLayers: "distinct evidence layers",
+      mRegions: "regions (India/Nepal & Lanka)",
       themeDay: "Parchment",
       themeNight: "Celestial",
       heroEyebrow: "Evidence-First Digital Humanities",
@@ -99,23 +107,31 @@
       navEcosystem: "දත්ත සහ MCP",
       navPrinciples: "මූලධර්ම",
       navGithub: "GitHub ↗",
-      searchEyebrow: "සමස්ත ගවේෂණය · ඇතුළත් කිරීම් 753",
-      searchTitle: "ත්‍රිපිටකය සහ ජාතක කතා තුළ සොයන්න",
+      searchEyebrow: "සමස්ත ගවේෂණය · ඇතුළත් කිරීම් 765",
+      searchTitle: "ත්‍රිපිටකය, ජාතක සහ ඓතිහාසික ස්ථාන සොයන්න",
       searchSub:
-        "ඉංග්‍රීසි, සිංහල හෝ පාලි භාෂාවෙන් ඕනෑම ත්‍රිපිටක සංකල්පයක් හෝ ජාතක කතාවක් වෙත සෘජුව පිවිසෙන්න.",
-      searchPlaceholder: "Nibbāna, තණ්හා, සති, JA28, වෙස්සන්තර, 001 සොයන්න…",
-      scopeAll: "සියල්ල (753)",
+        "ඉංග්‍රීසි, සිංහල හෝ පාලි භාෂාවෙන් ඕනෑම ත්‍රිපිටක සංකල්පයක්, ජාතක කතාවක් හෝ ඓතිහාසික ස්ථානයක් වෙත සෘජුව පිවිසෙන්න.",
+      searchPlaceholder: "Nibbāna, තණ්හා, JA28, වෙස්සන්තර, උරුවෙලා, අනුරාධපුර සොයන්න…",
+      scopeAll: "සියල්ල (765)",
       scopeConcepts: "ත්‍රිපිටක සංකල්ප (203)",
       scopeJatakas: "ජාතක නාමාවලිය (550)",
       scopeVerified: "සත්‍යාපිත පාඨක (30)",
+      scopePlaces: "ඓතිහාසික ස්ථාන (12)",
       tryLabel: "උදාහරණ:",
       searchLoading: "සූචිය පූරණය වෙමින් පවතී…",
       searchError: "සෙවුම් සූචිය පූරණය කිරීමට නොහැකි විය.",
       searchNoMatch:
-        "සුචිගත සංකල්ප 203 සහ ජාතක නාමාවලිය 550 තුළ ගැළපීමක් හමු නොවීය.",
+        "සුචිගත සංකල්ප 203, ජාතක නාමාවලිය 550 සහ ඓතිහාසික ස්ථාන 12 තුළ ගැළපීමක් හමු නොවීය.",
       badgeTipitaka: "ත්‍රිපිටක කොස්මෝස් ↗",
       badgeJatakaVerified: "ජාතක කොස්මෝස් · සත්‍යාපිතයි ↗",
       badgeJatakaQueued: "ජාතක නාමාවලිය · පොරොත්තු ↗",
+      badgeHistorical: "ඓතිහාසික සිතියම ↗",
+      historicalBadge: "ඓතිහාසික ගැසටියරය · v0.1",
+      historicalDesc:
+        "මුල් පිටක සාක්ෂි, අටුවා/වංශකථා සම්ප්‍රදාය සහ පුරාවිද්‍යාත්මක තත්ත්වය වෙන් වෙන්ව දක්වන බෞද්ධ ඓතිහාසික භූගෝලීය සිතියම.",
+      mSites: "නියමු දකුණු ආසියානු ස්ථාන",
+      mLayers: "වෙනම සාක්ෂි ස්තර",
+      mRegions: "කලාප (ඉන්දියාව/නේපාලය සහ ශ්‍රී ලංකාව)",
       themeDay: "පුස්කොළ තේමාව",
       themeNight: "අඳුරු තේමාව",
       heroEyebrow: "මූලාශ්‍ර-මූලික ඩිජිටල් මානව ශාස්ත්‍ර",
@@ -425,6 +441,24 @@
       }
     }
 
+    if (scope === "all" || scope === "places") {
+      for (const p of index.places || []) {
+        let score = q ? 0 : scope === "places" ? 40 : 0;
+        if (q) {
+          const fields = [p.id, p.en, p.si, p.pi, p.pl, p.loc, p.r];
+          for (const f of fields) {
+            if (!f) continue;
+            const fl = String(f).normalize("NFC").toLowerCase();
+            const ff = fold(f);
+            if (fl === qLower || ff === qFold) score = Math.max(score, 100);
+            else if (fl.startsWith(qLower) || ff.startsWith(qFold)) score = Math.max(score, 65);
+            else if (fl.includes(qLower) || ff.includes(qFold)) score = Math.max(score, 35);
+          }
+        }
+        if (score > 0) hits.push({ kind: "place", score: score + 2, item: p });
+      }
+    }
+
     hits.sort((a, b) => b.score - a.score);
     return hits;
   }
@@ -434,7 +468,7 @@
     const q = searchInput.value.trim();
     searchClear.hidden = !q;
 
-    if (!q && activeScope !== "verified") {
+    if (!q && activeScope !== "verified" && activeScope !== "places") {
       searchResults.hidden = true;
       searchResults.innerHTML = "";
       searchStatus.textContent = "";
@@ -473,6 +507,18 @@
             <div class="result-title">${escapeHtml(mainTitle)}</div>
             <div class="result-sub">${escapeHtml(subTitle)}</div>
             <div class="result-meta">${escapeHtml(aliasLine)}</div>
+          </a>`;
+        }
+        if (h.kind === "place") {
+          const p = h.item;
+          const href = `https://dhamma-atlas-historical.web.app/?place=${encodeURIComponent(p.id)}&lang=${si ? "si" : "en"}`;
+          const mainTitle = si ? p.si : p.en;
+          const subTitle = `${p.pi} · ${p.pl}`;
+          return `<a class="result-card" href="${href}" target="_blank" rel="noopener noreferrer">
+            <div class="result-top"><span class="result-badge result-badge-verified">${escapeHtml(dict.badgeHistorical)}</span><span>${escapeHtml(p.r)}</span></div>
+            <div class="result-title">${escapeHtml(mainTitle)}</div>
+            <div class="result-sub">${escapeHtml(subTitle)}</div>
+            <div class="result-meta">${escapeHtml(p.loc)} · ${escapeHtml(p.as.replace(/_/g, " "))}</div>
           </a>`;
         }
         const j = h.item;
@@ -535,7 +581,7 @@
     langButtons.forEach((btn) => {
       btn.addEventListener("click", () => {
         searchInput.placeholder = I18N[currentLang].searchPlaceholder;
-        if (searchInput.value.trim() || activeScope === "verified") runSearch();
+        if (searchInput.value.trim() || activeScope === "verified" || activeScope === "places") runSearch();
       });
     });
     document.addEventListener("keydown", (e) => {

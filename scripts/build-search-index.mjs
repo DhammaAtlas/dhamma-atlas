@@ -105,7 +105,7 @@ async function loadJson(localRel, remoteUrl) {
 }
 
 async function main() {
-  const [coreGraph, storiesDoc, catalogueDoc] = await Promise.all([
+  const [coreGraph, storiesDoc, catalogueDoc, placesDoc] = await Promise.all([
     loadJson(
       '../dhamma-ontology/ontology/canonical-concepts.json',
       'https://raw.githubusercontent.com/DhammaAtlas/tipitaka-release-assets/main/data/core_graph.json'
@@ -117,6 +117,10 @@ async function main() {
     loadJson(
       '../jataka-knowledge-graph/packs/catalogue/catalogue.json',
       'https://raw.githubusercontent.com/DhammaAtlas/jataka-knowledge-graph/main/packs/catalogue/catalogue.json'
+    ),
+    loadJson(
+      '../buddhist-historical-atlas/data/places.json',
+      'https://raw.githubusercontent.com/DhammaAtlas/buddhist-historical-atlas/main/data/places.json'
     ),
   ]);
 
@@ -160,15 +164,28 @@ async function main() {
     };
   });
 
+  const places = (placesDoc.places ?? []).map((p) => ({
+    id: p.id,
+    en: p.names.en,
+    si: p.names.si,
+    pi: p.names.pi,
+    pl: p.names.pi_latn,
+    r: p.region,
+    loc: p.modern_locality.en,
+    as: p.archaeological_horizon.status,
+  }));
+
   const payload = {
     schema_version: 1,
     counts: {
       concepts: concepts.length,
       jatakas: jatakas.length,
       verified_jatakas: jatakas.filter((j) => j.id !== null).length,
+      places: places.length,
     },
     concepts,
     jatakas,
+    places,
   };
 
   const outPath = path.join(ROOT, 'search-index.json');
@@ -184,7 +201,7 @@ async function main() {
   const sha = crypto.createHash('sha256').update(nextJson, 'utf8').digest('hex').slice(0, 12);
   console.log(
     `Built search-index.json (${Buffer.byteLength(nextJson, 'utf8')} bytes, sha256=${sha}...): ` +
-      `${payload.counts.concepts} concepts, ${payload.counts.jatakas} Jātakas (${payload.counts.verified_jatakas} verified).`
+      `${payload.counts.concepts} concepts, ${payload.counts.jatakas} Jātakas (${payload.counts.verified_jatakas} verified), ${payload.counts.places} historical sites.`
   );
 }
 
