@@ -16,6 +16,9 @@
 ## Public Machine-Readable Data & Endpoints
 
 - Public Read-Only MCP (Tipiṭaka Cosmos, stateless Streamable HTTP, no API key): https://dhammapada-cosmos.laceypigeon64.chatgpt.site/api/mcp
+- Unified 11-Tool Read-Only MCP Server (stdio + Streamable HTTP, zero-dep MIT): https://github.com/DhammaAtlas/dhamma-research-mcp
+- Reusable Source-Grounded Buddhist Research AI Skill (`SKILL.md`): https://raw.githubusercontent.com/DhammaAtlas/dhamma-research-mcp/main/skills/dhamma-atlas-research/SKILL.md
+- Shared Canonical Ontology (203 concepts + 82 contextual phrases, SHA-256 pinned): https://github.com/DhammaAtlas/dhamma-ontology
 - Portal Live Release Stats JSON: https://dhamma-atlas-nibbana.web.app/stats.json
 - Portal Universal Search Index JSON (203 concepts + 550 Jātakas + 12 places, quote-free): https://dhamma-atlas-nibbana.web.app/search-index.json
 - Historical Atlas Gazetteer JSON (12 evidence-tiered sites): https://dhamma-atlas-historical.web.app/places.json
@@ -42,5 +45,7 @@
 - Tipiṭaka Cosmos: https://github.com/DhammaAtlas/tipitaka-knowledge-graph
 - Jātaka Cosmos: https://github.com/DhammaAtlas/jataka-knowledge-graph
 - Buddhist Historical Atlas: https://github.com/DhammaAtlas/buddhist-historical-atlas
+- Dhamma Ontology (`@dhamma-atlas/ontology`): https://github.com/DhammaAtlas/dhamma-ontology
+- Dhamma Research MCP (`@dhamma-atlas/research-mcp` + AI Skill): https://github.com/DhammaAtlas/dhamma-research-mcp
 - Tipiṭaka Release Assets: https://github.com/DhammaAtlas/tipitaka-release-assets
 - Organization Profile & Governance: https://github.com/DhammaAtlas/.github
