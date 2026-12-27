@@ -160,6 +160,59 @@
 
   let currentLang = "en";
   let currentTheme = "dark";
+  let liveStats = null;
+
+  const fmt = (n) => (Number.isFinite(n) ? n.toLocaleString("en-GB") : String(n));
+
+  function applyStats(stats) {
+    if (!stats) return;
+    liveStats = stats;
+    const tip = stats.tipitaka || {};
+    const jat = stats.jataka || {};
+    const lookup = {
+      "tipitaka.canonical_books": tip.canonical_books,
+      "tipitaka.exact_receipts": tip.exact_receipts,
+      "tipitaka.verified_edges": tip.verified_edges,
+      "tipitaka.semantic_claims": tip.semantic_claims,
+      "tipitaka.cross_text_hubs": tip.cross_text_hubs,
+      "jataka.catalogue_titles": jat.catalogue_titles,
+      "jataka.verified_stories": jat.verified_stories,
+      "jataka.complete_english_readers": jat.complete_english_readers,
+    };
+    document.querySelectorAll("[data-stat]").forEach((el) => {
+      const val = lookup[el.getAttribute("data-stat")];
+      if (val !== undefined && val !== null) el.textContent = fmt(val);
+    });
+    if (tip.physical_shards) {
+      I18N.en.statShards = `(${fmt(tip.physical_shards)} shards)`;
+      I18N.si.statShards = `(කොටස් ${fmt(tip.physical_shards)})`;
+    }
+    if (jat.verified_stories) {
+      I18N.en.statVerified = `(${fmt(jat.verified_stories)} verified)`;
+      I18N.si.statVerified = `(${fmt(jat.verified_stories)} සත්‍යාපිතයි)`;
+    }
+    if (tip.release) {
+      I18N.en.tipitakaBadge = `Canonical Graph · ${tip.release}`;
+      I18N.si.tipitakaBadge = `ත්‍රිපිටක සිතියම · ${tip.release}`;
+    }
+    if (jat.release) {
+      I18N.en.jatakaBadge = `Narrative & Reader · ${jat.release}`;
+      I18N.si.jatakaBadge = `ජාතක පාඨකය · ${jat.release}`;
+    }
+    const dict = I18N[currentLang];
+    ["statShards", "statVerified", "tipitakaBadge", "jatakaBadge"].forEach((key) => {
+      document.querySelectorAll(`[data-i18n="${key}"]`).forEach((el) => {
+        if (dict[key]) el.textContent = dict[key];
+      });
+    });
+  }
+
+  fetch("./stats.json", { cache: "no-cache" })
+    .then((res) => (res.ok ? res.json() : null))
+    .then((json) => {
+      if (json) applyStats(json);
+    })
+    .catch(() => {});
 
   function applyTheme(theme) {
     currentTheme = theme === "light" ? "light" : "dark";

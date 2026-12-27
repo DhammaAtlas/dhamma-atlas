@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "tipitaka": {
+    "release": "v151",
+    "canonical_books": 13,
+    "physical_shards": 98,
+    "exact_receipts": 16159,
+    "verified_edges": 29619,
+    "semantic_claims": 1189,
+    "cross_text_hubs": 198,
+    "canonical_concepts": 203,
+    "completed_at": "2026-12-27T15:40:52.159776+00:00"
+  },
+  "jataka": {
+    "release": "v76",
+    "catalogue_titles": 550,
+    "verified_stories": 30,
+    "complete_english_readers": 16,
+    "modern_sinhala_drafts": 15
+  }
+}
