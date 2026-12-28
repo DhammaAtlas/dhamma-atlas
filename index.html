@@ -22,6 +22,62 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Noto+Sans+Sinhala:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://dhamma-atlas-nibbana.web.app/#org",
+        "name": "DhammaAtlas",
+        "alternateName": "ධම්ම ඇට්ලස්",
+        "url": "https://dhamma-atlas-nibbana.web.app/",
+        "sameAs": [
+          "https://github.com/DhammaAtlas",
+          "https://dhamma-atlas-tipitaka.web.app/",
+          "https://dhamma-atlas-jataka.web.app/",
+          "https://dhamma-atlas-historical.web.app/"
+        ],
+        "description": "Open-source digital humanities infrastructure for studying classical Pāli and Sinhala Theravāda Buddhist texts with source-pinned citations."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://dhamma-atlas-nibbana.web.app/#website",
+        "name": "DhammaAtlas · Open Pāli & Sinhala Reference Archive",
+        "url": "https://dhamma-atlas-nibbana.web.app/",
+        "inLanguage": ["en", "si", "pi"],
+        "publisher": { "@id": "https://dhamma-atlas-nibbana.web.app/#org" },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://dhamma-atlas-nibbana.web.app/verify/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Dataset",
+        "name": "DhammaAtlas Universal Pāli & Sinhala Reference Index",
+        "description": "Quote-free, SHA-256-verified multilingual index uniting 214 Buddha Jayanthi Tipiṭaka canonical concepts, the 550-title Sinhala Jātaka catalogue, and 30 evidence-tiered South and Southeast Asian historical sites.",
+        "url": "https://dhamma-atlas-nibbana.web.app/",
+        "license": "https://opensource.org/licenses/MIT",
+        "creator": { "@id": "https://dhamma-atlas-nibbana.web.app/#org" },
+        "inLanguage": ["en", "si", "pi"],
+        "isAccessibleForFree": true,
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://dhamma-atlas-nibbana.web.app/search-index.json"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://dhamma-atlas-nibbana.web.app/verify/misattributions.json"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#universal-search" data-i18n="skip">Skip to catalogue search</a>

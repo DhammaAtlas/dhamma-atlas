@@ -1,21 +1,25 @@
 (() => {
   const I18N = {
     en: {
-      brandSub: "Quote & Citation Verifier",
+      brandSub: "Quote & Passage Verifier",
       navPortal: "Portal",
       navPathways: "Pathways",
       navDaily: "Daily Study",
       navDev: "Developers",
       themeDay: "Parchment",
       themeNight: "Obsidian",
-      ledgerHeading: "Documented Misattributions Ledger (18 Entries)",
+      ledgerHeading: "Documented Misattributions Ledger (40 Entries)",
       ledgerSub: "Click any quote to inspect its origin & canonical parallel",
-      eyebrow: "Evidence-First Verification · Zero Hallucination",
+      filterAll: "All",
+      filterFake: "Not in Canon",
+      filterParaphrase: "Distorted Paraphrase",
+      ledgerSearchPlaceholder: "Filter 40 quotes by keyword…",
+      eyebrow: "Evidence-First Verification · Line-by-Line Passage Audit",
       heroTitle: "Is This Really in the Canon?",
       heroLead:
-        'Paste a viral "Buddha said…" quote, a Pāli or Sinhala passage, a sutta reference (like MN10 or AN3.65), a Jātaka ID, or a dhamma: URN. DhammaAtlas checks our curated 18-entry misattribution ledger, resolves exact verified citations, and highlights attested canonical concepts.',
-      inputLabel: "Paste quote, passage, sutta code, or citation ID",
-      placeholder: 'e.g. "Holding on to anger is like drinking poison..." or "MN10" or "dhamma:jataka/ja28" or "තණ්හා සහ දුක්ඛ"',
+        'Paste a viral "Buddha said…" quote, a multi-sentence English/Pāli/Sinhala passage, a sutta reference (MN10, AN3.65, SN36.21), a Jātaka ID, or a dhamma: URN. DhammaAtlas audits each line against our 40-entry misattribution ledger, resolves exact citations, and links attested canonical concepts.',
+      inputLabel: "Paste quote, multi-sentence passage, sutta code, or citation ID",
+      placeholder: 'e.g. "Holding on to anger is like drinking poison..." or paste a multi-sentence post with MN10 / AN3.65 / තණ්හා',
       btnVerify: "Verify Passage",
       btnShare: "Copy Share Link",
       btnShareCopied: "Link Copied!",
@@ -29,6 +33,9 @@
       tagFake: "Not in the Pāli Canon · Misattributed",
       tagParaphrase: "Distorted / Loose Paraphrase",
       tagNoMatch: "No Direct Match in Local Index",
+      tagPassageAudit: "Line-by-Line Passage Audit",
+      auditHeading: "Sentence-by-Sentence Breakdown",
+      auditNeutral: "No flag or indexed term in this line (verify manually in primary canon)",
       openExplorer: "Open verified record in explorer ↗",
       originLabel: "Documented origin:",
       siNoteLabel: "සිංහල සටහන:",
@@ -46,14 +53,18 @@
       navDev: "සංවර්ධකයින්",
       themeDay: "පුස්කොළ",
       themeNight: "අඳුරු",
-      ledgerHeading: "වාර්තාගත වැරදි ආරෝපණ ලේඛනය (18)",
+      ledgerHeading: "වාර්තාගත වැරදි ආරෝපණ ලේඛනය (40)",
       ledgerSub: "මූලාශ්‍රය සහ පිටක සමාන්තරය බැලීමට ඕනෑම පාඨයක් තෝරන්න",
-      eyebrow: "මූලාශ්‍ර-මූලික සත්‍යාපනය · ප්‍රබන්ධ රහිතයි",
+      filterAll: "සියල්ල",
+      filterFake: "පිටකයේ නැත",
+      filterParaphrase: "විකෘති අනුවාද",
+      ledgerSearchPlaceholder: "ලේඛනය පෙරහන් කරන්න…",
+      eyebrow: "මූලාශ්‍ර-මූලික සත්‍යාපනය · පේළියෙන් පේළිය පාඨ පරීක්ෂාව",
       heroTitle: "මෙය සැබවින්ම ත්‍රිපිටකයේ තිබේද?",
       heroLead:
-        "සමාජ මාධ්‍යවල පැතිරෙන 'බුදුන් වදාළ' උපුටා දැක්වීමක්, පාලි හෝ සිංහල පාඨයක්, සූත්‍ර යොමුවක් (උදා: MN10, AN3.65), ජාතක අංකයක් හෝ dhamma: URN එකක් මෙහි යොදන්න.",
-      inputLabel: "පාඨය, සූත්‍ර යොමුව හෝ URN අංකය ඇතුළත් කරන්න",
-      placeholder: 'උදා: "Holding on to anger..." හෝ "MN10" හෝ "dhamma:jataka/ja28" හෝ "තණ්හා සහ දුක්ඛ"',
+        "සමාජ මාධ්‍යවල පැතිරෙන 'බුදුන් වදාළ' උපුටා දැක්වීමක්, බහු-වාක්‍ය සිංහල/පාලි/ඉංග්‍රීසි පාඨයක්, සූත්‍ර යොමුවක් (MN10, AN3.65, SN36.21), ජාතක අංකයක් හෝ dhamma: URN එකක් මෙහි යොදන්න.",
+      inputLabel: "පාඨය, බහු-වාක්‍ය ඡේදය, සූත්‍ර යොමුව හෝ URN අංකය ඇතුළත් කරන්න",
+      placeholder: 'උදා: "Holding on to anger..." හෝ MN10 / AN3.65 / තණ්හා සහිත ඡේදයක් අලවන්න',
       btnVerify: "පාඨය පරීක්ෂා කරන්න",
       btnShare: "සබැඳිය පිටපත් කරන්න",
       btnShareCopied: "සබැඳිය පිටපත් විය!",
@@ -67,6 +78,9 @@
       tagFake: "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ · වැරදි ආරෝපණයකි",
       tagParaphrase: "විකෘති වූ / නිදහස් සාරාංශයකි",
       tagNoMatch: "ප්‍රාදේශීය සූචියේ සෘජු ගැළපීමක් නැත",
+      tagPassageAudit: "පේළියෙන් පේළිය පාඨ පරීක්ෂාව",
+      auditHeading: "වාක්‍යයෙන් වාක්‍යය විශ්ලේෂණය",
+      auditNeutral: "මෙම වාක්‍යයේ විශේෂ ගැළපීමක් නැත (මුල් පිටකයෙන් පරීක්ෂා කරන්න)",
       openExplorer: "සත්‍යාපිත වාර්තාව විවෘත කරන්න ↗",
       originLabel: "වාර්තාගත මූලාශ්‍රය (EN):",
       siNoteLabel: "සිංහල සටහන:",
@@ -93,6 +107,8 @@
   const statusEl = document.getElementById("verify-status");
   const outputEl = document.getElementById("verify-output");
   const ledgerListEl = document.getElementById("ledger-list");
+  const ledgerSearchEl = document.getElementById("ledger-search");
+  const ledgerFilterBtns = Array.from(document.querySelectorAll("[data-ledger-filter]"));
   const themeBtn = document.getElementById("theme-toggle");
   const themeIcon = document.getElementById("theme-icon");
   const langButtons = [document.getElementById("lang-en"), document.getElementById("lang-si")];
@@ -107,6 +123,8 @@
 
   let currentLang = params.get("lang") === "si" || params.get("lang") === "en" ? params.get("lang") : savedLang || "en";
   let currentTheme = savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
+  let ledgerFilter = "all";
+  let ledgerQuery = "";
 
   let indexData = null;
   let ledgerData = null;
@@ -131,11 +149,46 @@
     if (!ledgerListEl || !ledgerData?.entries) return;
     const dict = I18N[currentLang];
     const si = currentLang === "si";
-    ledgerListEl.innerHTML = ledgerData.entries
+    const allEntries = ledgerData.entries;
+    const fakeCount = allEntries.filter((e) => e.status === "fake_unattested").length;
+    const paraCount = allEntries.filter((e) => e.status === "distorted_paraphrase").length;
+
+    const filterCounts = {
+      all: `${dict.filterAll} (${allEntries.length})`,
+      fake_unattested: `${dict.filterFake} (${fakeCount})`,
+      distorted_paraphrase: `${dict.filterParaphrase} (${paraCount})`,
+    };
+    ledgerFilterBtns.forEach((b) => {
+      const f = b.dataset.ledgerFilter;
+      if (filterCounts[f]) b.textContent = filterCounts[f];
+      b.setAttribute("aria-pressed", String(f === ledgerFilter));
+    });
+
+    const headingEl = document.getElementById("ledger-heading");
+    if (headingEl) {
+      headingEl.textContent = si
+        ? `වාර්තාගත වැරදි ආරෝපණ ලේඛනය (${allEntries.length})`
+        : `Documented Misattributions Ledger (${allEntries.length} Entries)`;
+    }
+
+    const qFold = fold(ledgerQuery);
+    const visible = allEntries.filter((e) => {
+      if (ledgerFilter !== "all" && e.status !== ledgerFilter) return false;
+      if (!qFold) return true;
+      const hay = fold(`${e.quote} ${e.actual_origin_en} ${e.actual_origin_si} ${e.closest_canonical?.ref || ""}`);
+      return hay.includes(qFold);
+    });
+
+    if (!visible.length) {
+      ledgerListEl.innerHTML = `<p style="color:var(--muted);font-size:0.9rem;padding:1rem 0;">No ledger entries match that filter.</p>`;
+      return;
+    }
+
+    ledgerListEl.innerHTML = visible
       .map((e) => {
         const isFake = e.status === "fake_unattested";
         const tag = isFake ? dict.tagFake : dict.tagParaphrase;
-        return `<button type="button" class="ledger-row-btn" data-ledger-quote="${esc(e.quote)}" style="text-align:left;background:transparent;border:0;border-bottom:1px solid var(--line);padding:0.8rem 0;cursor:pointer;display:grid;gap:0.2rem;color:var(--ink);">
+        return `<button type="button" class="ledger-row-btn" data-ledger-quote="${esc(e.quote)}">
           <span style="font-size:0.72rem;font-weight:600;color:${isFake ? "#e58367" : "var(--gold)"};">${esc(tag)}</span>
           <span style="font-family:var(--font-serif);font-size:1.06rem;">“${esc(e.quote)}”</span>
           <span style="font-size:0.83rem;color:var(--muted);">${esc(si ? e.actual_origin_si : e.actual_origin_en)}</span>
@@ -169,6 +222,7 @@
       if (dict[key]) el.textContent = dict[key];
     });
     input.placeholder = dict.placeholder;
+    if (ledgerSearchEl) ledgerSearchEl.placeholder = dict.ledgerSearchPlaceholder;
     langButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === currentLang)));
     applyTheme(currentTheme);
     updateReadyStatus();
@@ -225,6 +279,50 @@
       };
     }
     return null;
+  }
+
+  function extractEmbeddedRefs(text) {
+    const found = [];
+    const seen = new Set();
+    const suttaRe = /\b(?:dn|mn|sn|an|ud|snp|iti|kp|dhp|thag|thig)\s*\d+(?:\.\d+)?\b/gi;
+    for (const m of text.matchAll(suttaRe)) {
+      const parsed = parsePaliSuttaRef(m[0]);
+      if (parsed && !seen.has(parsed.uid)) {
+        seen.add(parsed.uid);
+        found.push({
+          kind: "sutta",
+          uid: parsed.uid,
+          label: currentLang === "si" ? parsed.labelSi : parsed.labelEn,
+          url: `https://suttacentral.net/${encodeURIComponent(parsed.scSlug)}`,
+        });
+      }
+    }
+    const urnRe = /\bdhamma:(?:concept|jataka|place|tipitaka)\/[a-z0-9_#.-]+\b/gi;
+    for (const m of text.matchAll(urnRe)) {
+      const res = resolveUrnOrId(m[0]);
+      if (res && !seen.has(res.urn)) {
+        seen.add(res.urn);
+        found.push({ kind: res.kind, uid: res.urn, label: res.title, url: res.url });
+      }
+    }
+    return found;
+  }
+
+  function splitPassageSentences(raw) {
+    const lines = raw
+      .split(/\r?\n+/)
+      .map((l) => l.trim())
+      .filter(Boolean);
+    const out = [];
+    for (const line of lines) {
+      // Split sentence boundaries without breaking sutta decimals like AN 3.65 or SN 36.21
+      const parts = line.split(/(?<=[.!?।])\s+(?=[A-Z“"'\u0D80-\u0DFF])/);
+      for (const p of parts) {
+        const clean = p.trim();
+        if (clean) out.push(clean);
+      }
+    }
+    return out;
   }
 
   async function loadAll() {
@@ -349,6 +447,82 @@
     return found.slice(0, 18);
   }
 
+  function renderPassageAuditBlock(sentences, dict, si) {
+    let flaggedCount = 0;
+    let refCount = 0;
+    let conceptLineCount = 0;
+
+    const rowsHtml = sentences
+      .slice(0, 30)
+      .map((sent, idx) => {
+        const sNorm = fold(sent);
+        const sMis = matchMisattributions(sNorm);
+        const sRefs = extractEmbeddedRefs(sent);
+        const sConcepts = scanCanonicalConcepts(sent, sNorm).slice(0, 6);
+
+        let rowCls = "row-neutral";
+        const notes = [];
+
+        if (sMis.length) {
+          flaggedCount += sMis.length;
+          const hasFake = sMis.some((m) => m.status === "fake_unattested");
+          rowCls = hasFake ? "row-fake" : "row-paraphrase";
+          for (const m of sMis) {
+            const label = m.status === "fake_unattested" ? dict.tagFake : dict.tagParaphrase;
+            notes.push(
+              `<span style="color:${m.status === "fake_unattested" ? "#f19980" : "var(--gold)"};font-weight:600;">${esc(label)}</span> · <a href="${esc(m.closest_canonical.url)}" target="_blank" rel="noopener noreferrer">${esc(m.closest_canonical.ref)} ↗</a>`
+            );
+          }
+        }
+        if (sRefs.length) {
+          refCount += sRefs.length;
+          if (rowCls === "row-neutral") rowCls = "row-verified";
+          for (const r of sRefs) {
+            notes.push(`<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.label)} ↗</a>`);
+          }
+        }
+        if (sConcepts.length) {
+          conceptLineCount += 1;
+          if (rowCls === "row-neutral") rowCls = "row-verified";
+          notes.push(
+            sConcepts
+              .map(
+                (c) =>
+                  `<a href="https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${currentLang}" target="_blank" rel="noopener noreferrer">${esc(si ? c.si : c.en)} (${esc(c.pi)})</a>`
+              )
+              .join(" · ")
+          );
+        }
+        if (!notes.length) {
+          notes.push(`<span>${esc(dict.auditNeutral)}</span>`);
+        }
+
+        return `
+          <div class="audit-row ${rowCls}">
+            <span class="audit-num">${String(idx + 1).padStart(2, "0")}</span>
+            <div>
+              <p class="audit-text">${esc(sent)}</p>
+              <div class="audit-meta">${notes.join(" <span>|</span> ")}</div>
+            </div>
+          </div>
+        `;
+      })
+      .join("");
+
+    const summaryHtml = si
+      ? `<span><strong>${sentences.length}</strong> වාක්‍ය පරීක්ෂා කෙරිණි</span><span><strong>${flaggedCount}</strong> වැරදි ආරෝපණ / අනුවාද</span><span><strong>${refCount}</strong> සූත්‍ර / URN යොමු</span><span><strong>${conceptLineCount}</strong> ධර්ම පද සහිත පේළි</span>`
+      : `<span><strong>${sentences.length}</strong> lines audited</span><span><strong>${flaggedCount}</strong> misattribution / paraphrase flags</span><span><strong>${refCount}</strong> sutta / URN refs resolved</span><span><strong>${conceptLineCount}</strong> lines with attested concepts</span>`;
+
+    return `
+      <article class="verdict verdict-verified">
+        <span class="verdict-tag tag-verified">${esc(dict.tagPassageAudit)}</span>
+        <h2>${esc(dict.auditHeading)}</h2>
+        <div class="audit-summary">${summaryHtml}</div>
+        <div class="audit-list">${rowsHtml}</div>
+      </article>
+    `;
+  }
+
   async function verify() {
     const raw = input.value.trim();
     if (!raw) {
@@ -367,7 +541,13 @@
     const totalEntries = indexData.counts.concepts + indexData.counts.jatakas + indexData.counts.places;
     const blocks = [];
 
-    // 1. Direct URN / Sutta Reference / ID resolution
+    // 0. Line-by-line passage audit when multiple lines or sentences are pasted
+    const sentences = splitPassageSentences(raw);
+    if (sentences.length > 1) {
+      blocks.push(renderPassageAuditBlock(sentences, dict, si));
+    }
+
+    // 1. Direct URN / Sutta Reference / ID resolution (or embedded refs in a passage)
     const resolved = resolveUrnOrId(raw);
     if (resolved) {
       const tag = resolved.kind === "sutta" ? dict.tagSutta : dict.tagVerified;
@@ -450,6 +630,19 @@
 
   langButtons.forEach((b) => b.addEventListener("click", () => applyLang(b.dataset.lang)));
   themeBtn.addEventListener("click", () => applyTheme(currentTheme === "light" ? "dark" : "light"));
+
+  ledgerFilterBtns.forEach((b) =>
+    b.addEventListener("click", () => {
+      ledgerFilter = b.dataset.ledgerFilter;
+      renderLedgerIndex();
+    })
+  );
+  if (ledgerSearchEl) {
+    ledgerSearchEl.addEventListener("input", () => {
+      ledgerQuery = ledgerSearchEl.value;
+      renderLedgerIndex();
+    });
+  }
 
   runBtn.addEventListener("click", verify);
   clearBtn.addEventListener("click", () => {

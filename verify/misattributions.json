@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scope_note": "Curated scholarly reference ledger of widely circulated English and Sinhala quotes frequently misattributed to the Buddha or paraphrased loosely from canonical texts. Always inspect the primary Pāli source.",
+  "scope_note": "Curated scholarly reference ledger of 40 widely circulated English and Sinhala quotes frequently misattributed to the Buddha or paraphrased loosely from canonical texts. Always inspect the primary Pāli source.",
   "entries": [
     {
       "id": "we_are_what_we_think",
@@ -234,6 +234,292 @@
         "ref": "Impermanence (Anicca) in Tipiṭaka Cosmos",
         "concept_id": "anicca",
         "url": "https://dhamma-atlas-tipitaka.web.app/?node=anicca"
+      }
+    },
+    {
+      "id": "mind_is_everything",
+      "status": "fake_unattested",
+      "quote": "The mind is everything. What you think you become.",
+      "patterns": ["the mind is everything"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Condensed 20th-century slogan misattributed to the Buddha; Dhammapada 1–2 states that mental states are led by mind (manopubbaṅgamā dhammā), not that reality is created by wishful thinking.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. ධම්මපද 1–2 ගාථා අතිසරල කරමින් පැතිරුණු නූතන ඉංග්‍රීසි ප්‍රකාශයකි.",
+      "closest_canonical": {
+        "ref": "Mind (Citta) & Dhammapada 1–2",
+        "concept_id": "citta",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=citta"
+      }
+    },
+    {
+      "id": "health_greatest_gift_truncated",
+      "status": "distorted_paraphrase",
+      "quote": "Health is the greatest gift, contentment the greatest wealth, faithfulness the best relationship.",
+      "patterns": ["health is the greatest gift", "contentment the greatest wealth", "faithfulness the best relationship"],
+      "actual_origin_en": "Loose and truncated rendering of Dhammapada 204 ('ārogyaparamā lābhā, santuṭṭhiparamaṃ dhanaṃ, vissāsaparamā ñāti, nibbānaṃ paramaṃ sukhaṃ'). Pāli 'vissāsa' means trust/confidence (not romantic faithfulness), and internet versions routinely drop the culminating fourth line: 'Nibbāna is the highest bliss.'",
+      "actual_origin_si": "ධම්මපද 204 වැනි ගාථාවේ ('ආරෝග්‍යපරමා ලාභා...') ලිහිල් හා අසම්පූර්ණ අනුවාදයකි. මෙහි 'විස්සාස' යනු විශ්වාසය වන අතර අවසන් පේළිය වන 'නිබ්බානං පරමං සුඛං' බොහෝ විට ඉවත් කර දැක්වේ.",
+      "closest_canonical": {
+        "ref": "Contentment (Santuṭṭhi) & Dhammapada 204",
+        "concept_id": "contentment",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=contentment"
+      }
+    },
+    {
+      "id": "deserve_your_love_and_affection",
+      "status": "fake_unattested",
+      "quote": "You yourself, as much as anybody in the entire universe, deserve your love and affection.",
+      "patterns": ["deserve your love and affection", "as much as anybody in the entire universe", "more deserving of your love and affection"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Modern formulation popularized by Sharon Salzberg (1995) as a contemporary reflection inspired by Udāna 5.1 (Mallikā Sutta), not a translation of a canonical saying.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. 1995 දී ෂැරොන් සෝල්ස්බර්ග් විසින් ජනප්‍රිය කළ නූතන ඉංග්‍රීසි ප්‍රකාශයකි.",
+      "closest_canonical": {
+        "ref": "Loving-Kindness (Mettā) in Tipiṭaka Cosmos",
+        "concept_id": "metta",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=metta"
+      }
+    },
+    {
+      "id": "in_the_end_only_three_things_matter",
+      "status": "fake_unattested",
+      "quote": "In the end, only three things matter: how much you loved, how gently you lived, and how gracefully you let go.",
+      "patterns": ["in the end only three things matter", "how much you loved how gently you lived", "how gracefully you let go"],
+      "actual_origin_en": "Written by Jack Kornfield in 'Buddha's Little Instruction Book' (1994), not a canonical Pāli sutta passage.",
+      "actual_origin_si": "1994 දී ජැක් කෝන්ෆීල්ඩ් රචනා කළ ප්‍රකාශයකි; පාලි පිටක සූත්‍ර පාඨයක් නොවේ.",
+      "closest_canonical": {
+        "ref": "Renunciation & Letting Go (Nekkhamma)",
+        "concept_id": "renunciation",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=renunciation"
+      }
+    },
+    {
+      "id": "hatred_does_not_cease_by_hatred_love",
+      "status": "distorted_paraphrase",
+      "quote": "Hatred does not cease by hatred, but only by love; this is the eternal rule.",
+      "patterns": ["hatred does not cease by hatred", "only by love this is the eternal rule", "hate cannot drive out hate"],
+      "actual_origin_en": "Popular 19th-century rendering of Dhammapada 5 ('na hi verena verāni sammanti idha kudācanaṃ, averena ca sammanti esa dhammo sanantano'). Pāli 'avera' literally means 'non-hostility / freedom from enmity' rather than romantic love.",
+      "actual_origin_si": "ධම්මපද 5 වැනි ගාථාවේ ('න හි වේරේන වේරානි...') ප්‍රචලිත ඉංග්‍රීසි අනුවාදයකි. පාලි 'අවේර' යන්නෙහි සෘජු අර්ථය වෛර නොකිරීම / අවෛරය යන්නයි.",
+      "closest_canonical": {
+        "ref": "Non-Hostility (Avera) & Dhammapada 5",
+        "concept_id": "avera",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=avera"
+      }
+    },
+    {
+      "id": "insincere_and_evil_friend_wild_beast",
+      "status": "fake_unattested",
+      "quote": "An insincere and evil friend is more to be feared than a wild beast; a wild beast may wound your body, but an evil friend will wound your mind.",
+      "patterns": ["insincere and evil friend is more to be feared than a wild beast", "wild beast may wound your body"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Modern maxim without a verified sutta source, though the Canon does emphasize cultivating noble friendship (kalyāṇamittatā, e.g., SN 45.2, Dhp 61, 78).",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. කල්‍යාණ මිත්‍ර ඇසුර පිළිබඳ සූත්‍ර ඇතත් මෙම වනසිව්පා උපමාව සත්‍යාපිත පිටක පාඨයක් නොවේ.",
+      "closest_canonical": {
+        "ref": "Good Friendship (Kalyāṇamittatā)",
+        "concept_id": "good_friendship",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=good_friendship"
+      }
+    },
+    {
+      "id": "drop_by_drop_water_pot_filled",
+      "status": "distorted_paraphrase",
+      "quote": "Drop by drop is the water pot filled. Likewise, the wise man, gathering it little by little, fills himself with good.",
+      "patterns": ["drop by drop is the water pot filled", "a jug fills drop by drop"],
+      "actual_origin_en": "Paraphrase of Dhammapada 122 ('udabindunipātena udakumbho pi pūrati'). Shortened quotes often omit its paired verse Dhp 121, which first warns against underestimating small unwholesome deeds (pāpa).",
+      "actual_origin_si": "ධම්මපද 122 වැනි ගාථාවේ ('උදබින්දුනිපාතේන...') සංක්ෂිප්ත අනුවාදයකි; එහි යුගල ගාථාව වන 121 වැනි ගාථාව කුඩා අකුසල් ගැන ද අවවාද කරයි.",
+      "closest_canonical": {
+        "ref": "Merit & Wholesome Accumulation (Puñña, Dhp 121–122)",
+        "concept_id": "punna",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=punna"
+      }
+    },
+    {
+      "id": "your_work_is_to_discover_your_work",
+      "status": "fake_unattested",
+      "quote": "Your work is to discover your work and then with all your heart to give yourself to it.",
+      "patterns": ["your work is to discover your work", "with all your heart to give yourself to it"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Modern motivational fabrication circulating online since the late 20th century.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. අන්තර්ජාලය හරහා පැතිරුණු නූතන ප්‍රබන්ධයකි.",
+      "closest_canonical": {
+        "ref": "Right Livelihood (Sammā Ājīva)",
+        "concept_id": "right_livelihood",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=right_livelihood"
+      }
+    },
+    {
+      "id": "purpose_in_life_find_your_purpose",
+      "status": "fake_unattested",
+      "quote": "Your purpose in life is to find your purpose and give your whole heart and soul to it.",
+      "patterns": ["your purpose in life is to find your purpose", "give your whole heart and soul to it"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Modern internet fabrication; early Pāli discourses do not speak of an eternal 'soul' or self-actualization career slogan.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. නූතන අන්තර්ජාල ප්‍රකාශයකි.",
+      "closest_canonical": {
+        "ref": "Right Effort (Sammā Vāyāma)",
+        "concept_id": "right_effort",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=right_effort"
+      }
+    },
+    {
+      "id": "to_understand_everything_is_to_forgive",
+      "status": "fake_unattested",
+      "quote": "To understand everything is to forgive everything.",
+      "patterns": ["to understand everything is to forgive everything"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Derived from the French literary aphorism 'tout comprendre, c'est tout pardonner' (popularized by Madame de Staël in 1807).",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. 1807 දී ප්‍රංශ සාහිත්‍යයෙන් පැතිරුණු ප්‍රකාශයකි.",
+      "closest_canonical": {
+        "ref": "Patience & Forbearance (Khanti)",
+        "concept_id": "patience",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=patience"
+      }
+    },
+    {
+      "id": "every_morning_born_again",
+      "status": "fake_unattested",
+      "quote": "Every morning we are born again. What we do today is what matters most.",
+      "patterns": ["every morning we are born again", "what we do today is what matters most"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Contemporary inspirational saying without any verified Tipiṭaka source.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. නූතන ආප්තෝපදේශයකි.",
+      "closest_canonical": {
+        "ref": "Heedfulness (Appamāda)",
+        "concept_id": "appamada",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=appamada"
+      }
+    },
+    {
+      "id": "do_not_overrate_envy_others",
+      "status": "distorted_paraphrase",
+      "quote": "Do not overrate what you have received, nor envy others. He who envies others does not obtain peace of mind.",
+      "patterns": ["do not overrate what you have received", "he who envies others does not obtain peace of mind"],
+      "actual_origin_en": "Close modern rendering of Dhammapada 365 (Bhikkhuvagga, 'salābhaṃ nātimaññeyya'), where the second half specifically states that an envious monastic does not attain concentration ('samādhiṃ nādhigacchati').",
+      "actual_origin_si": "ධම්මපද 365 වැනි ගාථාවේ ('සලාභං නාතිමඤ්ඤෙය්‍ය...') සමීප අනුවාදයකි; මුල් ගාථාව භික්ෂුවකගේ සමාධිය නොලැබීම පිළිබඳව විශේෂයෙන් දක්වයි.",
+      "closest_canonical": {
+        "ref": "Concentration (Samādhi) & Dhammapada 365",
+        "concept_id": "samadhi",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=samadhi"
+      }
+    },
+    {
+      "id": "no_one_saves_us_but_ourselves",
+      "status": "distorted_paraphrase",
+      "quote": "No one saves us but ourselves. No one can and no one may. We ourselves must walk the path.",
+      "patterns": ["no one saves us but ourselves", "we ourselves must walk the path"],
+      "actual_origin_en": "Poetic modern paraphrase combining Dhammapada 165 ('attā hi attano nātho') and Dhammapada 276 ('tumhehi kiccamātappaṃ, akkhātāro tathāgatā' — you yourselves must strive; Tathāgatas only point the way).",
+      "actual_origin_si": "ධම්මපද 165 ('අත්තා හි අත්තනෝ නාථෝ') සහ 276 ('තුම්හේහි කිච්චමාතප්පං') ගාථා එක් කර සැකසූ නූතන කාව්‍ය අනුවාදයකි.",
+      "closest_canonical": {
+        "ref": "Noble Eightfold Path & Dhammapada 276",
+        "concept_id": "eightfold_path",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=eightfold_path"
+      }
+    },
+    {
+      "id": "secret_of_health_mind_and_body",
+      "status": "fake_unattested",
+      "quote": "The secret of health for both mind and body is not to mourn for the past, not to worry about the future, but to live the present moment wisely and earnestly.",
+      "patterns": ["the secret of health for both mind and body", "not to mourn for the past", "live the present moment wisely and earnestly"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Modern wellness maxim loosely inspired by the Bhaddekaratta Sutta (MN 131), which teaches insight into present phenomena rather than a general health slogan.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. භද්දේකරත්ත සූත්‍රය ඇසුරින් සැකසුණු නූතන සෞඛ්‍ය ආප්තෝපදේශයකි.",
+      "closest_canonical": {
+        "ref": "Mindfulness (Sati) & MN 131",
+        "concept_id": "sati",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=sati"
+      }
+    },
+    {
+      "id": "silence_angry_man_with_love",
+      "status": "distorted_paraphrase",
+      "quote": "Silence the angry man with love. Silence the ill-natured man with kindness. Silence the miser with generosity. Silence the liar with truth.",
+      "patterns": ["silence the angry man with love", "silence the miser with generosity", "silence the liar with truth"],
+      "actual_origin_en": "Free modern paraphrase of Dhammapada 223 ('akkodhena jine kodhaṃ...'). The Pāli verb 'jine' means 'overcome/conquer' (with non-anger, goodness, giving, and truth), not 'silence'.",
+      "actual_origin_si": "ධම්මපද 223 වැනි ගාථාවේ ('අක්කෝධේන ජිනේ කෝධං...') නිදහස් අනුවාදයකි; මුල් පාලි 'ජිනේ' යනු නිහඬ කිරීම නොව ජය ගැනීමයි.",
+      "closest_canonical": {
+        "ref": "Overcoming Anger (Kodha, Dhp 223)",
+        "concept_id": "kodha",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=kodha"
+      }
+    },
+    {
+      "id": "nothing_is_forever_except_change",
+      "status": "fake_unattested",
+      "quote": "Nothing is forever except change.",
+      "patterns": ["nothing is forever except change", "the only constant in life is change"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Modern Heraclitus-derived maxim; canonical Theravāda distinguishes conditioned phenomena — all of which are impermanent ('sabbe saṅkhārā aniccā', Dhp 277) — from the unconditioned Nibbāna ('asaṅkhata').",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. සියලු සංස්කාරයන් අනිත්‍ය බව ('සබ්බේ සංඛාරා අනිච්චා') දහමේ දැක්වෙන අතර නිවන අසංඛත ධාතුවකි.",
+      "closest_canonical": {
+        "ref": "Impermanence (Anicca) & Unconditioned (Nibbāna)",
+        "concept_id": "anicca",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=anicca"
+      }
+    },
+    {
+      "id": "light_a_lamp_for_somebody",
+      "status": "fake_unattested",
+      "quote": "If you light a lamp for somebody, it will also brighten your path.",
+      "patterns": ["if you light a lamp for somebody", "it will also brighten your path"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Contemporary proverb often misattributed to the Buddha on social media.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. සමාජ මාධ්‍යවල පැතිරෙන නූතන ආප්තෝපදේශයකි.",
+      "closest_canonical": {
+        "ref": "Generosity (Dāna) in Tipiṭaka Cosmos",
+        "concept_id": "dana",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=dana"
+      }
+    },
+    {
+      "id": "endurance_difficult_disciplines",
+      "status": "fake_unattested",
+      "quote": "Endurance is one of the most difficult disciplines, but it is to the one who endures that the final victory comes.",
+      "patterns": ["endurance is one of the most difficult disciplines", "to the one who endures that the final victory comes"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Modern inspirational quote with no canonical sutta source; compare canonical Dhammapada 184 ('khantī paramaṃ tapo titikkhā' — patient endurance is the supreme austerity).",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. ධම්මපද 184 ('ඛන්ති පරමං තපෝ තිතික්ඛා') පාඨයට සමාන නූතන ප්‍රකාශයකි.",
+      "closest_canonical": {
+        "ref": "Patience (Khanti) & Dhammapada 184",
+        "concept_id": "patience",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=patience"
+      }
+    },
+    {
+      "id": "doubt_everything_find_your_own_light",
+      "status": "fake_unattested",
+      "quote": "Doubt everything. Find your own light.",
+      "patterns": ["doubt everything find your own light", "doubt everything"],
+      "actual_origin_en": "Not attested in the Pāli Canon. Modern slogan blending the distorted Kālāma paraphrase with the 'lamp/light' mistranslation of DN 16. In the Canon, chronic skeptical doubt (vicikicchā) is one of the five mental hindrances to be overcome through investigation and wisdom.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ සඳහන් නොවේ. පිටකයෙහි විචිකිච්ඡාව පංච නීවරණයක් ලෙස දක්වා ඇති අතර ප්‍රඥාවෙන් දහම් විමසීම උගන්වයි.",
+      "closest_canonical": {
+        "ref": "Doubt (Vicikicchā) & Five Hindrances",
+        "concept_id": "doubt",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=doubt"
+      }
+    },
+    {
+      "id": "you_only_lose_what_you_cling_to",
+      "status": "fake_unattested",
+      "quote": "You only lose what you cling to.",
+      "patterns": ["you only lose what you cling to"],
+      "actual_origin_en": "Not attested as a verbatim canonical quote. Concise contemporary aphorism summarizing a broader theme found in discourses such as Udāna 8.8 (Visākhā Sutta) on sorrow arising from what is held dear.",
+      "actual_origin_si": "සෘජු පාලි පිටක පාඨයක් නොවේ. ප්‍රිය දේ නිසා ශෝකය හටගන්නා බව දැක්වෙන උදාන 8.8 වැනි සූත්‍ර ඇසුරින් සැකසුණු නූතන ප්‍රකාශයකි.",
+      "closest_canonical": {
+        "ref": "Clinging (Upādāna) in Tipiṭaka Cosmos",
+        "concept_id": "clinging",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=clinging"
+      }
+    },
+    {
+      "id": "impermanence_means_no_effort_fatalism",
+      "status": "fake_unattested",
+      "quote": "Everything is impermanent, so striving or effort is pointless (සියල්ල අනිත්‍ය නිසා උත්සාහය නිෂ්ඵලය).",
+      "patterns": ["everything is impermanent so effort is pointless", "striving is pointless", "සියල්ල අනිත්‍ය නිසා", "උත්සාහය නිෂ්ඵල"],
+      "actual_origin_en": "Common fatalistic misconception directly contradicted by the Pāli Canon. The Buddha's final words in the Mahāparinibbāna Sutta (DN 16, 'vayadhammā saṅkhārā appamādena sampādetha') make impermanence the exact reason for diligent heedfulness, never passivity.",
+      "actual_origin_si": "පාලි ත්‍රිපිටකයේ දැක්වෙන දහමට පටහැනි වැරදි අවබෝධයකි. මහාපරිනිබ්බාන සූත්‍රයේ (DN 16) අවසන් බුද්ධ වචනය ('වයධම්මා සංඛාරා අප්පමාදේන සම්පාදේථ') අනිත්‍යතාව නිසාම අප්‍රමාදීව වීර්යය වැඩිය යුතු බව අවධාරණය කරයි.",
+      "closest_canonical": {
+        "ref": "Heedfulness (Appamāda) & DN 16",
+        "concept_id": "appamada",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=appamada"
+      }
+    },
+    {
+      "id": "everything_is_past_kamma_determinism",
+      "status": "fake_unattested",
+      "quote": "Everything that happens to you is caused solely by past kamma (සිදුවන සෑම දෙයක්ම පෙර කර්මය නිසාම සිදු වේ).",
+      "patterns": ["everything that happens is caused by past karma", "everything happens because of past karma", "caused solely by past kamma", "සෑම දෙයක්ම පෙර කර්මය", "සියල්ල කර්මය නිසාම"],
+      "actual_origin_en": "Explicitly rejected by the Buddha in the Sīvaka Sutta (SN 36.21) and Titthāyatana Sutta (AN 3.61). Past-kamma determinism (pubbekatahetuvāda) is refuted as a wrong view; SN 36.21 lists eight distinct causes of pleasant/painful feelings (bile, phlegm, wind, imbalance, weather, uneven care, external assault, and kamma-result).",
+      "actual_origin_si": "සංයුත්ත නිකායේ සීවක සූත්‍රයේ (SN 36.21) සහ අංගුත්තර නිකායේ තිත්ථායතන සූත්‍රයේ (AN 3.61) බුදුරජාණන් වහන්සේ විසින් සෘජුවම ප්‍රතික්ෂේප කළ 'පුබ්බේකතහේතුවාදය'යි. වේදනා හටගැනීමට කර්ම විපාකය හැර තවත් හේතු හතක් (පිත, සෙම, වාතය, ඍතු විපර්යාස ආදිය) ඇති බව සීවක සූත්‍රය දක්වයි.",
+      "closest_canonical": {
+        "ref": "Kamma (Intentional Action) & SN 36.21",
+        "concept_id": "kamma",
+        "url": "https://dhamma-atlas-tipitaka.web.app/?node=kamma"
       }
     }
   ]

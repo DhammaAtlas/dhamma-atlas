@@ -54,12 +54,16 @@ test('misattributions ledger, llms.txt, and thematic pathways cross-reference ve
 
   const ledger = JSON.parse(fs.readFileSync(path.join(ROOT, 'verify/misattributions.json'), 'utf8'));
   assert.equal(ledger.schema_version, 1);
-  assert.ok(ledger.entries.length >= 18);
+  assert.ok(ledger.entries.length >= 40, `Expected >=40 ledger entries, got ${ledger.entries.length}`);
+  const seenLedgerIds = new Set();
   for (const e of ledger.entries) {
+    assert.ok(!seenLedgerIds.has(e.id), `Duplicate ledger id: ${e.id}`);
+    seenLedgerIds.add(e.id);
     assert.ok(['fake_unattested', 'distorted_paraphrase'].includes(e.status), e.id);
     assert.ok(e.patterns.length >= 1, e.id);
     assert.ok(e.actual_origin_en.length > 10 && e.actual_origin_si.length > 10, e.id);
     assert.ok(e.closest_canonical.url.startsWith('https://'), e.id);
+    assert.ok(conceptIds.has(e.closest_canonical.concept_id), `Unknown ledger concept_id: ${e.closest_canonical.concept_id}`);
   }
 
   const pwDoc = JSON.parse(fs.readFileSync(path.join(ROOT, 'pathways/pathways.json'), 'utf8'));

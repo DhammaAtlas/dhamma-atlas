@@ -3,22 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Verify a Quote or Citation · DhammaAtlas</title>
-  <meta name="description" content="Paste a viral Buddha quote, Pāli/Sinhala passage, sutta code (e.g. MN10, AN3.65), or dhamma: URN to check documented misattributions, resolve verified references, and inspect attested canonical concepts.">
-  <meta name="theme-color" content="#0e0c0a">
+  <title>Verify a Quote or Passage · DhammaAtlas</title>
+  <meta name="description" content="Paste a viral Buddha quote, multi-sentence English/Pāli/Sinhala passage, sutta code (MN10, AN3.65, SN36.21), or dhamma: URN for line-by-line verification against DhammaAtlas's 40-entry misattribution ledger and 794 verified records.">
+  <meta name="theme-color" content="#0b0a08">
   <link rel="canonical" href="https://dhamma-atlas-nibbana.web.app/verify/">
   <link rel="icon" type="image/svg+xml" href="../icon.svg">
   <link rel="manifest" href="../manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Noto+Sans+Sinhala:wght@400;500;600&display=swap" rel="stylesheet">
-  <meta property="og:title" content="Is This Really in the Canon? · DhammaAtlas Quote Verifier">
-  <meta property="og:description" content="Check viral Buddha quotes, Pāli sutta citations, and dhamma: URNs against DhammaAtlas's zero-hallucination evidence indexes.">
+  <meta property="og:title" content="Is This Really in the Canon? · DhammaAtlas Passage & Quote Verifier">
+  <meta property="og:description" content="Line-by-line passage auditing against 40 documented misattributions, exact Pāli sutta resolution, and 214 canonical concepts.">
   <meta property="og:image" content="https://dhamma-atlas-nibbana.web.app/og-card.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "DhammaAtlas Misattributed & Paraphrased Buddha Quotes Ledger",
+    "description": "Curated bilingual (English & Sinhala) scholarly ledger of 40 widely circulated quotes frequently misattributed to the Buddha or loosely paraphrased from the Pāli Canon, paired with documented origins and closest canonical Tipiṭaka links.",
+    "url": "https://dhamma-atlas-nibbana.web.app/verify/",
+    "license": "https://opensource.org/licenses/MIT",
+    "inLanguage": ["en", "si", "pi"],
+    "isAccessibleForFree": true,
+    "creator": { "@type": "Organization", "name": "DhammaAtlas", "url": "https://github.com/DhammaAtlas" },
+    "distribution": {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://dhamma-atlas-nibbana.web.app/verify/misattributions.json"
+    }
+  }
+  </script>
   <style>
     .verify-wrap { max-width: 68rem; margin: 0 auto; padding: clamp(2rem, 5vw, 3.2rem) clamp(1rem, 4vw, 2.5rem); }
     .verify-box { background: var(--panel); border: 1px solid var(--filigree); border-radius: var(--radius); padding: clamp(1.2rem, 3vw, 1.85rem); box-shadow: var(--shadow); }
@@ -43,6 +61,24 @@
     .concept-pill { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.35rem 0.7rem; border-radius: 6px; background: var(--deep); border: 1px solid var(--line); text-decoration: none; font-size: 0.85rem; }
     .concept-pill:hover { border-color: var(--gold); }
     .cite-pre { margin-top: 0.75rem; padding: 0.75rem 0.9rem; background: var(--deep); border: 1px solid var(--line); border-radius: 6px; font-size: 0.78rem; color: var(--gold); overflow-x: auto; }
+    .audit-summary { display: flex; flex-wrap: wrap; gap: 0.9rem; padding: 0.7rem 0.95rem; background: var(--deep); border: 1px solid var(--line); border-radius: 6px; font-size: 0.82rem; color: var(--muted); margin-bottom: 0.85rem; }
+    .audit-summary strong { color: var(--ink); }
+    .audit-list { display: grid; gap: 0.65rem; }
+    .audit-row { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: 0.75rem; padding: 0.75rem 0.9rem; background: var(--deep); border: 1px solid var(--line); border-left-width: 3px; border-radius: 6px; }
+    .audit-row.row-fake { border-left-color: #e58367; }
+    .audit-row.row-paraphrase { border-left-color: var(--gold); }
+    .audit-row.row-verified { border-left-color: #65c29c; }
+    .audit-row.row-neutral { border-left-color: var(--filigree); }
+    .audit-num { font-family: var(--font-serif); font-size: 0.9rem; color: var(--muted); padding-top: 0.1rem; }
+    .audit-text { margin: 0 0 0.35rem; color: var(--ink); font-family: var(--font-serif); font-size: 1.02rem; line-height: 1.45; }
+    .audit-meta { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; font-size: 0.8rem; color: var(--muted); }
+    .audit-meta a { color: var(--gold); text-decoration: underline; text-underline-offset: 2px; }
+    .ledger-controls { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.65rem; margin-bottom: 0.85rem; }
+    .ledger-filters { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .ledger-search { background: var(--deep); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 0.42rem 0.75rem; font: inherit; font-size: 0.84rem; min-width: 14rem; }
+    .ledger-search:focus { outline: none; border-color: var(--gold); }
+    .ledger-row-btn { text-align: left; background: transparent; border: 0; border-bottom: 1px solid var(--line); padding: 0.8rem 0.25rem; cursor: pointer; display: grid; gap: 0.2rem; color: var(--ink); transition: background 0.15s ease; }
+    .ledger-row-btn:hover { background: color-mix(in srgb, var(--gold) 6%, transparent); }
   </style>
 </head>
 <body>
@@ -52,7 +88,7 @@
         <span class="brand-seal" aria-hidden="true">☸</span>
         <span class="brand-text">
           <strong>DhammaAtlas</strong>
-          <small data-i18n="brandSub">Quote &amp; Citation Verifier</small>
+          <small data-i18n="brandSub">Quote &amp; Passage Verifier</small>
         </span>
       </a>
       <nav class="nav-links" aria-label="Primary">
@@ -76,15 +112,15 @@
   </header>
 
   <main class="verify-wrap">
-    <p class="eyebrow" data-i18n="eyebrow">Evidence-First Verification · Zero Hallucination</p>
+    <p class="eyebrow" data-i18n="eyebrow">Evidence-First Verification · Line-by-Line Passage Audit</p>
     <h1 style="font-family:var(--font-serif);font-size:clamp(1.85rem,4vw,2.75rem);margin:0 0 0.6rem;" data-i18n="heroTitle">Is This Really in the Canon?</h1>
-    <p class="hero-lead" style="max-width:62ch;margin-bottom:1.4rem;" data-i18n="heroLead">
-      Paste a viral "Buddha said…" quote, a Pāli or Sinhala passage, a sutta reference (like MN10 or AN3.65), a Jātaka ID, or a dhamma: URN. DhammaAtlas checks our curated 18-entry misattribution ledger, resolves exact verified citations, and highlights attested canonical concepts.
+    <p class="hero-lead" style="max-width:65ch;margin-bottom:1.4rem;" data-i18n="heroLead">
+      Paste a viral "Buddha said…" quote, a multi-sentence English/Pāli/Sinhala passage, a sutta reference (MN10, AN3.65, SN36.21), a Jātaka ID, or a dhamma: URN. DhammaAtlas audits each line against our 40-entry misattribution ledger, resolves exact citations, and links attested canonical concepts.
     </p>
 
-    <section class="verify-box" aria-label="Quote and citation verifier">
-      <label for="verify-input" class="eyebrow" style="display:block;margin-bottom:0.45rem;" data-i18n="inputLabel">Paste quote, passage, sutta code, or citation ID</label>
-      <textarea id="verify-input" placeholder='e.g. "Holding on to anger is like drinking poison..." or "MN10" or "dhamma:jataka/ja28" or "තණ්හා සහ දුක්ඛ"'></textarea>
+    <section class="verify-box" aria-label="Quote and passage verifier">
+      <label for="verify-input" class="eyebrow" style="display:block;margin-bottom:0.45rem;" data-i18n="inputLabel">Paste quote, multi-sentence passage, sutta code, or citation ID</label>
+      <textarea id="verify-input" placeholder='e.g. "Holding on to anger is like drinking poison..." or paste a multi-sentence post with MN10 / AN3.65 / තණ්හා'></textarea>
 
       <div class="verify-actions">
         <div style="display:flex;gap:0.55rem;flex-wrap:wrap;">
@@ -97,13 +133,13 @@
 
       <div class="examples" aria-label="Sample verifications">
         <span class="try-label" data-i18n="tryLabel">Try an example:</span>
+        <button type="button" class="try-chip" data-sample="Holding on to anger is like drinking poison and expecting the other person to die. In AN 3.65 the Buddha advises testing what leads away from greed and hatred. Be a lamp unto yourself, and cultivate sati and metta toward Nibbāna.">Multi-sentence audit</button>
         <button type="button" class="try-chip" data-sample="Holding on to anger is like drinking poison and expecting the other person to die.">Fake quote (Anger)</button>
         <button type="button" class="try-chip" data-sample="We are what we think. All that we are arises with our thoughts.">Paraphrase (Dhp 1–2)</button>
         <button type="button" class="try-chip" data-sample="Believe nothing, no matter where you read it, unless it agrees with your own reason.">Distorted Kālāma</button>
-        <button type="button" class="try-chip" data-sample="Be a lamp unto yourself.">Mistranslation (attadīpā)</button>
+        <button type="button" class="try-chip" data-sample="සිදුවන සෑම දෙයක්ම පෙර කර්මය නිසාම සිදු වේ">Sinhala kamma myth</button>
         <button type="button" class="try-chip" data-sample="AN 3.65">Sutta: AN 3.65</button>
         <button type="button" class="try-chip" data-sample="dhamma:jataka/ja28">URN: ja28</button>
-        <button type="button" class="try-chip" data-sample="dhamma:place/kapilavatthu">URN: kapilavatthu</button>
         <button type="button" class="try-chip" data-sample="තණ්හා නිරෝධය සහ සති පට්ඨාන නිබ්බාණ">Sinhala / Pāli terms</button>
       </div>
     </section>
@@ -112,8 +148,16 @@
 
     <section style="margin-top:2.2rem;" aria-labelledby="ledger-heading">
       <div class="block-heading">
-        <h2 id="ledger-heading" data-i18n="ledgerHeading">Documented Misattributions Ledger (18 Entries)</h2>
+        <h2 id="ledger-heading" data-i18n="ledgerHeading">Documented Misattributions Ledger (40 Entries)</h2>
         <span data-i18n="ledgerSub">Click any quote to inspect its origin &amp; canonical parallel</span>
+      </div>
+      <div class="ledger-controls">
+        <div class="ledger-filters" role="group" aria-label="Filter ledger by verdict">
+          <button type="button" class="try-chip" data-ledger-filter="all" aria-pressed="true" data-i18n="filterAll">All (40)</button>
+          <button type="button" class="try-chip" data-ledger-filter="fake_unattested" aria-pressed="false" data-i18n="filterFake">Not in Canon</button>
+          <button type="button" class="try-chip" data-ledger-filter="distorted_paraphrase" aria-pressed="false" data-i18n="filterParaphrase">Distorted Paraphrase</button>
+        </div>
+        <input id="ledger-search" class="ledger-search" type="search" placeholder="Filter 40 quotes by keyword…" aria-label="Filter misattributions ledger">
       </div>
       <div id="ledger-list" style="display:grid;gap:0;"></div>
     </section>
