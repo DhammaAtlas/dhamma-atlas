@@ -15,7 +15,7 @@
       leadStatement:
         "An open, quote-free index of Pāli canonical concepts, the 550-title Sinhala Jātaka catalogue, and Theravāda historical geography — linked directly to pinned primary editions.",
       searchPlaceholder:
-        "Look up a term, sutta code, Jātaka, or place — e.g. Nibbāna, තණ්හා, MN10, JA28, Anurādhapura",
+        "Search Pāli terms, suttas (MN10), Jātakas (JA28), or places…",
       scopeAll: "All (794)",
       scopeConcepts: "Concepts (214)",
       scopeJatakas: "Jātakas (550)",
@@ -99,7 +99,7 @@
       leadStatement:
         "පාලි ත්‍රිපිටක සංකල්ප, පන්සිය පනස් ජාතක නාමාවලිය සහ ථේරවාද ඓතිහාසික භූගෝල විද්‍යාව මුල් සංස්කරණ වෙත සෘජුවම සම්බන්ධ කරන විවෘත සූචිය.",
       searchPlaceholder:
-        "ධර්ම පදයක්, සූත්‍ර අංකයක්, ජාතකයක් හෝ ස්ථානයක් සොයන්න — උදා: Nibbāna, තණ්හා, MN10, JA28",
+        "පාලි පද, සූත්‍ර (MN10), ජාතක (JA28), හෝ ස්ථාන සොයන්න…",
       scopeAll: "සියල්ල (794)",
       scopeConcepts: "සංකල්ප (214)",
       scopeJatakas: "ජාතක (550)",
@@ -325,7 +325,7 @@
       <div class="folio-item">
         <p class="folio-label">${escapeHtml(dict.folioConcept)}</p>
         <p class="folio-pali-big"><a href="https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${currentLang}" target="_blank" rel="noopener">${escapeHtml(c.pi)} · ${escapeHtml(si ? c.si : c.en)}</a></p>
-        <p class="folio-gloss">${escapeHtml(si ? c.en : c.si)} · <code>dhamma:concept/${escapeHtml(c.id)}</code> · <a href="https://dpdict.net/?q=${encodeURIComponent(dpdWord)}" target="_blank" rel="noopener">DPD ↗</a></p>
+        <p class="folio-gloss">${escapeHtml(si ? c.en : c.si)} · <code>dhamma:concept/${escapeHtml(c.id)}</code> <a style="white-space:nowrap;margin-left:0.35rem;" href="https://dpdict.net/?q=${encodeURIComponent(dpdWord)}" target="_blank" rel="noopener">DPD ↗</a></p>
       </div>
       <div class="folio-item">
         <p class="folio-label">${escapeHtml(dict.folioJataka)} · ${escapeHtml(j.id.toUpperCase())}</p>
