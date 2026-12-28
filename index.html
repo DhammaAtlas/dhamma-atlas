@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DhammaAtlas · Open Pāli &amp; Sinhala Buddhist Reference Atlas</title>
-  <meta name="description" content="Open-source, citation-first digital tools for exploring Buddhist texts, Jātaka stories, and classical Theravāda geography in Pāli, Sinhala, and English.">
-  <meta property="og:title" content="DhammaAtlas · Open Pāli &amp; Sinhala Buddhist Reference Atlas">
+  <title>DhammaAtlas · ධම්ම ඇට්ලස් — Open Pāli &amp; Sinhala Reference Archive</title>
+  <meta name="description" content="Open-source Pāli & Sinhala Buddhist reference archive linking Buddha Jayanthi Tipiṭaka concepts, the 550-title Sinhala Jātaka catalogue, and 30 classical historical sites.">
+  <meta property="og:title" content="DhammaAtlas · Open Pāli & Sinhala Buddhist Reference Archive">
   <meta property="og:description" content="Search 214 canonical concepts, 550 Jātaka titles, 30 classical historical sites, and verify viral Buddha quotes against pinned primary sources.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dhamma-atlas-nibbana.web.app/">
@@ -15,318 +15,254 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://dhamma-atlas-nibbana.web.app/og-card.png">
   <link rel="canonical" href="https://dhamma-atlas-nibbana.web.app/">
-  <meta name="theme-color" content="#f6f1e7">
+  <meta name="theme-color" content="#f8f5ee">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Noto+Sans+Sinhala:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#universal-search" data-i18n="skip">Skip to search</a>
+  <a class="skip-link" href="#universal-search" data-i18n="skip">Skip to catalogue search</a>
 
-  <header class="masthead">
-    <div class="masthead-inner">
-      <a class="brand" href="./" aria-label="DhammaAtlas Home">
-        <span class="brand-seal" aria-hidden="true">☸</span>
-        <span class="brand-text">
-          <strong>DhammaAtlas</strong>
-          <small data-i18n="brandSub">ධම්ම ඇට්ලස්</small>
-        </span>
-      </a>
-
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#explorers" data-i18n="navExplorers">Explorers</a>
-        <a href="./pathways/" data-i18n="navPathways">Pathways</a>
-        <a href="./verify/" data-i18n="navVerify">Verify Quote</a>
-        <a href="./daily/" data-i18n="navDaily">Daily</a>
-        <a href="./developers/" data-i18n="navDev">Developers</a>
-      </nav>
-
-      <div class="controls" role="group" aria-label="Display controls">
-        <div class="segmented" role="group" aria-label="Language">
-          <button type="button" id="lang-en" data-lang="en" aria-pressed="true">EN</button>
-          <button type="button" id="lang-si" data-lang="si" aria-pressed="false">සිං</button>
-        </div>
-        <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false" title="Toggle archival paper / night reading theme">
+  <div class="edition-bar">
+    <div class="sheet edition-bar-inner">
+      <div class="edition-meta" aria-label="Live archive ledger">
+        <span><span data-i18n="ledgerBjt">BJT Tipiṭaka</span> <strong data-stat="tipitaka.release">v153</strong></span>
+        <span>·</span>
+        <span><strong data-stat="tipitaka.exact_receipts">16,159</strong> <span data-i18n="ledgerReceipts">receipts</span></span>
+        <span>·</span>
+        <span><strong data-stat="jataka.catalogue_titles">550</strong> <span data-i18n="ledgerJatakas">Jātakas</span> (<span data-stat="jataka.verified_stories">30</span>)</span>
+        <span>·</span>
+        <span><strong data-stat="historical_atlas.total_places">30</strong> <span data-i18n="ledgerSites">sites</span></span>
+      </div>
+      <div class="edition-controls" role="group" aria-label="Language and display">
+        <button type="button" id="lang-en" class="text-toggle" data-lang="en" aria-pressed="true">English</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" id="lang-si" class="text-toggle" data-lang="si" aria-pressed="false">සිංහල</button>
+        <span aria-hidden="true">·</span>
+        <button type="button" id="theme-toggle" class="text-toggle" aria-pressed="false">
           <span aria-hidden="true" id="theme-icon">☾</span>
           <span data-i18n="themeNight">Night</span>
         </button>
       </div>
     </div>
-  </header>
+  </div>
 
-  <main>
-    <section id="search" class="hero" aria-labelledby="hero-heading">
-      <div class="hero-inner">
-        <div class="hero-editorial">
-          <p class="eyebrow" data-i18n="heroEyebrow">Pāli · සිංහල · English Digital Archive</p>
-          <h1 id="hero-heading" data-i18n="heroTitle">A citation-first reference atlas for Theravāda texts.</h1>
-          <p class="hero-lead" data-i18n="heroLead">
-            Search canonical Tipiṭaka concepts, the 550-title Sinhala Jātaka catalogue, Pāli sutta references, and classical historical sites — every entry linked to pinned primary sources.
-          </p>
-        </div>
+  <div class="sheet">
+    <header class="broadsheet-header">
+      <a class="wordmark" href="./" aria-label="DhammaAtlas Home">
+        <span class="wordmark-title">DhammaAtlas</span>
+        <span class="wordmark-si">ධම්ම ඇට්ලස්</span>
+      </a>
+      <nav class="broadsheet-nav" aria-label="Primary">
+        <a href="./pathways/" data-i18n="navPathways">Study Pathways</a>
+        <a href="./verify/" data-i18n="navVerify">Quote Verifier</a>
+        <a href="./daily/" data-i18n="navDaily">Daily Folio</a>
+        <a href="./developers/" data-i18n="navDev">Developers &amp; Citations</a>
+        <a href="https://github.com/DhammaAtlas" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
 
-        <div class="search-deck">
-          <div class="search-bar-wrap">
-            <span class="search-icon" aria-hidden="true">⌕</span>
+    <main class="broadsheet-grid">
+      <div class="main-col">
+        <p class="lead-statement" data-i18n="leadStatement">
+          An open, quote-free index of Pāli canonical concepts, the 550-title Sinhala Jātaka catalogue, and Theravāda historical geography — linked directly to pinned primary editions.
+        </p>
+
+        <section id="search" class="catalogue-search" aria-label="Universal archive search">
+          <div class="search-line">
             <input
               type="search"
               id="universal-search"
               class="search-input"
               autocomplete="off"
               spellcheck="false"
-              aria-label="Search Tipiṭaka concepts, Jātaka stories, Pāli sutta codes, and historical places"
+              aria-label="Search concepts, Jātaka stories, Pāli sutta codes, or historical sites"
               aria-controls="search-results"
-              placeholder="Search Nibbāna, තණ්හා, JA28, MN10, Uruvelā, Anurādhapura…"
+              placeholder="Look up a term, sutta code, Jātaka, or place — e.g. Nibbāna, තණ්හා, MN10, JA28, Anurādhapura"
             >
             <button type="button" id="search-clear" class="search-clear" hidden aria-label="Clear search">×</button>
             <kbd class="search-kbd" aria-hidden="true">/</kbd>
           </div>
 
-          <div class="search-controls">
-            <div class="scope-chips" role="group" aria-label="Filter search scope">
-              <button type="button" class="chip" data-scope="all" aria-pressed="true" data-i18n="scopeAll">All (794)</button>
-              <button type="button" class="chip" data-scope="concepts" aria-pressed="false" data-i18n="scopeConcepts">Concepts (214)</button>
-              <button type="button" class="chip" data-scope="jatakas" aria-pressed="false" data-i18n="scopeJatakas">Jātakas (550)</button>
-              <button type="button" class="chip" data-scope="verified" aria-pressed="false" data-i18n="scopeVerified">Verified Readers (30)</button>
-              <button type="button" class="chip" data-scope="places" aria-pressed="false" data-i18n="scopePlaces">Historical Sites (30)</button>
-            </div>
+          <div class="scope-strip" role="group" aria-label="Filter scope">
+            <button type="button" class="scope-btn" data-scope="all" aria-pressed="true" data-i18n="scopeAll">All (794)</button>
+            <button type="button" class="scope-btn" data-scope="concepts" aria-pressed="false" data-i18n="scopeConcepts">Concepts (214)</button>
+            <button type="button" class="scope-btn" data-scope="jatakas" aria-pressed="false" data-i18n="scopeJatakas">Jātakas (550)</button>
+            <button type="button" class="scope-btn" data-scope="verified" aria-pressed="false" data-i18n="scopeVerified">Verified Readers (30)</button>
+            <button type="button" class="scope-btn" data-scope="places" aria-pressed="false" data-i18n="scopePlaces">Historical Sites (30)</button>
+          </div>
 
-            <div class="try-chips" aria-label="Example queries">
-              <span class="try-label" data-i18n="tryLabel">Examples:</span>
-              <button type="button" class="try-chip" data-try="Nibbāna">Nibbāna</button>
-              <button type="button" class="try-chip" data-try="තණ්හා">තණ්හා</button>
-              <button type="button" class="try-chip" data-try="JA28">JA28</button>
-              <button type="button" class="try-chip" data-try="MN10">MN10</button>
-              <button type="button" class="try-chip" data-try="Anurādhapura">Anurādhapura</button>
-            </div>
+          <div class="try-strip" aria-label="Example lookups">
+            <span data-i18n="tryLabel">Index examples:</span>
+            <button type="button" class="try-btn" data-try="Nibbāna">Nibbāna</button>
+            <button type="button" class="try-btn" data-try="තණ්හා">තණ්හා</button>
+            <button type="button" class="try-btn" data-try="MN10">MN10</button>
+            <button type="button" class="try-btn" data-try="JA28">JA28</button>
+            <button type="button" class="try-btn" data-try="Mandalay">Mandalay</button>
           </div>
 
           <p id="search-status" class="search-status" role="status" aria-live="polite"></p>
           <div id="search-results" class="search-results" hidden></div>
-        </div>
+        </section>
 
-        <dl class="corpus-ledger" aria-label="Published public snapshot counts">
-          <div>
-            <dd><span data-stat="tipitaka.canonical_books">13</span> <span class="stat-note" data-i18n="statShards">(98 shards)</span></dd>
-            <dt data-i18n="statBooks">BJT Books</dt>
+        <section id="explorers" aria-labelledby="collections-heading">
+          <div class="block-heading">
+            <h2 id="collections-heading" data-i18n="colHeading">Collections</h2>
+            <span data-i18n="colSub">Three separate interactive explorers</span>
           </div>
-          <div>
-            <dd data-stat="tipitaka.exact_receipts">16,159</dd>
-            <dt data-i18n="statReceipts">Bilingual Receipts</dt>
-          </div>
-          <div>
-            <dd><span data-stat="jataka.catalogue_titles">550</span> <span class="stat-note" data-i18n="statVerified">(30 verified)</span></dd>
-            <dt data-i18n="statJataka">Jātaka Titles</dt>
-          </div>
-          <div>
-            <dd data-stat="historical_atlas.total_places">30</dd>
-            <dt data-i18n="statSites">Historical Sites</dt>
-          </div>
-        </dl>
-      </div>
-    </section>
 
-    <section id="explorers" class="section">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow" data-i18n="expEyebrow">Primary Collections</p>
-          <h2 data-i18n="expTitle">Three Interactive Explorers</h2>
-        </div>
-        <p class="section-note" data-i18n="expNote">
-          Each collection keeps canonical text, commentary tradition, archaeological status, and editorial notes visibly separated.
-        </p>
-      </div>
-
-      <div class="explorer-grid">
-        <article class="card">
-          <div class="plate-head">
-            <span class="plate-num">I.</span>
-            <span data-i18n="tipitakaBadge">Release v153 · Pāli · සිංහල · EN</span>
-          </div>
-          <h3>Tipiṭaka Cosmos</h3>
-          <p class="subtitle-pali">ත්‍රිපිටක කොස්මොස් · Buddha Jayanthi Tipiṭaka</p>
-          <p class="card-desc" data-i18n="tipitakaDesc">
-            3D constellation and accessible 2D reader linking 13 Khuddaka Nikāya books, 214 canonical concepts, directed doctrinal claims, and exact Tipitaka.lk passage receipts.
-          </p>
-          <p class="plate-facts">
-            <strong data-stat="tipitaka.verified_edges">29,655</strong> <span data-i18n="mLinks">links</span> ·
-            <strong data-stat="tipitaka.semantic_claims">1,200</strong> <span data-i18n="mClaims">claims</span> ·
-            <strong data-stat="tipitaka.cross_text_hubs">199</strong> <span data-i18n="mHubs">hubs</span>
-          </p>
-          <div class="card-actions">
-            <a class="btn btn-primary" href="https://dhamma-atlas-tipitaka.web.app/" target="_blank" rel="noopener" data-i18n="openTipitaka">Open Tipiṭaka Cosmos →</a>
-            <div class="plate-secondary">
-              <a href="https://github.com/DhammaAtlas/tipitaka-knowledge-graph" target="_blank" rel="noopener" data-i18n="sourceCode">Source</a>
-              <a href="https://dhammapada-cosmos.laceypigeon64.chatgpt.site/" target="_blank" rel="noopener" data-i18n="mirrorLink">Mirror</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="plate-head">
-            <span class="plate-num">II.</span>
-            <span data-i18n="jatakaBadge">Release v76 · සිංහල · Pāli · EN</span>
-          </div>
-          <h3>Jātaka Cosmos</h3>
-          <p class="subtitle-pali">පන්සිය පනස් ජාතක කතා · Puskola Reader</p>
-          <p class="card-desc" data-i18n="jatakaDesc">
-            Sinhala-first Jātaka library with the full 550-title catalogue, 48-stop Saṃsāra Thread, Scholar Desk OCR proofs, and illustrated readers separating canonical verse from commentary.
-          </p>
-          <p class="plate-facts">
-            <strong data-stat="jataka.catalogue_titles">550</strong> <span data-i18n="mCatalogue">titles</span> ·
-            <strong data-stat="jataka.verified_stories">30</strong> <span data-i18n="mStories">verified</span> ·
-            <strong data-stat="jataka.complete_english_readers">16</strong> <span data-i18n="mReaders">full readers</span>
-          </p>
-          <div class="card-actions">
-            <a class="btn btn-primary" href="https://dhamma-atlas-jataka.web.app/" target="_blank" rel="noopener" data-i18n="openJataka">Open Jātaka Cosmos →</a>
-            <div class="plate-secondary">
-              <a href="https://github.com/DhammaAtlas/jataka-knowledge-graph" target="_blank" rel="noopener" data-i18n="sourceCode">Source</a>
-              <a href="https://dhammaatlas.github.io/jataka-knowledge-graph/" target="_blank" rel="noopener" data-i18n="mirrorLink">GitHub Pages</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="plate-head">
-            <span class="plate-num">III.</span>
-            <span data-i18n="historicalBadge">Release v0.3 · Pāli · සිංහල · EN</span>
-          </div>
-          <h3>Buddhist Historical Atlas</h3>
-          <p class="subtitle-pali">බෞද්ධ ඓතිහාසික සිතියම · South &amp; Southeast Asia</p>
-          <p class="card-desc" data-i18n="historicalDesc">
-            Evidence-tiered bilingual SVG gazetteer mapping 30 classical sites across Majjhimadesa, Gandhāra, Sri Lanka, and Southeast Asia with a 9-stop Buddhist Councils transmission overlay.
-          </p>
-          <p class="plate-facts">
-            <strong data-stat="historical_atlas.total_places">30</strong> <span data-i18n="mSites">sites</span> ·
-            <strong>3</strong> <span data-i18n="mLayers">evidence tiers</span> ·
-            <strong data-stat="historical_atlas.transmission_stops">9</strong> <span data-i18n="mRegions">council stops</span>
-          </p>
-          <div class="card-actions">
-            <a class="btn btn-primary" href="https://dhamma-atlas-historical.web.app/" target="_blank" rel="noopener" data-i18n="openHistorical">Open Historical Atlas →</a>
-            <div class="plate-secondary">
-              <a href="https://github.com/DhammaAtlas/buddhist-historical-atlas" target="_blank" rel="noopener" data-i18n="sourceCode">Source</a>
-              <a href="https://dhamma-atlas-historical.web.app/?layer=councils" target="_blank" rel="noopener" data-i18n="councilsLink">Councils Overlay</a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="study-tools" class="section section-tinted">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow" data-i18n="studyEyebrow">Study &amp; Verification</p>
-          <h2 data-i18n="studyTitle">Built for Readers, Teachers &amp; Fact-Checking</h2>
-        </div>
-      </div>
-
-      <div class="tools-strip">
-        <div class="tool-item">
-          <h3><a href="./verify/" data-i18n="tVerifyTitle">Quote &amp; Citation Verifier</a></h3>
-          <p data-i18n="tVerifyDesc">
-            Paste a viral “Buddha said…” quote, Pāli sutta reference, or <code>dhamma:</code> URN to check 18 documented misattributions and scan canonical terms locally.
-          </p>
-          <a class="tool-link" href="./verify/" data-i18n="tVerifyCta">Open Verifier →</a>
-        </div>
-
-        <div class="tool-item">
-          <h3><a href="./pathways/" data-i18n="tPathwaysTitle">Thematic Study Pathways</a></h3>
-          <p data-i18n="tPathwaysDesc">
-            Six bilingual Theravāda curricula uniting Tipiṭaka concepts, verified Jātaka tales, historical geography, and primary suttas — formatted for printing.
-          </p>
-          <a class="tool-link" href="./pathways/" data-i18n="tPathwaysCta">Browse Pathways →</a>
-        </div>
-
-        <div class="tool-item">
-          <h3><a href="./daily/" data-i18n="tDailyTitle">Daily Verified Study Trio</a></h3>
-          <p data-i18n="tDailyDesc">
-            One canonical concept, one verified Jātaka story, and one classical historical site selected deterministically each UTC day with copyable citations.
-          </p>
-          <a class="tool-link" href="./daily/" data-i18n="tDailyCta">Today’s Selection →</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="ecosystem" class="section">
-      <div class="colophon-grid">
-        <div>
-          <p class="eyebrow" data-i18n="ecoEyebrow">Open Infrastructure &amp; Archives</p>
-          <h2 style="font-family:var(--font-serif);font-size:clamp(1.45rem,2.6vw,1.9rem);font-weight:500;margin:0 0 1rem;" data-i18n="ecoTitle">Datasets, MCP &amp; Archival Edition</h2>
-
-          <ul class="data-list">
-            <li>
-              <strong data-i18n="mcpHeading">Read-Only MCP &amp; Academic Citations</strong>
-              <p data-i18n="mcpDesc">
-                Connect AI assistants anonymously over stateless Streamable HTTP, or run our 11-tool MIT gateway covering all four pillars with BibTeX, RIS, and CSL-JSON citations.
-              </p>
-              <div class="code-box">
-                <code id="mcp-url">https://dhammapada-cosmos.laceypigeon64.chatgpt.site/api/mcp</code>
-                <button type="button" id="copy-mcp" class="copy-btn" data-i18n="copyBtn">Copy</button>
+          <ol class="collection-index">
+            <li class="collection-row">
+              <span class="col-roman">I.</span>
+              <div class="col-body">
+                <h3><a href="https://dhamma-atlas-tipitaka.web.app/" target="_blank" rel="noopener">Tipiṭaka Cosmos</a></h3>
+                <p class="col-si">ත්‍රිපිටක කොස්මොස් · Buddha Jayanthi Tipiṭaka</p>
+                <p class="col-desc" data-i18n="tipitakaDesc">
+                  Interactive 3D constellation and 2D reader mapping 13 Khuddaka Nikāya books, 214 canonical concepts, and directed doctrinal claims to exact bilingual Tipitaka.lk receipts.
+                </p>
+                <p class="col-stats">
+                  <strong data-stat="tipitaka.verified_edges">29,655</strong> <span data-i18n="mLinks">verified links</span> ·
+                  <strong data-stat="tipitaka.semantic_claims">1,200</strong> <span data-i18n="mClaims">claims</span> ·
+                  <strong data-stat="tipitaka.cross_text_hubs">199</strong> <span data-i18n="mHubs">cross-text hubs</span>
+                </p>
               </div>
-              <div class="inline-links">
-                <a href="./developers/" data-i18n="devPortalBtn">Developers &amp; Citation Generator →</a>
-                <a href="./llms.txt">llms.txt</a>
-                <a href="https://github.com/DhammaAtlas/dhamma-research-mcp" target="_blank" rel="noopener">dhamma-research-mcp</a>
+              <div class="col-actions">
+                <a class="col-open" href="https://dhamma-atlas-tipitaka.web.app/" target="_blank" rel="noopener" data-i18n="openWord">Open →</a>
+                <div class="col-aux">
+                  <a href="https://github.com/DhammaAtlas/tipitaka-knowledge-graph" target="_blank" rel="noopener" data-i18n="sourceWord">Source</a>
+                  <a href="https://dhammapada-cosmos.laceypigeon64.chatgpt.site/" target="_blank" rel="noopener" data-i18n="mirrorWord">Mirror</a>
+                </div>
               </div>
             </li>
 
-            <li>
-              <strong data-i18n="assetsHeading">SHA-256 Open Datasets &amp; Shared Ontology</strong>
-              <p data-i18n="assetsDesc">
-                Immutable, quote-free JSON graph shards, the 214-concept multilingual ontology registry, and reproducible static manifests.
-              </p>
-              <div class="inline-links">
-                <a href="https://github.com/DhammaAtlas/tipitaka-release-assets" target="_blank" rel="noopener">tipitaka-release-assets</a>
-                <a href="https://github.com/DhammaAtlas/dhamma-ontology" target="_blank" rel="noopener">dhamma-ontology</a>
-                <a href="./search-index.json">search-index.json</a>
+            <li class="collection-row">
+              <span class="col-roman">II.</span>
+              <div class="col-body">
+                <h3><a href="https://dhamma-atlas-jataka.web.app/" target="_blank" rel="noopener">Jātaka Cosmos</a></h3>
+                <p class="col-si">පන්සිය පනස් ජාතක කතා · Puskola Reader</p>
+                <p class="col-desc" data-i18n="jatakaDesc">
+                  Sinhala-first library uniting the 550-title catalogue, 48-stop Saṃsāra Thread, Scholar Desk OCR proofs, and illustrated stories keeping canonical verse separate from commentary.
+                </p>
+                <p class="col-stats">
+                  <strong data-stat="jataka.catalogue_titles">550</strong> <span data-i18n="mCatalogue">catalogue titles</span> ·
+                  <strong data-stat="jataka.verified_stories">30</strong> <span data-i18n="mStories">verified stories</span> ·
+                  <strong data-stat="jataka.complete_english_readers">16</strong> <span data-i18n="mReaders">full readers</span>
+                </p>
+              </div>
+              <div class="col-actions">
+                <a class="col-open" href="https://dhamma-atlas-jataka.web.app/" target="_blank" rel="noopener" data-i18n="openWord">Open →</a>
+                <div class="col-aux">
+                  <a href="https://github.com/DhammaAtlas/jataka-knowledge-graph" target="_blank" rel="noopener" data-i18n="sourceWord">Source</a>
+                  <a href="https://dhammaatlas.github.io/jataka-knowledge-graph/" target="_blank" rel="noopener" data-i18n="mirrorWord">Mirror</a>
+                </div>
               </div>
             </li>
 
-            <li>
-              <strong data-i18n="legacyTitle">Archival Sinhala Book Atlas (Dec 2026)</strong>
-              <p data-i18n="legacyDesc">
-                The original standalone single-file Sinhala reader and 82-concept rotatable map remains preserved intact as a static archive.
-              </p>
-              <div class="inline-links">
-                <a href="./legacy-reader/" data-i18n="openLegacy">Open Archival Reader →</a>
+            <li class="collection-row">
+              <span class="col-roman">III.</span>
+              <div class="col-body">
+                <h3><a href="https://dhamma-atlas-historical.web.app/" target="_blank" rel="noopener">Buddhist Historical Atlas</a></h3>
+                <p class="col-si">බෞද්ධ ඓතිහාසික සිතියම · South &amp; Southeast Asia</p>
+                <p class="col-desc" data-i18n="historicalDesc">
+                  Bilingual SVG gazetteer separating early canonical attestation, chronicle tradition, and archaeological status across 30 sites with a 9-stop Councils transmission overlay.
+                </p>
+                <p class="col-stats">
+                  <strong data-stat="historical_atlas.total_places">30</strong> <span data-i18n="mSites">sites</span> ·
+                  <strong>3</strong> <span data-i18n="mLayers">evidence tiers</span> ·
+                  <strong data-stat="historical_atlas.transmission_stops">9</strong> <span data-i18n="mRegions">council stops</span>
+                </p>
+              </div>
+              <div class="col-actions">
+                <a class="col-open" href="https://dhamma-atlas-historical.web.app/" target="_blank" rel="noopener" data-i18n="openWord">Open →</a>
+                <div class="col-aux">
+                  <a href="https://github.com/DhammaAtlas/buddhist-historical-atlas" target="_blank" rel="noopener" data-i18n="sourceWord">Source</a>
+                  <a href="https://dhamma-atlas-historical.web.app/?layer=councils" target="_blank" rel="noopener" data-i18n="councilsWord">Councils</a>
+                </div>
               </div>
             </li>
-          </ul>
-        </div>
+          </ol>
+        </section>
 
-        <aside class="policy-box" aria-labelledby="policy-heading">
-          <p class="eyebrow" data-i18n="prinEyebrow">Editorial Policy</p>
-          <h3 id="policy-heading" data-i18n="prinTitle">How Evidence Is Handled</h3>
-          <ul class="policy-list">
-            <li><strong data-i18n="p1Title">Quote-free public metadata:</strong> <span data-i18n="p1Desc">Public JSON indexes never republish copyrighted verse prose; every receipt links back to its pinned primary edition (Tipitaka.lk BJT, SuttaCentral CC0, 1895 Chalmers/Cowell).</span></li>
-            <li><strong data-i18n="p2Title">Strict layer separation:</strong> <span data-i18n="p2Desc">Early canonical attestations, commentarial or chronicle traditions, archaeological debates, and modern editorial summaries are never conflated.</span></li>
-            <li><strong data-i18n="p3Title">Honest coverage boundaries:</strong> <span data-i18n="p3Desc">An empty search result reflects indexed coverage only and never implies absence from the wider Buddhist canon.</span></li>
-          </ul>
-        </aside>
+        <section aria-labelledby="pathways-heading">
+          <div class="block-heading">
+            <h2 id="pathways-heading" data-i18n="pwHeading">Thematic Study Pathways</h2>
+            <a href="./pathways/" data-i18n="pwAll">View &amp; print all six →</a>
+          </div>
+          <ol class="toc-list">
+            <li><a href="./pathways/#four_noble_truths" data-i18n="pw1">I. Four Noble Truths &amp; The Path</a><span class="toc-meta">SN 56.11 · Isipatana · JA1</span></li>
+            <li><a href="./pathways/#dependent_origination" data-i18n="pw2">II. Conditionality, Impermanence &amp; Letting Go</a><span class="toc-meta">Ud 1.1 · Uruvelā · JA9</span></li>
+            <li><a href="./pathways/#mindfulness_discernment" data-i18n="pw3">III. Mindfulness, Heedfulness &amp; Careful Judgment</a><span class="toc-meta">MN 10 · Sāvatthī · JA21</span></li>
+            <li><a href="./pathways/#metta_non_harm" data-i18n="pw4">IV. Loving-Kindness, Non-Harm &amp; Gentle Speech</a><span class="toc-meta">Snp 1.8 · Kosambī · JA28</span></li>
+            <li><a href="./pathways/#generosity_leadership" data-i18n="pw5">V. Generosity, Hospitality &amp; Selfless Leadership</a><span class="toc-meta">Iti 26 · Rājagaha · JA316</span></li>
+            <li><a href="./pathways/#textual_transmission" data-i18n="pw6">VI. Preserving the Tipiṭaka Across Six Councils</a><span class="toc-meta">DN 16 · Anurādhapura → Yangon</span></li>
+          </ol>
+        </section>
       </div>
-    </section>
-  </main>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div>
-        <p class="footer-brand"><span aria-hidden="true">☸</span> DhammaAtlas</p>
-        <p class="footer-note" data-i18n="footerNote">
-          Open-source digital humanities infrastructure for Pāli and Sinhala Buddhist texts. Corrections and scholarly review are welcome on GitHub.
-        </p>
-      </div>
-      <div class="footer-links">
-        <a href="./pathways/" data-i18n="navPathways">Pathways</a>
-        <a href="./verify/" data-i18n="navVerify">Verify Quote</a>
-        <a href="./daily/" data-i18n="navDaily">Daily</a>
-        <a href="./developers/" data-i18n="navDev">Developers</a>
-        <a href="./llms.txt">llms.txt</a>
-        <a href="https://github.com/DhammaAtlas" target="_blank" rel="noopener">GitHub</a>
+      <aside class="side-col" aria-label="Today's folio, quote check, and researcher access">
+        <section class="side-block" aria-labelledby="folio-heading">
+          <div class="block-heading">
+            <h2 id="folio-heading" data-i18n="folioHeading">Today’s Folio</h2>
+            <a href="./daily/" id="folio-date" data-i18n="folioMore">Full card →</a>
+          </div>
+          <div id="live-folio">
+            <p class="colophon-note" data-i18n="folioLoading">Loading today’s verified trio…</p>
+          </div>
+        </section>
+
+        <section class="side-block quote-spotlight" aria-labelledby="verify-heading">
+          <div class="block-heading">
+            <h2 id="verify-heading" data-i18n="verifyHeading">Quote Check</h2>
+            <a href="./verify/" data-i18n="verifyMore">Check any quote →</a>
+          </div>
+          <div id="live-quote">
+            <blockquote>“Be a lamp unto yourself.”</blockquote>
+            <p class="quote-verdict-line"><strong>Distorted paraphrase:</strong> Classic 19th-century slip for Pāli <em>attadīpā</em> (“island”, not “lamp”, DN 16).</p>
+            <a href="./verify/?q=Be+a+lamp+unto+yourself." data-i18n="verifyInspect">Inspect full verification →</a>
+          </div>
+        </section>
+
+        <section class="side-block" aria-labelledby="research-heading">
+          <div class="block-heading">
+            <h2 id="research-heading" data-i18n="resHeading">Open Data &amp; AI Access</h2>
+            <a href="./developers/" data-i18n="resMore">Developers →</a>
+          </div>
+          <p class="colophon-note" data-i18n="mcpDesc">
+            Stateless read-only MCP endpoint (no API key) plus SHA-256 verified quote-free JSON snapshots and BibTeX/RIS/CSL-JSON citations.
+          </p>
+          <div class="mcp-inline">
+            <code id="mcp-url">https://dhammapada-cosmos.laceypigeon64.chatgpt.site/api/mcp</code>
+            <button type="button" id="copy-mcp" class="copy-btn" data-i18n="copyBtn">Copy</button>
+          </div>
+          <div class="compact-links">
+            <a href="./llms.txt">llms.txt</a>
+            <a href="./search-index.json">search-index.json</a>
+            <a href="https://github.com/DhammaAtlas/dhamma-research-mcp" target="_blank" rel="noopener">dhamma-research-mcp</a>
+            <a href="https://github.com/DhammaAtlas/dhamma-ontology" target="_blank" rel="noopener">dhamma-ontology</a>
+            <a href="./legacy-reader/" data-i18n="legacyWord">2026 Archival Reader</a>
+          </div>
+          <p class="colophon-note" data-i18n="policyShort">
+            Public files never republish copyrighted verse text. Canonical text, commentary tradition, archaeological debate, and editorial notes remain strictly separated; absence from this index never implies absence from Buddhist literature.
+          </p>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="broadsheet-footer">
+      <span data-i18n="footerCopy">DhammaAtlas · Open Digital Humanities for Pāli &amp; Sinhala Buddhist Texts</span>
+      <div class="broadsheet-footer-links">
+        <a href="./pathways/" data-i18n="navPathways">Study Pathways</a>
+        <a href="./verify/" data-i18n="navVerify">Quote Verifier</a>
+        <a href="./daily/" data-i18n="navDaily">Daily Folio</a>
+        <a href="./developers/" data-i18n="navDev">Developers &amp; Citations</a>
         <a href="https://github.com/DhammaAtlas/.github/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener" data-i18n="footerContrib">Contributing</a>
         <a href="https://github.com/DhammaAtlas/.github/blob/main/SECURITY.md" target="_blank" rel="noopener" data-i18n="footerSecurity">Security</a>
       </div>
-    </div>
-  </footer>
+    </footer>
+  </div>
 
   <script src="./portal.js" defer></script>
 </body>
