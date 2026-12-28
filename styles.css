@@ -847,10 +847,10 @@ button {
   background: var(--surface-elevated);
 }
 
-/* ---------- 3 Bespoke Visual Artifact Explorer Cards ---------- */
+/* ---------- 4 Bespoke Visual Artifact Explorer Cards ---------- */
 .explorers-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.35rem;
 }
 
@@ -893,6 +893,10 @@ button {
   background: radial-gradient(circle at 50% 45%, rgba(103, 185, 154, 0.18), rgba(16, 13, 10, 0.95) 75%);
 }
 
+.stage-puredhamma {
+  background: radial-gradient(circle at 50% 45%, rgba(194, 163, 240, 0.2), rgba(16, 13, 12, 0.96) 76%);
+}
+
 :root[data-theme="light"] .stage-tipitaka {
   background: radial-gradient(circle at 50% 45%, rgba(182, 134, 42, 0.16), #efe4cf 78%);
 }
@@ -903,6 +907,10 @@ button {
 
 :root[data-theme="light"] .stage-atlas {
   background: radial-gradient(circle at 50% 45%, rgba(28, 111, 82, 0.14), #ebe4d5 78%);
+}
+
+:root[data-theme="light"] .stage-puredhamma {
+  background: radial-gradient(circle at 50% 45%, rgba(124, 92, 178, 0.15), #ece4f0 78%);
 }
 
 .artifact-badge {
