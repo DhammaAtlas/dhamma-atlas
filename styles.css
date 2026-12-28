@@ -750,6 +750,10 @@ a:hover {
   align-items: start;
 }
 
+.colophon-grid > * {
+  min-width: 0;
+}
+
 .data-list {
   list-style: none;
   margin: 0;
@@ -904,7 +908,7 @@ a:hover {
   .explorer-grid,
   .tools-strip,
   .colophon-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
