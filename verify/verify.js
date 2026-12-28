@@ -3,6 +3,7 @@
     en: {
       brandSub: "Quote & Citation Verifier",
       navPortal: "Portal",
+      navPathways: "Pathways",
       navDaily: "Daily Study",
       navDev: "Developers",
       themeDay: "Parchment",
@@ -38,6 +39,7 @@
     si: {
       brandSub: "උපුටා දැක්වීම් සහ පාඨ සත්‍යාපනය",
       navPortal: "ද්වාරය",
+      navPathways: "අධ්‍යයන මාර්ග",
       navDaily: "දෛනික අධ්‍යයනය",
       navDev: "සංවර්ධකයින්",
       themeDay: "පුස්කොළ තේමාව",

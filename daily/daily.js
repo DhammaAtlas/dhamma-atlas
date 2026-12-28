@@ -3,8 +3,10 @@
     en: {
       brandSub: "Daily Verified Study",
       navPortal: "Portal",
+      navPathways: "Pathways",
       navVerify: "Verify a Quote",
       navDev: "Developers",
+      printBtn: "Print Handout",
       themeDay: "Parchment",
       themeNight: "Celestial",
       datePrefix: "Daily Verified Selection",
@@ -25,8 +27,10 @@
     si: {
       brandSub: "දෛනික සත්‍යාපිත අධ්‍යයනය",
       navPortal: "ද්වාරය",
+      navPathways: "අධ්‍යයන මාර්ග",
       navVerify: "පාඨ පරීක්ෂාව",
       navDev: "සංවර්ධකයින්",
+      printBtn: "පත්‍රිකාව මුද්‍රණය කරන්න",
       themeDay: "පුස්කොළ තේමාව",
       themeNight: "අඳුරු තේමාව",
       datePrefix: "දෛනික සත්‍යාපිත තේරීම",

@@ -930,3 +930,57 @@ a:hover {
     transition: none;
   }
 }
+
+/* Print-ready bilingual study handouts (Daham Pasala / seminar sheets) */
+@media print {
+  :root,
+  :root[data-theme="dark"],
+  :root[data-theme="light"] {
+    --deep: #ffffff;
+    --ground: #ffffff;
+    --panel: #ffffff;
+    --panel-alt: #ffffff;
+    --ink: #111111;
+    --muted: #333333;
+    --gold: #4a3108;
+    --line: #cccccc;
+    --filigree: #999999;
+    --shadow: none;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    font-size: 11pt;
+    line-height: 1.45;
+  }
+
+  .masthead,
+  .controls,
+  .nav-links,
+  .hero-actions,
+  .card-actions,
+  .verify-actions,
+  .examples,
+  .search-controls,
+  .no-print,
+  button {
+    display: none !important;
+  }
+
+  .card,
+  .daily-card,
+  .path-card,
+  .verdict,
+  .verify-box {
+    box-shadow: none !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border-color: #999999 !important;
+  }
+
+  a {
+    color: #111111 !important;
+    text-decoration: underline;
+  }
+}

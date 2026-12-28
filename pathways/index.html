@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thematic Study Pathways · DhammaAtlas</title>
+  <meta name="description" content="Curated bilingual Theravāda study pathways connecting verified Tipiṭaka concepts, Jātaka stories, classical historical sites, and canonical sutta links.">
+  <meta name="theme-color" content="#0a0f1e">
+  <link rel="canonical" href="https://dhamma-atlas-nibbana.web.app/pathways/">
+  <link rel="icon" type="image/svg+xml" href="../icon.svg">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta property="og:title" content="Thematic Study Pathways · DhammaAtlas">
+  <meta property="og:description" content="Explore Doctrine ↔ Story ↔ Place across Tipiṭaka Cosmos, Jātaka Cosmos, and Buddhist Historical Atlas.">
+  <meta property="og:image" content="https://dhamma-atlas-nibbana.web.app/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .path-wrap { max-width: 74rem; margin: 0 auto; padding: clamp(2rem, 5vw, 3.2rem) clamp(1rem, 4vw, 2.5rem); }
+    .path-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; margin: 1.25rem 0 1.5rem; }
+    .path-grid { display: grid; gap: 1.35rem; }
+    .path-card { background: var(--panel); border: 1px solid var(--filigree); border-radius: var(--radius); padding: clamp(1.25rem, 3vw, 1.75rem); box-shadow: var(--shadow); }
+    .path-card h2 { font-family: var(--font-serif); font-size: 1.45rem; margin: 0.25rem 0 0.45rem; }
+    .path-summary { color: var(--muted); font-size: 0.94rem; margin: 0 0 1.1rem; max-width: 72ch; }
+    .pillar-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+    .pillar-col h3 { font-family: var(--font-serif); font-size: 0.92rem; color: var(--gold); margin: 0 0 0.55rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    .pill-stack { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .path-pill { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.83rem; padding: 0.32rem 0.62rem; border-radius: 6px; background: var(--deep); border: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+    .path-pill:hover { border-color: var(--gold); color: var(--gold); }
+    .sutta-bar { margin-top: 1rem; padding-top: 0.85rem; border-top: 1px dashed var(--line); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; font-size: 0.86rem; }
+    .scope-banner { background: var(--ground); border: 1px solid var(--line); border-radius: 8px; padding: 0.85rem 1.05rem; font-size: 0.84rem; color: var(--muted); margin-bottom: 1.4rem; }
+    @media (max-width: 860px) { .pillar-cols { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="../">
+        <span class="brand-seal" aria-hidden="true">☸</span>
+        <span class="brand-text">
+          <strong>DhammaAtlas</strong>
+          <small data-i18n="brandSub">Doctrine · Story · Place Pathways</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../" data-i18n="navPortal">Portal</a>
+        <a href="../verify/" data-i18n="navVerify">Verify Quote</a>
+        <a href="../daily/" data-i18n="navDaily">Daily Study</a>
+        <a href="../developers/" data-i18n="navDev">Developers</a>
+      </nav>
+      <div class="controls" role="group" aria-label="Display controls">
+        <div class="segmented" role="group" aria-label="Language">
+          <button type="button" id="lang-en" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" id="lang-si" data-lang="si" aria-pressed="false">සිං</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false">
+          <span aria-hidden="true" id="theme-icon">☀</span>
+          <span data-i18n="themeDay">Parchment</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="path-wrap">
+    <p class="eyebrow" data-i18n="eyebrow">Cross-App Theravāda Curriculum · Print-Ready</p>
+    <h1 style="font-family:var(--font-serif);font-size:clamp(1.85rem,4vw,2.75rem);margin:0 0 0.55rem;" data-i18n="heroTitle">Doctrine, Story &amp; Geography Together</h1>
+    <p class="hero-lead" style="max-width:64ch;margin-bottom:1rem;" data-i18n="heroLead">
+      Six curated Theravāda study pathways uniting canonical Tipiṭaka concepts, verified Jātaka stories, classical South &amp; Southeast Asian historical sites, and direct sutta references on one page.
+    </p>
+
+    <div class="path-toolbar">
+      <div class="scope-banner" style="margin:0;flex:1 1 26rem;" data-i18n="scopeBanner">
+        Editorial study curation: every link points to an independently verified record while keeping early canonical text, Jātaka commentary tales, and archaeological geography strictly separated.
+      </div>
+      <button type="button" id="print-btn" class="btn btn-secondary no-print" data-i18n="printBtn">Print Study Handout</button>
+    </div>
+
+    <div id="pathways-list" class="path-grid" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-note" data-i18n="footerNote">
+        DhammaAtlas Open Digital Humanities · Print this page for Dhamma-school or seminar handouts.
+      </p>
+    </div>
+  </footer>
+
+  <script src="./pathways.js" defer></script>
+</body>
+</html>

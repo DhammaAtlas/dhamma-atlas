@@ -1,4 +1,4 @@
-const CACHE_NAME = "dhammaatlas-portal-v5";
+const CACHE_NAME = "dhammaatlas-portal-v6";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -19,6 +19,10 @@ const PRECACHE_URLS = [
   "./developers/",
   "./developers/index.html",
   "./developers/developers.js",
+  "./pathways/",
+  "./pathways/index.html",
+  "./pathways/pathways.js",
+  "./pathways/pathways.json",
 ];
 
 self.addEventListener("install", (event) => {

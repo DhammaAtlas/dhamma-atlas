@@ -27,11 +27,17 @@ jobs:
       - name: Run syntax and index tests
         run: |
           node --check portal.js
+          node --check verify/verify.js
+          node --check daily/daily.js
+          node --check developers/developers.js
+          node --check pathways/pathways.js
           node --test tests/*.test.mjs
 
       - name: Commit updated stats.json or search-index.json if changed
+        id: commit
         run: |
           if git diff --quiet -- stats.json search-index.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No stats or search index changes detected."
             exit 0
           fi
@@ -40,3 +46,14 @@ jobs:
           git add stats.json search-index.json
           git commit -m "chore(sync): refresh verified release stats and universal search index"
           git push origin main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy refreshed portal to Firebase Hosting
+        if: ${{ steps.commit.outputs.changed == 'true' && vars.FIREBASE_PROJECT_ID != '' }}
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          channelId: live
+          projectId: ${{ vars.FIREBASE_PROJECT_ID || 'dhamma-atlas-nibbana' }}
+          target: portal

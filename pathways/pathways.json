@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "scope_note": "Editorial study pathways grouping verified Tipiṭaka Cosmos concepts, Jātaka Cosmos stories, Buddhist Historical Atlas sites, and canonical sutta links for learning and Dhamma-school study. Grouping is editorial curation and never asserts historical equivalence between commentary tales and canonical discourses.",
+  "pathways": [
+    {
+      "id": "four_noble_truths",
+      "title_en": "Four Noble Truths & The Path",
+      "title_si": "චතුරාර්ය සත්‍යය සහ ආර්ය මාර්ගය",
+      "summary_en": "Trace how dukkha, craving (taṇhā), cessation (Nibbāna), and the Noble Eightfold Path connect across early discourses, ethical stories, and Isipatana.",
+      "summary_si": "දුක්ඛ, තණ්හා, නිබ්බාණ සහ ආර්ය අෂ්ටාංගික මාර්ගය පිටක සූත්‍ර, ජාතක කතා සහ ඉසිපතන මිගදාය හරහා සම්බන්ධ වන ආකාරය ගවේෂණය කරන්න.",
+      "concepts": ["noble_truths", "eightfold_path", "dukkha", "tanha", "nibbana"],
+      "jatakas": ["ja1", "ja11"],
+      "places": ["isipatana", "uruvela"],
+      "sutta_ref": { "uid": "sn56.11", "label_en": "SN 56.11 · Dhammacakkappavattana Sutta", "label_si": "SN 56.11 · ධම්මචක්කප්පවත්තන සූත්‍රය", "url": "https://suttacentral.net/sn56.11" }
+    },
+    {
+      "id": "dependent_origination",
+      "title_en": "Conditionality, Impermanence & Letting Go",
+      "title_si": "පටිච්චසමුප්පාදය, අනිච්චතාව සහ නෛෂ්ක්‍රම්‍යය",
+      "summary_en": "Inspect Dependent Origination, impermanence (anicca), and non-self (anattā) alongside renunciation narratives and Uruvelā's Udāna settings.",
+      "summary_si": "පටිච්චසමුප්පාදය, අනිච්චතාව සහ අනත්ත දහම නෛෂ්ක්‍රම්‍ය ජාතක කතා සහ උරුවෙලා උදාන පසුබිම සමඟ අධ්‍යයනය කරන්න.",
+      "concepts": ["dependent_origination", "anicca", "anatta", "kamma"],
+      "jatakas": ["ja9", "ja10"],
+      "places": ["uruvela", "mithila"],
+      "sutta_ref": { "uid": "ud1.1", "label_en": "Ud 1.1 · Paṭhamabodhisutta", "label_si": "Ud 1.1 · පඨමබෝධි සූත්‍රය", "url": "https://suttacentral.net/ud1.1" }
+    },
+    {
+      "id": "mindfulness_discernment",
+      "title_en": "Mindfulness, Heedfulness & Careful Judgment",
+      "title_si": "සතිය, අප්පමාදය සහ ප්‍රඥා ගවේෂණය",
+      "summary_en": "Connect canonical teachings on sati, appamāda, and paññā with verified Jātaka stories of watchfulness and preparation across Sāvatthī and Takkasilā.",
+      "summary_si": "සතිය, අප්පමාදය සහ ප්‍රඥාව පිළිබඳ පිටක දේශනා, විමසිලිමත් බව දක්වන ජාතක කතා සහ සැවැත්නුවර/තක්ෂිලා පසුබිම සමඟ සසඳන්න.",
+      "concepts": ["sati", "appamada", "panna", "citta"],
+      "jatakas": ["ja21", "ja16", "ja1"],
+      "places": ["savatthi", "takkasila"],
+      "sutta_ref": { "uid": "mn10", "label_en": "MN 10 · Satipaṭṭhāna Sutta", "label_si": "MN 10 · සතිපට්ඨාන සූත්‍රය", "url": "https://suttacentral.net/mn10" }
+    },
+    {
+      "id": "metta_non_harm",
+      "title_en": "Loving-Kindness, Non-Harm & Gentle Speech",
+      "title_si": "මෙත්තා, අවිහිංසාව සහ ප්‍රිය වචනය",
+      "summary_en": "Pair mettā, non-anger (kodha), and sīla with classic compassion Jātakas (Nandivisāla, Banyan Deer, Matakabhatta) and Kosambī's harmony tradition.",
+      "summary_si": "මෙත්තා, අක්‍රෝධය සහ සීලය කරුණා ජාතක කතා (නන්දිවිසාල, නිග්‍රෝධමිග, මතකභත්ත) සහ කොසඹෑනුවර සමඟි ඉතිහාසය සමඟ අධ්‍යයනය කරන්න.",
+      "concepts": ["metta", "kodha", "sila", "kusala"],
+      "jatakas": ["ja28", "ja12", "ja18"],
+      "places": ["kosambi", "baranasi"],
+      "sutta_ref": { "uid": "snp1.8", "label_en": "Snp 1.8 · Karaṇīyamettā Sutta", "label_si": "Snp 1.8 · කරණීයමෙත්ත සූත්‍රය", "url": "https://suttacentral.net/snp1.8" }
+    },
+    {
+      "id": "generosity_leadership",
+      "title_en": "Generosity, Hospitality & Selfless Leadership",
+      "title_si": "දානය, පරිත්‍යාගය සහ කාරුණික නායකත්වය",
+      "summary_en": "Explore dāna and wholesome conduct alongside the Wise Hare (Sasa), Vessantara, and Monkey King's Bridge Jātakas and Sukhothai's inscribed Jātaka plaques.",
+      "summary_si": "දානය සහ කුසල ධර්ම සස, වෙස්සන්තර සහ මහා කපි ජාතක කතා මෙන්ම රජගහනුවර සහ සුඛෝතායි ජාතක ශිලා කැටයම් සමඟ ගවේෂණය කරන්න.",
+      "concepts": ["dana", "sila", "dhamma", "sangha"],
+      "jatakas": ["ja316", "ja547", "ja407"],
+      "places": ["rajagaha", "sukhothai"],
+      "sutta_ref": { "uid": "iti26", "label_en": "Iti 26 · Dānasutta", "label_si": "Iti 26 · දාන සූත්‍රය", "url": "https://suttacentral.net/iti26" }
+    },
+    {
+      "id": "textual_transmission",
+      "title_en": "Preserving the Tipiṭaka Across Six Councils",
+      "title_si": "සංගායනා හයක් හරහා ත්‍රිපිටකය සුරැකීම",
+      "summary_en": "Follow the textual lineage of Buddha, Dhamma, Saṅgha, and truth (sacca) from Rājagaha and Pāṭaliputta through Anurādhapura, Aluvihāra, Mandalay, and Yangon.",
+      "summary_si": "රජගහනුවර සහ පාටලීපුත්‍රයේ සිට අනුරාධපුර, අලුවිහාරය, මැන්ඩලේ සහ යැංගොන් දක්වා ත්‍රිපිටක සංරක්ෂණ ඉතිහාසය ගවේෂණය කරන්න.",
+      "concepts": ["buddha", "dhamma", "sangha", "sacca"],
+      "jatakas": ["ja22", "ja3"],
+      "places": ["rajagaha", "pataliputta", "anuradhapura", "aluvihara", "mandalay", "yangon"],
+      "sutta_ref": { "uid": "dn16", "label_en": "DN 16 · Mahāparinibbāna Sutta", "label_si": "DN 16 · මහාපරිනිබ්බාන සූත්‍රය", "url": "https://suttacentral.net/dn16" }
+    }
+  ]
+}

@@ -5,6 +5,7 @@
 ## Live Public Web Applications
 
 - DhammaAtlas Portal & Universal Search (794 indexed entries + Pāli sutta reference quick-jump): https://dhamma-atlas-nibbana.web.app/
+- Thematic Study Pathways (Doctrine ↔ Story ↔ Place): https://dhamma-atlas-nibbana.web.app/pathways/
 - Quote & Citation Verifier (check viral Buddha quotes, URNs & canonical terms): https://dhamma-atlas-nibbana.web.app/verify/
 - Daily Verified Study Card: https://dhamma-atlas-nibbana.web.app/daily/
 - Developer & AI Integration Guide: https://dhamma-atlas-nibbana.web.app/developers/
