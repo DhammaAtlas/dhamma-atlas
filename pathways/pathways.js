@@ -6,8 +6,8 @@
       navVerify: "Verify Quote",
       navDaily: "Daily Study",
       navDev: "Developers",
-      themeDay: "Parchment",
-      themeNight: "Celestial",
+      themeDay: "Paper",
+      themeNight: "Night",
       eyebrow: "Cross-App Theravāda Curriculum · Print-Ready",
       heroTitle: "Doctrine, Story & Geography Together",
       heroLead:
@@ -28,8 +28,8 @@
       navVerify: "පාඨ පරීක්ෂාව",
       navDaily: "දෛනික අධ්‍යයනය",
       navDev: "සංවර්ධකයින්",
-      themeDay: "පුස්කොළ තේමාව",
-      themeNight: "අඳුරු තේමාව",
+      themeDay: "පුස්කොළ",
+      themeNight: "අඳුරු",
       eyebrow: "ත්‍රිවිධ ථේරවාද අධ්‍යයන මාර්ග · මුද්‍රණයට සුදුසුයි",
       heroTitle: "ධර්මය, ජාතක කතා සහ භූගෝලීය පසුබිම එකට",
       heroLead:
@@ -62,9 +62,7 @@
   } catch (_) {}
 
   let currentLang = params.get("lang") === "si" || params.get("lang") === "en" ? params.get("lang") : savedLang || "en";
-  let currentTheme =
-    savedTheme ||
-    (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+  let currentTheme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : "light";
 
   let pathwaysDoc = null;
   let indexData = null;
@@ -78,13 +76,13 @@
   }
 
   function applyTheme(theme) {
-    currentTheme = theme === "light" ? "light" : "dark";
+    currentTheme = theme === "dark" ? "dark" : "light";
     root.setAttribute("data-theme", currentTheme);
-    themeBtn.setAttribute("aria-pressed", String(currentTheme === "light"));
-    themeIcon.textContent = currentTheme === "light" ? "☾" : "☀";
+    themeBtn.setAttribute("aria-pressed", String(currentTheme === "dark"));
+    themeIcon.textContent = currentTheme === "dark" ? "☀" : "☾";
     const span = themeBtn.querySelector("[data-i18n]");
     if (span) {
-      const k = currentTheme === "light" ? "themeNight" : "themeDay";
+      const k = currentTheme === "dark" ? "themeDay" : "themeNight";
       span.setAttribute("data-i18n", k);
       span.textContent = I18N[currentLang][k];
     }

@@ -1,220 +1,222 @@
 (() => {
   const I18N = {
     en: {
-      skip: "Skip to explorers",
-      brandSub: "ධම්ම ඇට්ලස් · Open Buddhist Knowledge",
-      navSearch: "Search",
+      skip: "Skip to search",
+      brandSub: "ධම්ම ඇට්ලස්",
       navExplorers: "Explorers",
       navPathways: "Pathways",
       navVerify: "Verify Quote",
-      navDaily: "Daily Study",
+      navDaily: "Daily",
       navDev: "Developers",
-      navEcosystem: "Data & MCP",
-      navPrinciples: "Principles",
-      navGithub: "GitHub ↗",
-      ctaPathways: "Study Pathways →",
-      ctaVerify: "Verify a Quote →",
-      ctaDaily: "Daily Study →",
-      devPortalBtn: "Developers & URNs →",
-      searchEyebrow: "Universal Discovery · 788 Indexed Entries",
-      searchTitle: "Search Across Tipiṭaka, Jātaka & Historical Sites",
-      searchSub:
-        "Jump directly to any canonical Tipiṭaka concept, Sinhala Jātaka catalogue entry, Pāli sutta reference (e.g. MN10, DN16), or South Asian historical site.",
-      searchPlaceholder: "Search Nibbāna, තණ්හා, JA28, MN10, Uruvelā, Anurādhapura…",
-      scopeAll: "All (788)",
-      scopeConcepts: "Tipiṭaka Concepts (214)",
-      scopeJatakas: "Jātaka Catalogue (550)",
+      devPortalBtn: "Developers & Citation Generator →",
+      scopeAll: "All (794)",
+      scopeConcepts: "Concepts (214)",
+      scopeJatakas: "Jātakas (550)",
       scopeVerified: "Verified Readers (30)",
-      scopePlaces: "Historical Sites (24)",
-      tryLabel: "Try:",
+      scopePlaces: "Historical Sites (30)",
+      tryLabel: "Examples:",
+      searchPlaceholder: "Search Nibbāna, තණ්හා, JA28, MN10, Uruvelā, Anurādhapura…",
       searchLoading: "Loading index…",
       searchError: "Unable to load search index right now.",
       searchNoMatch:
         "No match in the indexed canonical concepts, Jātaka catalogue entries, or historical sites. Absence here does not imply absence from Buddhist texts.",
-      badgeTipitaka: "Tipiṭaka Cosmos ↗",
-      badgeSuttaRef: "Pāli Sutta Quick-Jump ↗",
-      badgeJatakaVerified: "Jātaka Cosmos · Verified ↗",
-      badgeJatakaQueued: "Jātaka Catalogue · Queued ↗",
-      badgeHistorical: "Historical Atlas ↗",
-      historicalBadge: "Historical Gazetteer · v0.2",
+      badgeTipitaka: "Tipiṭaka Cosmos",
+      badgeSuttaRef: "Pāli Sutta Quick-Jump",
+      badgeJatakaVerified: "Jātaka · Verified",
+      badgeJatakaQueued: "Jātaka · Catalogue",
+      badgeHistorical: "Historical Atlas",
+      historicalBadge: "Release v0.3 · Pāli · සිංහල · EN",
       historicalDesc:
-        "An evidence-tiered geographic atlas and accessible bilingual SVG map keeping early canonical attestations, commentarial/chronicle traditions, and archaeological status visibly separated across classical Buddhist sites, with a Councils & Tipiṭaka transmission overlay.",
-      mSites: "South Asian sites",
-      mLayers: "distinct evidence layers",
-      mRegions: "Council & transmission stops",
-      themeDay: "Parchment",
-      themeNight: "Celestial",
-      heroEyebrow: "Evidence-First Digital Humanities",
-      heroTitle: "Exploring the Dhamma through connected knowledge.",
+        "Evidence-tiered bilingual SVG gazetteer mapping 30 classical sites across Majjhimadesa, Gandhāra, Sri Lanka, and Southeast Asia with a 9-stop Buddhist Councils transmission overlay.",
+      mSites: "sites",
+      mLayers: "evidence tiers",
+      mRegions: "council stops",
+      themeDay: "Paper",
+      themeNight: "Night",
+      heroEyebrow: "Pāli · සිංහල · English Digital Archive",
+      heroTitle: "A citation-first reference atlas for Theravāda texts.",
       heroLead:
-        "Open-source interactive knowledge graphs, bilingual manuscript readers, and reproducible source-pinned datasets connecting classical Pāli and Sinhala texts for readers, researchers, and developers.",
-      ctaExplore: "Explore Live Apps",
-      ctaOrg: "Browse GitHub Org ↗",
-      statBooks: "Indexed BJT Books",
+        "Search canonical Tipiṭaka concepts, the 550-title Sinhala Jātaka catalogue, Pāli sutta references, and classical historical sites — every entry linked to pinned primary sources.",
+      statBooks: "BJT Books",
       statShards: "(98 shards)",
-      statReceipts: "Exact Bilingual Receipts",
-      statJataka: "Jātaka Catalogue Titles",
+      statReceipts: "Bilingual Receipts",
+      statJataka: "Jātaka Titles",
       statVerified: "(30 verified)",
-      expEyebrow: "Flagship Public Applications",
-      expTitle: "Interactive Knowledge Explorers",
+      statSites: "Historical Sites",
+      expEyebrow: "Primary Collections",
+      expTitle: "Three Interactive Explorers",
       expNote:
-        "Every public app pairs interactive 3D/2D exploration with source-pinned primary receipts and explicit coverage boundaries.",
-      tipitakaBadge: "Canonical Graph · v153",
+        "Each collection keeps canonical text, commentary tradition, archaeological status, and editorial notes visibly separated.",
+      tipitakaBadge: "Release v153 · Pāli · සිංහල · EN",
       tipitakaDesc:
-        "A citation-first 3D Galaxy Cosmos and accessible 2D constellation connecting selected Buddha Jayanthi Tipiṭaka books, 214 canonical concepts, directed doctrinal claims, and bilingual Tipitaka.lk source receipts.",
-      mLinks: "verified links",
-      mClaims: "semantic claim receipts",
-      mHubs: "cross-text hubs",
-      jatakaBadge: "Narrative & Reader · v76",
+        "3D constellation and accessible 2D reader linking 13 Khuddaka Nikāya books, 214 canonical concepts, directed doctrinal claims, and exact Tipitaka.lk passage receipts.",
+      mLinks: "links",
+      mClaims: "claims",
+      mHubs: "hubs",
+      jatakaBadge: "Release v76 · සිංහල · Pāli · EN",
       jatakaDesc:
-        "A Sinhala-first explorer for discovering Jātaka tales, inspecting commentary-scoped character appearances and the 48-stop Saṃsāra Thread, and reading full illustrated stories with visibly separated source layers.",
-      mCatalogue: "Sinhala catalogue titles",
-      mStories: "verified illustrated stories",
-      mReaders: "complete readers + JA28 pilot",
-      openFirebase: "Open Explorer (Firebase) ↗",
-      mirrorChatgpt: "ChatGPT Site ↗",
-      sourceCode: "Repository ↗",
+        "Sinhala-first Jātaka library with the full 550-title catalogue, 48-stop Saṃsāra Thread, Scholar Desk OCR proofs, and illustrated readers separating canonical verse from commentary.",
+      mCatalogue: "titles",
+      mStories: "verified",
+      mReaders: "full readers",
+      openTipitaka: "Open Tipiṭaka Cosmos →",
+      openJataka: "Open Jātaka Cosmos →",
+      openHistorical: "Open Historical Atlas →",
+      sourceCode: "Source",
+      mirrorLink: "Mirror",
+      councilsLink: "Councils Overlay",
+      studyEyebrow: "Study & Verification",
+      studyTitle: "Built for Readers, Teachers & Fact-Checking",
+      tVerifyTitle: "Quote & Citation Verifier",
+      tVerifyDesc:
+        "Paste a viral “Buddha said…” quote, Pāli sutta reference, or dhamma: URN to check 18 documented misattributions and scan canonical terms locally.",
+      tVerifyCta: "Open Verifier →",
+      tPathwaysTitle: "Thematic Study Pathways",
+      tPathwaysDesc:
+        "Six bilingual Theravāda curricula uniting Tipiṭaka concepts, verified Jātaka tales, historical geography, and primary suttas — formatted for printing.",
+      tPathwaysCta: "Browse Pathways →",
+      tDailyTitle: "Daily Verified Study Trio",
+      tDailyDesc:
+        "One canonical concept, one verified Jātaka story, and one classical historical site selected deterministically each UTC day with copyable citations.",
+      tDailyCta: "Today’s Selection →",
       ecoEyebrow: "Open Infrastructure & Archives",
-      ecoTitle: "Datasets, AI Integration & Legacy Reader",
-      assetsKicker: "Public Datasets",
-      assetsDesc:
-        "Immutable, quote-free, SHA-256-verified JSON graph shards and manifests powering Tipiṭaka Cosmos. Built for reproducibility without republishing copyrighted verse text.",
-      browseAssets: "Browse Datasets ↗",
-      mcpKicker: "AI & Developer Access",
+      ecoTitle: "Datasets, MCP & Archival Edition",
+      mcpHeading: "Read-Only MCP & Academic Citations",
       mcpDesc:
-        "Connect AI assistants to Tipiṭaka Cosmos over stateless Streamable HTTP. Returns verified concept search, directed paths, citation IDs, and Tipitaka.lk links — no account required.",
-      copyBtn: "Copy URL",
-      copiedBtn: "Copied!",
-      mcpGuide: "MCP Setup Guide ↗",
-      legacyKicker: "Preserved Standalone Edition",
-      legacyTitle: "Archival Sinhala Book Atlas",
+        "Connect AI assistants anonymously over stateless Streamable HTTP, or run our 11-tool MIT gateway covering all four pillars with BibTeX, RIS, and CSL-JSON citations.",
+      assetsHeading: "SHA-256 Open Datasets & Shared Ontology",
+      assetsDesc:
+        "Immutable, quote-free JSON graph shards, the 214-concept multilingual ontology registry, and reproducible static manifests.",
+      copyBtn: "Copy",
+      copiedBtn: "Copied",
+      legacyTitle: "Archival Sinhala Book Atlas (Dec 2026)",
       legacyDesc:
-        "The original standalone single-file Sinhala reader & 82-concept rotatable map (December 2026) remains preserved intact as a static archive alongside the newer multi-book cosmos apps.",
+        "The original standalone single-file Sinhala reader and 82-concept rotatable map remains preserved intact as a static archive.",
       openLegacy: "Open Archival Reader →",
-      prinEyebrow: "Scholarly & Engineering Standards",
-      prinTitle: "How DhammaAtlas Is Built",
-      p1Title: "Evidence First",
+      prinEyebrow: "Editorial Policy",
+      prinTitle: "How Evidence Is Handled",
+      p1Title: "Quote-free public metadata:",
       p1Desc:
-        "Visualisations never invent doctrinal claims. Every edge, passage receipt, and scope disclaimer traces back to a pinned edition with transparent review and quarantine ledgers.",
-      p2Title: "Multilingual & Accessible",
+        "Public JSON indexes never republish copyrighted verse prose; every receipt links back to its pinned primary edition (Tipitaka.lk BJT, SuttaCentral CC0, 1895 Chalmers/Cowell).",
+      p2Title: "Strict layer separation:",
       p2Desc:
-        "Designed across Pāli, Sinhala, and English with Sinhala-script Pāli fidelity, warm parchment/night reading themes, keyboard navigation, and 2D fallbacks where WebGL is unavailable.",
-      p3Title: "Open & Reproducible",
+        "Early canonical attestations, commentarial or chronicle traditions, archaeological debates, and modern editorial summaries are never conflated.",
+      p3Title: "Honest coverage boundaries:",
       p3Desc:
-        "Automated CI grounding checks, deterministic static builds, SHA-256 asset manifests, and strict respect for primary-source licences and copyright boundaries.",
+        "An empty search result reflects indexed coverage only and never implies absence from the wider Buddhist canon.",
       footerNote:
-        "Open-source digital humanities tools for studying Buddhist texts. Contributions, source corrections, and respectful scholarly review are welcome on GitHub.",
+        "Open-source digital humanities infrastructure for Pāli and Sinhala Buddhist texts. Corrections and scholarly review are welcome on GitHub.",
       footerContrib: "Contributing",
       footerSecurity: "Security",
-      footerLegacy: "Archival Reader",
     },
     si: {
-      skip: "ගවේෂණ යෙදුම් වෙත යන්න",
-      brandSub: "DhammaAtlas · විවෘත බෞද්ධ දැනුම් සිතියම",
-      navSearch: "සොයන්න",
-      navExplorers: "ගවේෂණ යෙදුම්",
+      skip: "සෙවුම වෙත යන්න",
+      brandSub: "DhammaAtlas",
+      navExplorers: "ගවේෂකයෝ",
       navPathways: "අධ්‍යයන මාර්ග",
       navVerify: "පාඨ පරීක්ෂාව",
-      navDaily: "දෛනික අධ්‍යයනය",
+      navDaily: "දෛනික",
       navDev: "සංවර්ධකයින්",
-      navEcosystem: "දත්ත සහ MCP",
-      navPrinciples: "මූලධර්ම",
-      navGithub: "GitHub ↗",
-      ctaPathways: "අධ්‍යයන මාර්ග →",
-      ctaVerify: "පාඨයක් පරීක්ෂා කරන්න →",
-      ctaDaily: "දෛනික අධ්‍යයනය →",
-      devPortalBtn: "සංවර්ධක ද්වාරය →",
-      searchEyebrow: "සමස්ත ගවේෂණය · ඇතුළත් කිරීම් 788",
-      searchTitle: "ත්‍රිපිටකය, ජාතක සහ ඓතිහාසික ස්ථාන සොයන්න",
-      searchSub:
-        "ඉංග්‍රීසි, සිංහල හෝ පාලි භාෂාවෙන් ඕනෑම ත්‍රිපිටක සංකල්පයක්, ජාතක කතාවක්, සූත්‍ර යොමුවක් (උදා: MN10, DN16) හෝ ඓතිහාසික ස්ථානයක් වෙත සෘජුව පිවිසෙන්න.",
-      searchPlaceholder: "Nibbāna, තණ්හා, JA28, MN10, උරුවෙලා, අනුරාධපුර සොයන්න…",
-      scopeAll: "සියල්ල (788)",
-      scopeConcepts: "ත්‍රිපිටක සංකල්ප (214)",
-      scopeJatakas: "ජාතක නාමාවලිය (550)",
+      devPortalBtn: "සංවර්ධක ද්වාරය සහ උපුටා දැක්වීම් →",
+      scopeAll: "සියල්ල (794)",
+      scopeConcepts: "සංකල්ප (214)",
+      scopeJatakas: "ජාතක (550)",
       scopeVerified: "සත්‍යාපිත පාඨක (30)",
-      scopePlaces: "ඓතිහාසික ස්ථාන (24)",
+      scopePlaces: "ඓතිහාසික ස්ථාන (30)",
       tryLabel: "උදාහරණ:",
+      searchPlaceholder: "Nibbāna, තණ්හා, JA28, MN10, උරුවෙලා, අනුරාධපුර සොයන්න…",
       searchLoading: "සූචිය පූරණය වෙමින් පවතී…",
       searchError: "සෙවුම් සූචිය පූරණය කිරීමට නොහැකි විය.",
       searchNoMatch:
         "සුචිගත සංකල්ප, ජාතක නාමාවලිය සහ ඓතිහාසික ස්ථාන තුළ ගැළපීමක් හමු නොවීය.",
-      badgeTipitaka: "ත්‍රිපිටක කොස්මෝස් ↗",
-      badgeSuttaRef: "පාලි සූත්‍ර සෘජු යොමුව ↗",
-      badgeJatakaVerified: "ජාතක කොස්මෝස් · සත්‍යාපිතයි ↗",
-      badgeJatakaQueued: "ජාතක නාමාවලිය · පොරොත්තු ↗",
-      badgeHistorical: "ඓතිහාසික සිතියම ↗",
-      historicalBadge: "ඓතිහාසික ගැසටියරය · v0.2",
+      badgeTipitaka: "ත්‍රිපිටක කොස්මෝස්",
+      badgeSuttaRef: "පාලි සූත්‍ර යොමුව",
+      badgeJatakaVerified: "ජාතක · සත්‍යාපිතයි",
+      badgeJatakaQueued: "ජාතක · නාමාවලිය",
+      badgeHistorical: "ඓතිහාසික සිතියම",
+      historicalBadge: "සංස්කරණය v0.3 · පාලි · සිංහල · EN",
       historicalDesc:
-        "මුල් පිටක සාක්ෂි, අටුවා/වංශකථා සම්ප්‍රදාය සහ පුරාවිද්‍යාත්මක තත්ත්වය වෙන් වෙන්ව දක්වන බෞද්ධ ඓතිහාසික සිතියම සහ ධර්ම සංගායනා සම්ප්‍රේෂණ ස්තරය.",
-      mSites: "දකුණු ආසියානු ස්ථාන",
-      mLayers: "වෙනම සාක්ෂි ස්තර",
-      mRegions: "සංගායනා සහ සම්ප්‍රේෂණ පියවර",
-      themeDay: "පුස්කොළ තේමාව",
-      themeNight: "අඳුරු තේමාව",
-      heroEyebrow: "මූලාශ්‍ර-මූලික ඩිජිටල් මානව ශාස්ත්‍ර",
-      heroTitle: "සම්බන්ධිත දැනුම තුළින් ධර්මය ගවේෂණය කරන්න.",
+        "මජ්ඣිමදේශය, ගන්ධාරය, ශ්‍රී ලංකාව සහ අග්නිදිග ආසියාවේ ඓතිහාසික ස්ථාන 30ක් සහ සංගායනා සම්ප්‍රේෂණ පියවර 9ක් වෙන් වෙන් සාක්ෂි ස්තර සහිතව දක්වයි.",
+      mSites: "ස්ථාන",
+      mLayers: "සාක්ෂි ස්තර",
+      mRegions: "සංගායනා පියවර",
+      themeDay: "පුස්කොළ",
+      themeNight: "අඳුරු",
+      heroEyebrow: "පාලි · සිංහල · ඉංග්‍රීසි ඩිජිටල් සංරක්ෂිතය",
+      heroTitle: "ථේරවාද ධර්ම මූලාශ්‍ර සඳහා සාක්ෂි-මූලික දැනුම් සිතියම.",
       heroLead:
-        "පාඨකයින්, පර්යේෂකයින් සහ සංවර්ධකයින් සඳහා සම්භාව්‍ය පාලි සහ සිංහල මූලාශ්‍ර සම්බන්ධ කරන විවෘත-මූලාශ්‍ර දැනුම් සිතියම්, ද්විභාෂා පාඨක යෙදුම් සහ සත්‍යාපිත දත්ත කට්ටල.",
-      ctaExplore: "සජීවී යෙදුම් විවෘත කරන්න",
-      ctaOrg: "GitHub සංවිධානය ↗",
-      statBooks: "සුචිගත බුද්ධ ජයන්ති ග්‍රන්ථ",
+        "ත්‍රිපිටක සංකල්ප, පන්සිය පනස් ජාතක නාමාවලිය, පාලි සූත්‍ර යොමු සහ බෞද්ධ ඓතිහාසික ස්ථාන එකම තැනකින් සොයන්න — සෑම යොමුවක්ම මුල් මූලාශ්‍රයට සම්බන්ධයි.",
+      statBooks: "බුද්ධ ජයන්ති ග්‍රන්ථ",
       statShards: "(කොටස් 98)",
-      statReceipts: "නිවැරදි ද්විභාෂා මූලාශ්‍ර",
-      statJataka: "ජාතක නාමාවලි කතා",
+      statReceipts: "ද්විභාෂා මූලාශ්‍ර",
+      statJataka: "ජාතක නාමාවලිය",
       statVerified: "(30 සත්‍යාපිතයි)",
-      expEyebrow: "ප්‍රධාන පොදු යෙදුම්",
-      expTitle: "අන්තර්ක්‍රියාකාරී දැනුම් ගවේෂකයෝ",
+      statSites: "ඓතිහාසික ස්ථාන",
+      expEyebrow: "ප්‍රධාන එකතු",
+      expTitle: "අන්තර්ක්‍රියාකාරී ගවේෂකයෝ තුන",
       expNote:
-        "සෑම පොදු යෙදුමක්ම 3D/2D ගවේෂණය සමඟ නිශ්චිත මූලාශ්‍ර යොමු සහ පැහැදිලි ආවරණ සීමා දක්වයි.",
-      tipitakaBadge: "ත්‍රිපිටක සිතියම · v153",
+        "සෑම එකතුවක්ම මුල් පිටක පෙළ, අටුවා සම්ප්‍රදාය, පුරාවිද්‍යාත්මක තත්ත්වය සහ සංස්කාරක සටහන් වෙන් වෙන්ව තබා ඇත.",
+      tipitakaBadge: "සංස්කරණය v153 · පාලි · සිංහල · EN",
       tipitakaDesc:
-        "බුද්ධ ජයන්ති ත්‍රිපිටක ග්‍රන්ථ, සම්මත ධර්ම සංකල්ප 214ක්, දිශානුගත අර්ථ සම්බන්ධතා සහ Tipitaka.lk ද්විභාෂා මූලාශ්‍ර යොමු සම්බන්ධ කරන 3D/2D දැනුම් සිතියම.",
-      mLinks: "සත්‍යාපිත සම්බන්ධතා",
-      mClaims: "අර්ථ සම්බන්ධතා",
-      mHubs: "ග්‍රන්ථ-අතර කේන්ද්‍ර",
-      jatakaBadge: "ජාතක පාඨකය · v76",
+        "බුද්ධ ජයන්ති ඛුද්දක නිකාය ග්‍රන්ථ 13ක්, සම්මත ධර්ම සංකල්ප 214ක් සහ Tipitaka.lk මූලාශ්‍ර යොමු සම්බන්ධ කරන 3D/2D දැනුම් සිතියම.",
+      mLinks: "සම්බන්ධතා",
+      mClaims: "අර්ථ සබඳතා",
+      mHubs: "කේන්ද්‍ර",
+      jatakaBadge: "සංස්කරණය v76 · සිංහල · පාලි · EN",
       jatakaDesc:
-        "පන්සිය පනස් ජාතක නාමාවලිය, චරිත හා තේමා සිතියම, 48-ස්ථාන සංසාර හුය සහ වෙන් වෙන්ව හඳුනාගත් මූලාශ්‍ර ස්තර සහිත සිංහල-මූලික ජාතක පාඨකය.",
-      mCatalogue: "සිංහල නාමාවලි කතා",
-      mStories: "සත්‍යාපිත චිත්‍රිත කතා",
-      mReaders: "සම්පූර්ණ පාඨක + JA28 නියමු",
-      openFirebase: "යෙදුම විවෘත කරන්න (Firebase) ↗",
-      mirrorChatgpt: "ChatGPT Site ↗",
-      sourceCode: "මූලාශ්‍ර කේතය ↗",
-      ecoEyebrow: "විවෘත දත්ත සහ සංරක්ෂිත පාඨකය",
-      ecoTitle: "දත්ත කට්ටල, AI / MCP සහ සංරක්ෂිත පාඨකය",
-      assetsKicker: "පොදු දත්ත කට්ටල",
-      assetsDesc:
-        "Tipiṭaka Cosmos සඳහා SHA-256 සත්‍යාපිත, මුල් පෙළ පිටපත් නොකරන (quote-free) විවෘත JSON දත්ත සංස්කරණ.",
-      browseAssets: "දත්ත කට්ටල බලන්න ↗",
-      mcpKicker: "AI සහ සංවර්ධක සම්බන්ධතාව",
+        "පන්සිය පනස් ජාතක නාමාවලිය, 48-ස්ථාන සංසාර හුය, OCR සත්‍යාපන පුවරුව සහ පාලි ගාථා අටුවාවෙන් වෙන් කර දක්වන පුස්කොළ පාඨකය.",
+      mCatalogue: "නාමාවලිය",
+      mStories: "සත්‍යාපිතයි",
+      mReaders: "සම්පූර්ණ පාඨක",
+      openTipitaka: "ත්‍රිපිටක කොස්මෝස් විවෘත කරන්න →",
+      openJataka: "ජාතක කොස්මෝස් විවෘත කරන්න →",
+      openHistorical: "ඓතිහාසික සිතියම විවෘත කරන්න →",
+      sourceCode: "මූලාශ්‍ර කේතය",
+      mirrorLink: "විකල්ප සබැඳිය",
+      councilsLink: "සංගායනා ස්තරය",
+      studyEyebrow: "අධ්‍යයනය සහ සත්‍යාපනය",
+      studyTitle: "පාඨකයින්, ගුරුවරුන් සහ පර්යේෂකයින් සඳහා",
+      tVerifyTitle: "උපුටා දැක්වීම් සත්‍යාපනය",
+      tVerifyDesc:
+        "සමාජ මාධ්‍යවල පැතිරෙන 'බුදුන් වදාළ' ප්‍රකාශ, සූත්‍ර යොමු හෝ dhamma: URN අංක වැරදි ආරෝපණ ලේඛනයට සසඳා පරීක්ෂා කරන්න.",
+      tVerifyCta: "පරීක්ෂකය විවෘත කරන්න →",
+      tPathwaysTitle: "තේමාත්මක අධ්‍යයන මාර්ග",
+      tPathwaysDesc:
+        "ත්‍රිපිටක සංකල්ප, සත්‍යාපිත ජාතක කතා, ඓතිහාසික ස්ථාන සහ මූලික සූත්‍ර එකට සම්බන්ධ කරන මුද්‍රණයට සුදුසු ද්විභාෂා අධ්‍යයන මාර්ග හයකි.",
+      tPathwaysCta: "අධ්‍යයන මාර්ග බලන්න →",
+      tDailyTitle: "දෛනික සත්‍යාපිත අධ්‍යයන ත්‍රිත්වය",
+      tDailyDesc:
+        "සෑම UTC දිනකම සම්මත සංකල්පයක්, ජාතක කතාවක් සහ ඓතිහාසික ස්ථානයක් උපුටා දැක්වීම් සහිතව පිරිනමයි.",
+      tDailyCta: "අද තේරීම බලන්න →",
+      ecoEyebrow: "විවෘත දත්ත සහ සංරක්ෂිතය",
+      ecoTitle: "දත්ත කට්ටල, MCP සහ සංරක්ෂිත පාඨකය",
+      mcpHeading: "පොදු කියවීම්-පමණක් MCP සහ උපුටා දැක්වීම්",
       mcpDesc:
-        "ඔබේ AI සහායකයා Tipiṭaka Cosmos වෙත සෘජුව සම්බන්ධ කරන්න. සත්‍යාපිත සංකල්ප සෙවුම්, මාර්ග සහ Tipitaka.lk යොමු ලබා දේ.",
-      copyBtn: "URL පිටපත් කරන්න",
-      copiedBtn: "පිටපත් විය!",
-      mcpGuide: "MCP සැකසුම් මාර්ගෝපදේශය ↗",
-      legacyKicker: "සංරක්ෂිත තනි-ගොනු සංස්කරණය",
-      legacyTitle: "සංරක්ෂිත සිංහල ග්‍රන්ථ සිතියම",
+        "AI සහායකයින් සෘජුවම සම්බන්ධ කරන්න, නැතහොත් BibTeX/RIS/CSL-JSON උපුටා දැක්වීම් සහිත 11-මෙවලම් විවෘත MCP සේවාදායකය භාවිතා කරන්න.",
+      assetsHeading: "SHA-256 විවෘත දත්ත සහ පොදු ශබ්දකෝෂය",
+      assetsDesc:
+        "මුල් පෙළ පිටපත් නොකරන (quote-free) සත්‍යාපිත JSON දත්ත කට්ටල සහ සංකල්ප 214 ශබ්දකෝෂය.",
+      copyBtn: "පිටපත්",
+      copiedBtn: "පිටපත් විය",
+      legacyTitle: "සංරක්ෂිත සිංහල ග්‍රන්ථ සිතියම (2026 දෙසැ.)",
       legacyDesc:
-        "2026 දෙසැම්බර් මුල් තනි-ගොනු සිංහල පාඨකය සහ සංකල්ප 82 සිතියම නව යෙදුම් සමඟම නොවෙනස්ව මෙහි සංරක්ෂණය කර ඇත.",
+        "මුල් තනි-ගොනු සිංහල පාඨකය සහ සංකල්ප 82 සිතියම මෙහි නොවෙනස්ව සංරක්ෂණය කර ඇත.",
       openLegacy: "සංරක්ෂිත පාඨකය විවෘත කරන්න →",
-      prinEyebrow: "ශාස්ත්‍රීය හා ඉංජිනේරු ප්‍රමිති",
-      prinTitle: "DhammaAtlas ගොඩනගන ආකාරය",
-      p1Title: "මූලාශ්‍ර ප්‍රමුඛත්වය",
+      prinEyebrow: "සංස්කාරක ප්‍රතිපත්තිය",
+      prinTitle: "සාක්ෂි හසුරුවන ආකාරය",
+      p1Title: "මුල් පෙළ පිටපත් නොකිරීම:",
       p1Desc:
-        "දෘශ්‍යකරණය කිසිවිටෙක නව ධර්ම ප්‍රකාශ නිර්මාණය නොකරයි. සෑම සම්බන්ධතාවක්ම නිශ්චිත මූලාශ්‍ර සංස්කරණයකට සම්බන්ධ කර ඇත.",
-      p2Title: "බහුභාෂා සහ ප්‍රවේශ්‍යතාව",
+        "පොදු JSON සූචි හිමිකම් සහිත පද්‍ය පිටපත් නොකරන අතර සෑම යොමුවක්ම මුල් සංස්කරණයට (Tipitaka.lk, SuttaCentral CC0) සම්බන්ධ කරයි.",
+      p2Title: "සාක්ෂි ස්තර වෙන් කිරීම:",
       p2Desc:
-        "සිංහල අකුරු පාලි, සිංහල සහ ඉංග්‍රීසි සඳහා සහය, පුස්කොළ/අඳුරු තේමා, යතුරුපුවරු භාවිතය සහ 2D විකල්ප දසුන් සපයයි.",
-      p3Title: "විවෘත සහ ප්‍රතිනිෂ්පාදනය කළ හැකි",
+        "මුල් පිටක සාක්ෂි, අටුවා/වංශකථා සම්ප්‍රදාය, පුරාවිද්‍යා විවාද සහ නූතන සාරාංශ කිසිවිටෙක මිශ්‍ර නොකෙරේ.",
+      p3Title: "අවංක ආවරණ සීමා:",
       p3Desc:
-        "ස්වයංක්‍රීය CI පරීක්ෂණ, SHA-256 සත්‍යාපනය සහ සියලු මූලාශ්‍ර හිමිකම් සීමා ගරු කරන විවෘත ගොඩනැගීම්.",
+        "සෙවුමක ගැළපීමක් නොලැබීම ත්‍රිපිටකයේ නොමැති බවක් කිසිවිටෙක අදහස් නොකරයි.",
       footerNote:
-        "බෞද්ධ ග්‍රන්ථ අධ්‍යයනය සඳහා විවෘත-මූලාශ්‍ර ඩිජිටල් මෙවලම්. දායකත්වය සහ මූලාශ්‍ර නිවැරදි කිරීම් GitHub හරහා සාදරයෙන් පිළිගනිමු.",
+        "පාලි සහ සිංහල බෞද්ධ ග්‍රන්ථ සඳහා විවෘත-මූලාශ්‍ර ඩිජිටල් මානව ශාස්ත්‍ර පද්ධතිය. නිවැරදි කිරීම් GitHub හරහා පිළිගනිමු.",
       footerContrib: "දායක වන්න",
       footerSecurity: "ආරක්ෂාව",
-      footerLegacy: "සංරක්ෂිත පාඨකය",
     },
   };
 
@@ -229,7 +231,7 @@
   const mcpUrlEl = document.getElementById("mcp-url");
 
   let currentLang = "en";
-  let currentTheme = "dark";
+  let currentTheme = "light";
   let liveStats = null;
 
   const fmt = (n) => (Number.isFinite(n) ? n.toLocaleString("en-GB") : String(n));
@@ -243,22 +245,20 @@
     const total = c + j + p;
     if (!total) return;
 
-    I18N.en.searchEyebrow = `Universal Discovery · ${fmt(total)} Indexed Entries`;
     I18N.en.scopeAll = `All (${fmt(total)})`;
-    I18N.en.scopeConcepts = `Tipiṭaka Concepts (${fmt(c)})`;
-    I18N.en.scopeJatakas = `Jātaka Catalogue (${fmt(j)})`;
+    I18N.en.scopeConcepts = `Concepts (${fmt(c)})`;
+    I18N.en.scopeJatakas = `Jātakas (${fmt(j)})`;
     I18N.en.scopeVerified = `Verified Readers (${fmt(vj)})`;
     I18N.en.scopePlaces = `Historical Sites (${fmt(p)})`;
 
-    I18N.si.searchEyebrow = `සමස්ත ගවේෂණය · ඇතුළත් කිරීම් ${fmt(total)}`;
     I18N.si.scopeAll = `සියල්ල (${fmt(total)})`;
-    I18N.si.scopeConcepts = `ත්‍රිපිටක සංකල්ප (${fmt(c)})`;
-    I18N.si.scopeJatakas = `ජාතක නාමාවලිය (${fmt(j)})`;
+    I18N.si.scopeConcepts = `සංකල්ප (${fmt(c)})`;
+    I18N.si.scopeJatakas = `ජාතක (${fmt(j)})`;
     I18N.si.scopeVerified = `සත්‍යාපිත පාඨක (${fmt(vj)})`;
     I18N.si.scopePlaces = `ඓතිහාසික ස්ථාන (${fmt(p)})`;
 
     const dict = I18N[currentLang];
-    ["searchEyebrow", "scopeAll", "scopeConcepts", "scopeJatakas", "scopeVerified", "scopePlaces"].forEach((key) => {
+    ["scopeAll", "scopeConcepts", "scopeJatakas", "scopeVerified", "scopePlaces"].forEach((key) => {
       document.querySelectorAll(`[data-i18n="${key}"]`).forEach((el) => {
         if (dict[key]) el.textContent = dict[key];
       });
@@ -296,28 +296,28 @@
       I18N.si.statVerified = `(${fmt(jat.verified_stories)} සත්‍යාපිතයි)`;
     }
     if (tip.release) {
-      I18N.en.tipitakaBadge = `Canonical Graph · ${tip.release}`;
-      I18N.si.tipitakaBadge = `ත්‍රිපිටක සිතියම · ${tip.release}`;
+      I18N.en.tipitakaBadge = `Release ${tip.release} · Pāli · සිංහල · EN`;
+      I18N.si.tipitakaBadge = `සංස්කරණය ${tip.release} · පාලි · සිංහල · EN`;
     }
     if (tip.canonical_concepts) {
       I18N.en.tipitakaDesc =
-        `A citation-first 3D Galaxy Cosmos and accessible 2D constellation connecting selected Buddha Jayanthi Tipiṭaka books, ${fmt(tip.canonical_concepts)} canonical concepts, directed doctrinal claims, and bilingual Tipitaka.lk source receipts.`;
+        `3D constellation and accessible 2D reader linking ${fmt(tip.canonical_books || 13)} Khuddaka Nikāya books, ${fmt(tip.canonical_concepts)} canonical concepts, directed doctrinal claims, and exact Tipitaka.lk passage receipts.`;
       I18N.si.tipitakaDesc =
-        `බුද්ධ ජයන්ති ත්‍රිපිටක ග්‍රන්ථ, සම්මත ධර්ම සංකල්ප ${fmt(tip.canonical_concepts)}ක්, දිශානුගත අර්ථ සම්බන්ධතා සහ Tipitaka.lk ද්විභාෂා මූලාශ්‍ර යොමු සම්බන්ධ කරන 3D/2D දැනුම් සිතියම.`;
+        `බුද්ධ ජයන්ති ඛුද්දක නිකාය ග්‍රන්ථ ${fmt(tip.canonical_books || 13)}ක්, සම්මත ධර්ම සංකල්ප ${fmt(tip.canonical_concepts)}ක් සහ Tipitaka.lk මූලාශ්‍ර යොමු සම්බන්ධ කරන 3D/2D දැනුම් සිතියම.`;
     }
     if (jat.release) {
-      I18N.en.jatakaBadge = `Narrative & Reader · ${jat.release}`;
-      I18N.si.jatakaBadge = `ජාතක පාඨකය · ${jat.release}`;
+      I18N.en.jatakaBadge = `Release ${jat.release} · සිංහල · Pāli · EN`;
+      I18N.si.jatakaBadge = `සංස්කරණය ${jat.release} · සිංහල · පාලි · EN`;
     }
     if (hist.release) {
-      I18N.en.historicalBadge = `Historical Gazetteer · ${hist.release.replace(/\.0$/, "")}`;
-      I18N.si.historicalBadge = `ඓතිහාසික ගැසටියරය · ${hist.release.replace(/\.0$/, "")}`;
+      I18N.en.historicalBadge = `Release ${hist.release.replace(/\.0$/, "")} · Pāli · සිංහල · EN`;
+      I18N.si.historicalBadge = `සංස්කරණය ${hist.release.replace(/\.0$/, "")} · පාලි · සිංහල · EN`;
     }
     syncDynamicSearchCounts({
       concepts: tip.canonical_concepts || 214,
       jatakas: jat.catalogue_titles || 550,
       verified_jatakas: jat.verified_stories || 30,
-      places: hist.total_places || 24,
+      places: hist.total_places || 30,
     });
     const dict = I18N[currentLang];
     ["statShards", "statVerified", "tipitakaBadge", "tipitakaDesc", "jatakaBadge", "historicalBadge"].forEach((key) => {
@@ -335,13 +335,13 @@
     .catch(() => {});
 
   function applyTheme(theme) {
-    currentTheme = theme === "light" ? "light" : "dark";
+    currentTheme = theme === "dark" ? "dark" : "light";
     root.setAttribute("data-theme", currentTheme);
-    themeBtn.setAttribute("aria-pressed", String(currentTheme === "light"));
-    themeIcon.textContent = currentTheme === "light" ? "☾" : "☀";
+    themeBtn.setAttribute("aria-pressed", String(currentTheme === "dark"));
+    themeIcon.textContent = currentTheme === "dark" ? "☀" : "☾";
     const labelSpan = themeBtn.querySelector("[data-i18n]");
     if (labelSpan) {
-      const key = currentTheme === "light" ? "themeNight" : "themeDay";
+      const key = currentTheme === "dark" ? "themeDay" : "themeNight";
       labelSpan.setAttribute("data-i18n", key);
       labelSpan.textContent = I18N[currentLang][key];
     }
@@ -379,11 +379,7 @@
   } catch (_) {}
 
   const initialLang = urlLang === "si" || urlLang === "en" ? urlLang : savedLang || "en";
-  const initialTheme =
-    savedTheme ||
-    (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches
-      ? "light"
-      : "dark");
+  const initialTheme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : "light";
 
   currentTheme = initialTheme;
   applyLang(initialLang);
