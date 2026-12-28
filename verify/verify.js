@@ -6,8 +6,10 @@
       navPathways: "Pathways",
       navDaily: "Daily Study",
       navDev: "Developers",
-      themeDay: "Paper",
-      themeNight: "Night",
+      themeDay: "Parchment",
+      themeNight: "Obsidian",
+      ledgerHeading: "Documented Misattributions Ledger (18 Entries)",
+      ledgerSub: "Click any quote to inspect its origin & canonical parallel",
       eyebrow: "Evidence-First Verification · Zero Hallucination",
       heroTitle: "Is This Really in the Canon?",
       heroLead:
@@ -44,6 +46,8 @@
       navDev: "සංවර්ධකයින්",
       themeDay: "පුස්කොළ",
       themeNight: "අඳුරු",
+      ledgerHeading: "වාර්තාගත වැරදි ආරෝපණ ලේඛනය (18)",
+      ledgerSub: "මූලාශ්‍රය සහ පිටක සමාන්තරය බැලීමට ඕනෑම පාඨයක් තෝරන්න",
       eyebrow: "මූලාශ්‍ර-මූලික සත්‍යාපනය · ප්‍රබන්ධ රහිතයි",
       heroTitle: "මෙය සැබවින්ම ත්‍රිපිටකයේ තිබේද?",
       heroLead:
@@ -88,6 +92,7 @@
   const clearBtn = document.getElementById("verify-clear");
   const statusEl = document.getElementById("verify-status");
   const outputEl = document.getElementById("verify-output");
+  const ledgerListEl = document.getElementById("ledger-list");
   const themeBtn = document.getElementById("theme-toggle");
   const themeIcon = document.getElementById("theme-icon");
   const langButtons = [document.getElementById("lang-en"), document.getElementById("lang-si")];
@@ -101,25 +106,49 @@
   } catch (_) {}
 
   let currentLang = params.get("lang") === "si" || params.get("lang") === "en" ? params.get("lang") : savedLang || "en";
-  let currentTheme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : "light";
+  let currentTheme = savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
 
   let indexData = null;
   let ledgerData = null;
 
   function applyTheme(theme) {
-    currentTheme = theme === "dark" ? "dark" : "light";
+    currentTheme = theme === "light" ? "light" : "dark";
     root.setAttribute("data-theme", currentTheme);
-    themeBtn.setAttribute("aria-pressed", String(currentTheme === "dark"));
-    themeIcon.textContent = currentTheme === "dark" ? "☀" : "☾";
+    themeBtn.setAttribute("aria-pressed", String(currentTheme === "light"));
+    themeIcon.textContent = currentTheme === "light" ? "☾" : "☀";
     const span = themeBtn.querySelector("[data-i18n]");
     if (span) {
-      const k = currentTheme === "dark" ? "themeDay" : "themeNight";
+      const k = currentTheme === "light" ? "themeNight" : "themeDay";
       span.setAttribute("data-i18n", k);
       span.textContent = I18N[currentLang][k];
     }
     try {
       localStorage.setItem("dhammaatlas_theme", currentTheme);
     } catch (_) {}
+  }
+
+  function renderLedgerIndex() {
+    if (!ledgerListEl || !ledgerData?.entries) return;
+    const dict = I18N[currentLang];
+    const si = currentLang === "si";
+    ledgerListEl.innerHTML = ledgerData.entries
+      .map((e) => {
+        const isFake = e.status === "fake_unattested";
+        const tag = isFake ? dict.tagFake : dict.tagParaphrase;
+        return `<button type="button" class="ledger-row-btn" data-ledger-quote="${esc(e.quote)}" style="text-align:left;background:transparent;border:0;border-bottom:1px solid var(--line);padding:0.8rem 0;cursor:pointer;display:grid;gap:0.2rem;color:var(--ink);">
+          <span style="font-size:0.72rem;font-weight:600;color:${isFake ? "#e58367" : "var(--gold)"};">${esc(tag)}</span>
+          <span style="font-family:var(--font-serif);font-size:1.06rem;">“${esc(e.quote)}”</span>
+          <span style="font-size:0.83rem;color:var(--muted);">${esc(si ? e.actual_origin_si : e.actual_origin_en)}</span>
+        </button>`;
+      })
+      .join("");
+    ledgerListEl.querySelectorAll("[data-ledger-quote]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        input.value = btn.dataset.ledgerQuote;
+        verify();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
   }
 
   function updateReadyStatus() {
@@ -143,6 +172,7 @@
     langButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === currentLang)));
     applyTheme(currentTheme);
     updateReadyStatus();
+    renderLedgerIndex();
     try {
       localStorage.setItem("dhammaatlas_lang", currentLang);
     } catch (_) {}
@@ -207,6 +237,7 @@
     indexData = await idxRes.json();
     ledgerData = await ledRes.json();
     updateReadyStatus();
+    renderLedgerIndex();
   }
 
   function syncShareUrl(raw) {

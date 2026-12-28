@@ -1,14 +1,17 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Verify a Quote or Citation · DhammaAtlas</title>
   <meta name="description" content="Paste a viral Buddha quote, Pāli/Sinhala passage, sutta code (e.g. MN10, AN3.65), or dhamma: URN to check documented misattributions, resolve verified references, and inspect attested canonical concepts.">
-  <meta name="theme-color" content="#f6f1e7">
+  <meta name="theme-color" content="#0e0c0a">
   <link rel="canonical" href="https://dhamma-atlas-nibbana.web.app/verify/">
   <link rel="icon" type="image/svg+xml" href="../icon.svg">
   <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Noto+Sans+Sinhala:wght@400;500;600&display=swap" rel="stylesheet">
   <meta property="og:title" content="Is This Really in the Canon? · DhammaAtlas Quote Verifier">
   <meta property="og:description" content="Check viral Buddha quotes, Pāli sutta citations, and dhamma: URNs against DhammaAtlas's zero-hallucination evidence indexes.">
   <meta property="og:image" content="https://dhamma-atlas-nibbana.web.app/og-card.png">
@@ -65,8 +68,8 @@
           <button type="button" id="lang-si" data-lang="si" aria-pressed="false">සිං</button>
         </div>
         <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false">
-          <span aria-hidden="true" id="theme-icon">☾</span>
-          <span data-i18n="themeNight">Night</span>
+          <span aria-hidden="true" id="theme-icon">☀</span>
+          <span data-i18n="themeDay">Parchment</span>
         </button>
       </div>
     </div>
@@ -106,6 +109,14 @@
     </section>
 
     <div id="verify-output" class="verdict-stack" aria-live="polite"></div>
+
+    <section style="margin-top:2.2rem;" aria-labelledby="ledger-heading">
+      <div class="block-heading">
+        <h2 id="ledger-heading" data-i18n="ledgerHeading">Documented Misattributions Ledger (18 Entries)</h2>
+        <span data-i18n="ledgerSub">Click any quote to inspect its origin &amp; canonical parallel</span>
+      </div>
+      <div id="ledger-list" style="display:grid;gap:0;"></div>
+    </section>
   </main>
 
   <footer class="site-footer">

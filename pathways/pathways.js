@@ -6,8 +6,8 @@
       navVerify: "Verify Quote",
       navDaily: "Daily Study",
       navDev: "Developers",
-      themeDay: "Paper",
-      themeNight: "Night",
+      themeDay: "Parchment",
+      themeNight: "Obsidian",
       eyebrow: "Cross-App Theravāda Curriculum · Print-Ready",
       heroTitle: "Doctrine, Story & Geography Together",
       heroLead:
@@ -62,7 +62,7 @@
   } catch (_) {}
 
   let currentLang = params.get("lang") === "si" || params.get("lang") === "en" ? params.get("lang") : savedLang || "en";
-  let currentTheme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : "light";
+  let currentTheme = savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
 
   let pathwaysDoc = null;
   let indexData = null;
@@ -76,13 +76,13 @@
   }
 
   function applyTheme(theme) {
-    currentTheme = theme === "dark" ? "dark" : "light";
+    currentTheme = theme === "light" ? "light" : "dark";
     root.setAttribute("data-theme", currentTheme);
-    themeBtn.setAttribute("aria-pressed", String(currentTheme === "dark"));
-    themeIcon.textContent = currentTheme === "dark" ? "☀" : "☾";
+    themeBtn.setAttribute("aria-pressed", String(currentTheme === "light"));
+    themeIcon.textContent = currentTheme === "light" ? "☾" : "☀";
     const span = themeBtn.querySelector("[data-i18n]");
     if (span) {
-      const k = currentTheme === "dark" ? "themeDay" : "themeNight";
+      const k = currentTheme === "light" ? "themeNight" : "themeDay";
       span.setAttribute("data-i18n", k);
       span.textContent = I18N[currentLang][k];
     }

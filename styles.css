@@ -1,53 +1,58 @@
 :root {
-  color-scheme: light;
-  --paper: #f8f5ee;
-  --paper-tint: #f1ece1;
-  --ink: #161412;
-  --muted: #58524a;
-  --faint: #756e65;
-  --rubric: #9e2a1c;
-  --rubric-hover: #731c11;
-  --rule: #cfc7b8;
-  --rule-strong: #161412;
+  color-scheme: dark;
+  --paper: #0e0c0a;
+  --paper-tint: #17130f;
+  --ink: #f0e7d8;
+  --muted: #c0b29d;
+  --faint: #968773;
+  --rubric: #d4af37;
+  --rubric-hover: #ecc968;
+  --teal: #5e9c87;
+  --crimson: #7e241c;
+  --rule: rgba(179, 154, 113, 0.28);
+  --rule-strong: rgba(212, 175, 55, 0.62);
   /* Legacy aliases so /verify/, /daily/, /pathways/, /developers/ stay seamless */
   --deep: var(--paper);
   --ground: var(--paper-tint);
-  --panel: #fcfaf5;
-  --panel-alt: var(--paper-tint);
-  --gold: var(--rubric);
-  --gold-strong: var(--rubric-hover);
+  --panel: #1c1712;
+  --panel-alt: #261f18;
+  --gold: #d4af37;
+  --gold-strong: #f0d07a;
   --line: var(--rule);
-  --filigree: #9e9585;
-  --accent-bg: var(--ink);
-  --accent-ink: var(--paper);
-  --shadow: none;
-  --radius: 3px;
+  --filigree: rgba(212, 175, 55, 0.52);
+  --accent-bg: #392d1e;
+  --accent-ink: #fff3da;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
+  --radius: 6px;
   --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
   --font-sans: "Noto Sans Sinhala", "Nirmala UI", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --paper: #131210;
-  --paper-tint: #1b1916;
-  --ink: #ebe5d9;
-  --muted: #a49c90;
-  --faint: #847c71;
-  --rubric: #de7a5c;
-  --rubric-hover: #f09b81;
-  --rule: #2e2a24;
-  --rule-strong: #ebe5d9;
+:root[data-theme="light"] {
+  color-scheme: light;
+  --paper: #f6eedf;
+  --paper-tint: #ede0c6;
+  --ink: #35291d;
+  --muted: #684e37;
+  --faint: #84694f;
+  --rubric: #875d26;
+  --rubric-hover: #5e3d14;
+  --teal: #245d4c;
+  --crimson: #82241b;
+  --rule: #cfb58c;
+  --rule-strong: #875d26;
   --deep: var(--paper);
   --ground: var(--paper-tint);
-  --panel: #191714;
-  --panel-alt: #211e1a;
-  --gold: var(--rubric);
-  --gold-strong: var(--rubric-hover);
+  --panel: #fbf4e5;
+  --panel-alt: #f2e5ca;
+  --gold: #875d26;
+  --gold-strong: #5e3d14;
   --line: var(--rule);
-  --filigree: #504940;
-  --accent-bg: var(--ink);
-  --accent-ink: var(--paper);
+  --filigree: #b5925b;
+  --accent-bg: #543416;
+  --accent-ink: #fff4d8;
+  --shadow: 0 8px 24px rgba(59, 41, 18, 0.08);
 }
 
 *, *::before, *::after {
@@ -836,8 +841,8 @@ a:hover {
 }
 
 .segmented button[aria-pressed="true"] {
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--accent-bg);
+  color: var(--accent-ink);
   font-weight: 600;
 }
 
@@ -879,26 +884,26 @@ a:hover {
 }
 
 .btn-primary {
-  background: var(--ink);
-  color: var(--paper);
-  border-color: var(--ink);
+  background: var(--accent-bg);
+  color: var(--accent-ink);
+  border-color: var(--gold);
 }
 
 .btn-primary:hover {
-  color: var(--paper);
-  background: var(--rubric);
-  border-color: var(--rubric);
+  color: var(--accent-ink);
+  background: var(--crimson);
+  border-color: var(--gold);
 }
 
 .btn-secondary {
-  background: transparent;
+  background: var(--panel);
   color: var(--ink);
-  border-color: var(--ink);
+  border-color: var(--filigree);
 }
 
 .btn-secondary:hover {
-  color: var(--rubric);
-  border-color: var(--rubric);
+  color: var(--gold);
+  border-color: var(--gold);
 }
 
 .btn-ghost {
@@ -909,24 +914,24 @@ a:hover {
 
 .btn-ghost:hover {
   color: var(--ink);
-  border-color: var(--ink);
+  border-color: var(--filigree);
 }
 
 .chip {
   font: inherit;
   font-size: 0.79rem;
   color: var(--muted);
-  background: transparent;
+  background: var(--panel);
   border: 1px solid var(--rule);
-  border-radius: 3px;
-  padding: 0.24rem 0.58rem;
+  border-radius: 5px;
+  padding: 0.28rem 0.62rem;
   cursor: pointer;
 }
 
 .chip[aria-pressed="true"] {
-  background: var(--ink);
-  color: var(--paper);
-  border-color: var(--ink);
+  background: var(--accent-bg);
+  color: var(--accent-ink);
+  border-color: var(--gold);
   font-weight: 600;
 }
 
@@ -938,16 +943,17 @@ a:hover {
 .try-chip {
   font: inherit;
   font-size: 0.79rem;
-  background: transparent;
-  color: var(--rubric);
+  background: var(--panel);
+  color: var(--gold);
   border: 1px solid var(--rule);
-  border-radius: 3px;
-  padding: 0.18rem 0.5rem;
+  border-radius: 5px;
+  padding: 0.22rem 0.54rem;
   cursor: pointer;
 }
 
 .try-chip:hover {
-  border-color: var(--rubric);
+  border-color: var(--gold);
+  background: var(--panel-alt);
 }
 
 .card-actions {

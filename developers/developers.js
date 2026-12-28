@@ -19,14 +19,14 @@
 
   let savedTheme = null;
   try { savedTheme = localStorage.getItem("dhammaatlas_theme"); } catch (_) {}
-  let currentTheme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : "light";
+  let currentTheme = savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
 
   function applyTheme(theme) {
-    currentTheme = theme === "dark" ? "dark" : "light";
+    currentTheme = theme === "light" ? "light" : "dark";
     root.setAttribute("data-theme", currentTheme);
-    themeBtn.setAttribute("aria-pressed", String(currentTheme === "dark"));
-    themeIcon.textContent = currentTheme === "dark" ? "☀" : "☾";
-    themeLabel.textContent = currentTheme === "dark" ? "Paper" : "Night";
+    themeBtn.setAttribute("aria-pressed", String(currentTheme === "light"));
+    themeIcon.textContent = currentTheme === "light" ? "☾" : "☀";
+    themeLabel.textContent = currentTheme === "light" ? "Obsidian" : "Parchment";
     try { localStorage.setItem("dhammaatlas_theme", currentTheme); } catch (_) {}
   }
 

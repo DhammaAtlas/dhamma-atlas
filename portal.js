@@ -6,8 +6,8 @@
       ledgerReceipts: "receipts",
       ledgerJatakas: "Jātakas",
       ledgerSites: "sites",
-      themeDay: "Paper",
-      themeNight: "Night",
+      themeDay: "Parchment",
+      themeNight: "Obsidian",
       navPathways: "Study Pathways",
       navVerify: "Quote Verifier",
       navDaily: "Daily Folio",
@@ -216,7 +216,7 @@
   const tryButtons = Array.from(document.querySelectorAll("[data-try]"));
 
   let currentLang = "en";
-  let currentTheme = "light";
+  let currentTheme = "dark";
   let searchIndex = null;
   let misattributions = null;
   let activeScope = "all";
@@ -563,13 +563,13 @@
   }
 
   function applyTheme(theme) {
-    currentTheme = theme === "dark" ? "dark" : "light";
+    currentTheme = theme === "light" ? "light" : "dark";
     root.setAttribute("data-theme", currentTheme);
-    themeBtn.setAttribute("aria-pressed", String(currentTheme === "dark"));
-    themeIcon.textContent = currentTheme === "dark" ? "☀" : "☾";
+    themeBtn.setAttribute("aria-pressed", String(currentTheme === "light"));
+    themeIcon.textContent = currentTheme === "light" ? "☾" : "☀";
     const span = themeBtn.querySelector("[data-i18n]");
     if (span) {
-      const k = currentTheme === "dark" ? "themeDay" : "themeNight";
+      const k = currentTheme === "light" ? "themeNight" : "themeDay";
       span.setAttribute("data-i18n", k);
       span.textContent = I18N[currentLang][k];
     }
@@ -603,7 +603,7 @@
     savedTheme = localStorage.getItem("dhammaatlas_theme");
   } catch (_) {}
 
-  currentTheme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : "light";
+  currentTheme = savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
   applyLang(params.get("lang") === "si" || params.get("lang") === "en" ? params.get("lang") : savedLang || "en");
 
   langButtons.forEach((b) => b.addEventListener("click", () => applyLang(b.dataset.lang)));
