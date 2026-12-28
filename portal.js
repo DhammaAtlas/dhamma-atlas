@@ -9,19 +9,24 @@
       themeDay: "Parchment",
       themeNight: "Obsidian",
       navPathways: "Study Pathways",
-      navVerify: "Quote Verifier",
+      navVerify: "Passage Verifier",
       navDaily: "Daily Folio",
       navDev: "Developers & Citations",
+      heroHeading: "Explore the Pāli Canon Through Connected Knowledge",
+      heroSubSi: "පාලි ත්‍රිපිටකය, ජාතක කතා සහ ඓතිහාසික සිතියම",
       leadStatement:
-        "An open, quote-free index of Pāli canonical concepts, the 550-title Sinhala Jātaka catalogue, and Theravāda historical geography — linked directly to pinned primary editions.",
-      searchPlaceholder:
-        "Search Pāli terms, suttas (MN10), Jātakas (JA28), or places…",
+        "An open, citation-first digital archive uniting canonical Tipiṭaka concepts, the 550-title Sinhala Jātaka library, and classical Buddhist geography — linked directly to pinned primary editions.",
+      searchPlaceholder: "Search Pāli terms, suttas (MN10), Jātakas (JA28), or places…",
       scopeAll: "All (794)",
       scopeConcepts: "Concepts (214)",
       scopeJatakas: "Jātakas (550)",
       scopeVerified: "Verified Readers (30)",
       scopePlaces: "Historical Sites (30)",
-      tryLabel: "Index examples:",
+      tryLabel: "Try:",
+      cosmosTitle: "Live Connected Graph",
+      legConcept: "Concept",
+      legJataka: "Jātaka",
+      legPlace: "Site",
       searchLoading: "Loading catalogue index…",
       searchError: "Unable to load search index right now.",
       searchNoMatch:
@@ -31,55 +36,64 @@
       badgeJatakaVerified: "Jātaka · Verified",
       badgeJatakaQueued: "Jātaka · Catalogue",
       badgeHistorical: "Historical Site",
-      colHeading: "Collections",
-      colSub: "Three separate interactive explorers",
+      colEyebrow: "Three Interactive Explorers",
+      colHeading: "Step Inside the Collections",
+      colAllLink: "See how all 3 connect →",
       tipitakaDesc:
         "Interactive 3D constellation and 2D reader mapping 13 Khuddaka Nikāya books, 214 canonical concepts, and directed doctrinal claims to exact bilingual Tipitaka.lk receipts.",
-      mLinks: "verified links",
+      mLinks: "links",
       mClaims: "claims",
-      mHubs: "cross-text hubs",
+      mHubs: "hubs",
       jatakaDesc:
         "Sinhala-first library uniting the 550-title catalogue, 48-stop Saṃsāra Thread, Scholar Desk OCR proofs, and illustrated stories keeping canonical verse separate from commentary.",
-      mCatalogue: "catalogue titles",
-      mStories: "verified stories",
-      mReaders: "full readers",
+      mCatalogue: "titles",
+      mStories: "verified",
+      mReaders: "readers",
       historicalDesc:
-        "Bilingual SVG gazetteer separating early canonical attestation, chronicle tradition, and archaeological status across 30 sites with a 9-stop Councils transmission overlay.",
+        "Collision-free bilingual SVG gazetteer separating early canonical attestation, chronicle tradition, and archaeological status across 30 sites with a 9-stop Councils overlay.",
       mSites: "sites",
       mLayers: "evidence tiers",
       mRegions: "council stops",
-      openWord: "Open →",
+      openTipitaka: "Open Cosmos ↗",
+      openJataka: "Open Library ↗",
+      openAtlas: "Explore Map ↗",
       sourceWord: "Source",
       mirrorWord: "Mirror",
       councilsWord: "Councils",
-      pwHeading: "Thematic Study Pathways",
-      pwAll: "View & print all six →",
-      pw1: "I. Four Noble Truths & The Path",
-      pw2: "II. Conditionality, Impermanence & Letting Go",
-      pw3: "III. Mindfulness, Heedfulness & Careful Judgment",
-      pw4: "IV. Loving-Kindness, Non-Harm & Gentle Speech",
-      pw5: "V. Generosity, Hospitality & Selfless Leadership",
-      pw6: "VI. Preserving the Tipiṭaka Across Six Councils",
-      folioHeading: "Today’s Folio",
-      folioMore: "Full card →",
+      folioEyebrow: "Daily Verified Selection",
+      folioHeading: "Today’s Study Folio",
+      folioMore: "Open printable card →",
       folioLoading: "Loading today’s verified trio…",
       folioConcept: "Canonical Concept",
       folioJataka: "Verified Jātaka",
       folioPlace: "Historical Site",
-      verifyHeading: "Quote Check",
-      verifyMore: "Check any quote →",
-      verifyInspect: "Inspect full verification →",
+      verifyEyebrow: "Zero-Hallucination Fact Check",
+      verifyHeading: "Is This Really in the Canon?",
+      verifyMore: "40-entry ledger →",
+      verifyInspect: "Inspect full origin & canonical parallel →",
+      btnCheckNow: "Verify →",
       verdictFake: "Not in the Pāli Canon:",
       verdictParaphrase: "Distorted paraphrase:",
-      resHeading: "Open Data & AI Access",
-      resMore: "Developers →",
+      pwEyebrow: "Curated Curriculum",
+      pwHeading: "Thematic Study Pathways",
+      pwDesc: "Six bilingual Doctrine ↔ Story ↔ Place study routes ready for reading or printing.",
+      pwAll: "View & print all six →",
+      pw1: "Four Noble Truths & The Path",
+      pw2: "Conditionality, Impermanence & Letting Go",
+      pw3: "Mindfulness, Heedfulness & Careful Judgment",
+      pw4: "Loving-Kindness, Non-Harm & Gentle Speech",
+      pw5: "Generosity, Hospitality & Selfless Leadership",
+      pw6: "Preserving the Tipiṭaka Across Six Councils",
+      resEyebrow: "Open Infrastructure · MIT",
+      resHeading: "Open Data, Citations & AI Agent Grounding",
+      resMore: "Citation Generator & Docs →",
       mcpDesc:
-        "Stateless read-only MCP endpoint (no API key) plus SHA-256 verified quote-free JSON snapshots and BibTeX/RIS/CSL-JSON citations.",
+        "Stateless read-only MCP endpoint (no API key), SHA-256 verified quote-free JSON snapshots, stable dhamma: URNs, and paste-ready BibTeX, RIS & CSL-JSON academic citations.",
       copyBtn: "Copy",
       copiedBtn: "Copied",
       legacyWord: "2026 Archival Reader",
       policyShort:
-        "Public files never republish copyrighted verse text. Canonical text, commentary tradition, archaeological debate, and editorial notes remain strictly separated; absence from this index never implies absence from Buddhist literature.",
+        "Public files never republish copyrighted verse text. Canonical text, commentary tradition, archaeological debate, and editorial notes remain strictly separated.",
       footerCopy: "DhammaAtlas · Open Digital Humanities for Pāli & Sinhala Buddhist Texts",
       footerContrib: "Contributing",
       footerSecurity: "Security",
@@ -96,16 +110,21 @@
       navVerify: "පාඨ පරීක්ෂාව",
       navDaily: "දෛනික පිටුව",
       navDev: "සංවර්ධකයින්",
+      heroHeading: "සම්බන්ධිත දැනුම තුළින් පාලි ත්‍රිපිටකය ගවේෂණය කරන්න",
+      heroSubSi: "DhammaAtlas · විවෘත පාලි සහ සිංහල ඩිජිටල් සංරක්ෂණාගාරය",
       leadStatement:
-        "පාලි ත්‍රිපිටක සංකල්ප, පන්සිය පනස් ජාතක නාමාවලිය සහ ථේරවාද ඓතිහාසික භූගෝල විද්‍යාව මුල් සංස්කරණ වෙත සෘජුවම සම්බන්ධ කරන විවෘත සූචිය.",
-      searchPlaceholder:
-        "පාලි පද, සූත්‍ර (MN10), ජාතක (JA28), හෝ ස්ථාන සොයන්න…",
+        "පාලි ත්‍රිපිටක සංකල්ප, පන්සිය පනස් ජාතක පුස්තකාලය සහ බෞද්ධ ඓතිහාසික භූගෝල විද්‍යාව මුල් සංස්කරණ වෙත සෘජුවම සම්බන්ධ කරන විවෘත සූචිය.",
+      searchPlaceholder: "පාලි පද, සූත්‍ර (MN10), ජාතක (JA28), හෝ ස්ථාන සොයන්න…",
       scopeAll: "සියල්ල (794)",
       scopeConcepts: "සංකල්ප (214)",
       scopeJatakas: "ජාතක (550)",
       scopeVerified: "සත්‍යාපිත පාඨක (30)",
       scopePlaces: "ඓතිහාසික ස්ථාන (30)",
       tryLabel: "උදාහරණ:",
+      cosmosTitle: "සජීවී සම්බන්ධිත ජාලය",
+      legConcept: "සංකල්පය",
+      legJataka: "ජාතකය",
+      legPlace: "ස්ථානය",
       searchLoading: "සූචිය පූරණය වෙමින් පවතී…",
       searchError: "සෙවුම් සූචිය පූරණය කිරීමට නොහැකි විය.",
       searchNoMatch:
@@ -115,55 +134,64 @@
       badgeJatakaVerified: "ජාතක · සත්‍යාපිතයි",
       badgeJatakaQueued: "ජාතක · නාමාවලිය",
       badgeHistorical: "ඓතිහාසික ස්ථානය",
-      colHeading: "ප්‍රධාන එකතු",
-      colSub: "වෙනම අන්තර්ක්‍රියාකාරී ගවේෂකයෝ තුන",
+      colEyebrow: "අන්තර්ක්‍රියාකාරී ගවේෂකයෝ තුන",
+      colHeading: "ප්‍රධාන එකතු වෙත පිවිසෙන්න",
+      colAllLink: "සියල්ල සම්බන්ධ වන ආකාරය →",
       tipitakaDesc:
         "බුද්ධ ජයන්ති ඛුද්දක නිකාය ග්‍රන්ථ 13ක්, සම්මත ධර්ම සංකල්ප 214ක් සහ දිශානුගත අර්ථ සබඳතා Tipitaka.lk ද්විභාෂා මූලාශ්‍ර වෙත සම්බන්ධ කරයි.",
-      mLinks: "සත්‍යාපිත සබඳතා",
+      mLinks: "සබඳතා",
       mClaims: "අර්ථ සබඳතා",
-      mHubs: "ග්‍රන්ථ-අතර කේන්ද්‍ර",
+      mHubs: "කේන්ද්‍ර",
       jatakaDesc:
         "පන්සිය පනස් ජාතක නාමාවලිය, 48-ස්ථාන සංසාර හුය, OCR සත්‍යාපන පුවරුව සහ පාලි ගාථා අටුවාවෙන් වෙන් කර දක්වන පුස්කොළ පාඨකය.",
-      mCatalogue: "නාමාවලි කතා",
-      mStories: "සත්‍යාපිත කතා",
-      mReaders: "සම්පූර්ණ පාඨක",
+      mCatalogue: "කතා",
+      mStories: "සත්‍යාපිත",
+      mReaders: "පාඨක",
       historicalDesc:
         "මුල් පිටක සාක්ෂි, වංශකථා සම්ප්‍රදාය සහ පුරාවිද්‍යාත්මක තත්ත්වය වෙන් වෙන්ව දක්වන ස්ථාන 30ක සහ සංගායනා පියවර 9ක භූගෝලීය සිතියම.",
       mSites: "ස්ථාන",
       mLayers: "සාක්ෂි ස්තර",
-      mRegions: "සංගායනා පියවර",
-      openWord: "විවෘත කරන්න →",
+      mRegions: "සංගායනා",
+      openTipitaka: "විවෘත කරන්න ↗",
+      openJataka: "පුස්තකාලය ↗",
+      openAtlas: "සිතියම බලන්න ↗",
       sourceWord: "මූලාශ්‍ර කේතය",
       mirrorWord: "විකල්ප සබැඳිය",
       councilsWord: "සංගායනා",
-      pwHeading: "තේමාත්මක අධ්‍යයන මාර්ග",
-      pwAll: "සියල්ල බලන්න හා මුද්‍රණය කරන්න →",
-      pw1: "I. චතුරාර්ය සත්‍යය සහ ආර්ය මාර්ගය",
-      pw2: "II. පටිච්චසමුප්පාදය, අනිච්චතාව සහ නෛෂ්ක්‍රම්‍යය",
-      pw3: "III. සතිය, අප්පමාදය සහ ප්‍රඥා ගවේෂණය",
-      pw4: "IV. මෙත්තා, අවිහිංසාව සහ ප්‍රිය වචනය",
-      pw5: "V. දානය, පරිත්‍යාගය සහ කාරුණික නායකත්වය",
-      pw6: "VI. සංගායනා හයක් හරහා ත්‍රිපිටකය සුරැකීම",
-      folioHeading: "අද දින පිටුව",
-      folioMore: "සම්පූර්ණ පිටුව →",
+      folioEyebrow: "අද දින සත්‍යාපිත තේරීම",
+      folioHeading: "අද දින අධ්‍යයන පිටුව",
+      folioMore: "මුද්‍රණ පිටුව →",
       folioLoading: "අද තේරීම පූරණය වෙමින් පවතී…",
       folioConcept: "සම්මත ධර්ම සංකල්පය",
       folioJataka: "සත්‍යාපිත ජාතක කතාව",
       folioPlace: "ඓතිහාසික ස්ථානය",
-      verifyHeading: "පාඨ පරීක්ෂාව",
-      verifyMore: "ඕනෑම පාඨයක් පරීක්ෂා කරන්න →",
+      verifyEyebrow: "මූලාශ්‍ර-මූලික පරීක්ෂාව",
+      verifyHeading: "මෙය සැබවින්ම ත්‍රිපිටකයේ තිබේද?",
+      verifyMore: "40 ලේඛනය →",
       verifyInspect: "සම්පූර්ණ සත්‍යාපනය බලන්න →",
+      btnCheckNow: "පරීක්ෂා කරන්න →",
       verdictFake: "පාලි පිටකයේ සඳහන් නොවේ:",
       verdictParaphrase: "විකෘති වූ අනුවාදයකි:",
-      resHeading: "විවෘත දත්ත සහ AI ප්‍රවේශය",
-      resMore: "සංවර්ධකයින් →",
+      pwEyebrow: "සැලසුම් කළ අධ්‍යයන මාර්ග",
+      pwHeading: "තේමාත්මක අධ්‍යයන මාර්ග",
+      pwDesc: "ධර්ම සංකල්ප, ජාතක කතා සහ ඓතිහාසික ස්ථාන එක් කරන මුද්‍රණ-සූදානම් පාඩම් හයක්.",
+      pwAll: "සියල්ල බලන්න →",
+      pw1: "චතුරාර්ය සත්‍යය සහ ආර්ය මාර්ගය",
+      pw2: "පටිච්චසමුප්පාදය, අනිච්චතාව සහ නෛෂ්ක්‍රම්‍යය",
+      pw3: "සතිය, අප්පමාදය සහ ප්‍රඥා ගවේෂණය",
+      pw4: "මෙත්තා, අවිහිංසාව සහ ප්‍රිය වචනය",
+      pw5: "දානය, පරිත්‍යාගය සහ කාරුණික නායකත්වය",
+      pw6: "සංගායනා හයක් හරහා ත්‍රිපිටකය සුරැකීම",
+      resEyebrow: "විවෘත යටිතල පහසුකම් · MIT",
+      resHeading: "විවෘත දත්ත, උපුටා දැක්වීම් සහ AI ප්‍රවේශය",
+      resMore: "සංවර්ධක මාර්ගෝපදේශය →",
       mcpDesc:
-        "ලියාපදිංචියකින් තොරව භාවිත කළ හැකි කියවීම්-පමණක් MCP අන්තය සහ SHA-256 සත්‍යාපිත JSON දත්ත කට්ටල.",
+        "ලියාපදිංචියකින් තොරව භාවිත කළ හැකි කියවීම්-පමණක් MCP අන්තය, SHA-256 සත්‍යාපිත JSON දත්ත කට්ටල සහ BibTeX/RIS උපුටා දැක්වීම්.",
       copyBtn: "පිටපත්",
       copiedBtn: "පිටපත් විය",
       legacyWord: "2026 සංරක්ෂිත පාඨකය",
       policyShort:
-        "පොදු ගොනු හිමිකම් සහිත පද්‍ය පිටපත් නොකරයි. මුල් පිටක සාක්ෂි, අටුවා සම්ප්‍රදාය, පුරාවිද්‍යා විවාද සහ සංස්කාරක සටහන් වෙන් වෙන්ව තබා ඇත.",
+        "පොදු ගොනු හිමිකම් සහිත පද්‍ය පිටපත් නොකරයි. මුල් පිටක සාක්ෂි, අටුවා සම්ප්‍රදාය සහ පුරාවිද්‍යා විවාද වෙන් වෙන්ව තබා ඇත.",
       footerCopy: "DhammaAtlas · පාලි සහ සිංහල බෞද්ධ ග්‍රන්ථ සඳහා විවෘත ඩිජිටල් මානව ශාස්ත්‍ර",
       footerContrib: "දායක වන්න",
       footerSecurity: "ආරක්ෂාව",
@@ -199,6 +227,31 @@
     [273, 289], [290, 305], [306, 319], [320, 333], [334, 359], [360, 382], [383, 423],
   ];
 
+  // Curated interactive constellation connecting real nodes across all 3 pillars
+  const COSMOS_NODES = [
+    { key: "nibbana", kind: "concept", id: "nibbana", label: "Nibbāna", x: 230, y: 158, r: 9.5 },
+    { key: "dukkha", kind: "concept", id: "dukkha", label: "Dukkha", x: 145, y: 112, r: 6.5 },
+    { key: "tanha", kind: "concept", id: "tanha", label: "Taṇhā", x: 145, y: 204, r: 6.5 },
+    { key: "sati", kind: "concept", id: "sati", label: "Sati", x: 315, y: 112, r: 6.5 },
+    { key: "metta", kind: "concept", id: "metta", label: "Mettā", x: 315, y: 204, r: 6.5 },
+    { key: "anicca", kind: "concept", id: "anicca", label: "Anicca", x: 230, y: 74, r: 6.2 },
+    { key: "ja1", kind: "jataka", id: "ja1", label: "JA1 · Apaṇṇaka", x: 64, y: 158, r: 6 },
+    { key: "ja28", kind: "jataka", id: "ja28", label: "JA28 · Nandivisāla", x: 382, y: 266, r: 6 },
+    { key: "uruvela", kind: "place", id: "uruvela", label: "Uruvelā", x: 230, y: 266, r: 6 },
+    { key: "isipatana", kind: "place", id: "isipatana", label: "Isipatana", x: 86, y: 54, r: 5.8 },
+    { key: "anuradhapura", kind: "place", id: "anuradhapura", label: "Anurādhapura", x: 382, y: 58, r: 6 },
+    { key: "mandalay", kind: "place", id: "mandalay", label: "Mandalay", x: 78, y: 264, r: 5.8 },
+  ];
+
+  const COSMOS_EDGES = [
+    ["nibbana", "dukkha"], ["nibbana", "tanha"], ["nibbana", "sati"],
+    ["nibbana", "metta"], ["nibbana", "anicca"], ["nibbana", "uruvela"],
+    ["dukkha", "tanha"], ["dukkha", "isipatana"], ["dukkha", "ja1"],
+    ["anicca", "uruvela"], ["anicca", "sati"], ["sati", "anuradhapura"],
+    ["metta", "ja28"], ["tanha", "mandalay"], ["isipatana", "anicca"],
+  ];
+
+  const SVG_NS = "http://www.w3.org/2000/svg";
   const root = document.documentElement;
   const themeBtn = document.getElementById("theme-toggle");
   const themeIcon = document.getElementById("theme-icon");
@@ -207,6 +260,8 @@
   const mcpUrlEl = document.getElementById("mcp-url");
   const folioEl = document.getElementById("live-folio");
   const quoteEl = document.getElementById("live-quote");
+  const cosmosSvg = document.getElementById("cosmos-svg");
+  const cosmosInspector = document.getElementById("cosmos-inspector");
 
   const searchInput = document.getElementById("universal-search");
   const searchClear = document.getElementById("search-clear");
@@ -220,6 +275,7 @@
   let searchIndex = null;
   let misattributions = null;
   let activeScope = "all";
+  let selectedCosmosKey = "nibbana";
 
   const fmt = (n) => (Number.isFinite(n) ? n.toLocaleString("en-GB") : String(n));
   const dayNum = Math.floor(Date.now() / 86400000);
@@ -237,6 +293,139 @@
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
+  }
+
+  function cosmosNodeColor(kind) {
+    if (kind === "jataka") return "#c44437";
+    if (kind === "place") return "#67b99a";
+    return "#e2be5a";
+  }
+
+  function renderCosmosInspector() {
+    if (!cosmosInspector) return;
+    const node = COSMOS_NODES.find((n) => n.key === selectedCosmosKey) || COSMOS_NODES[0];
+    const si = currentLang === "si";
+    let title = node.label;
+    let subtitle = "";
+    let href = "https://dhamma-atlas-tipitaka.web.app/";
+
+    if (searchIndex) {
+      if (node.kind === "concept") {
+        const c = (searchIndex.concepts || []).find((x) => x.id === node.id);
+        if (c) {
+          title = `${si ? c.si : c.en} · ${c.pi}`;
+          subtitle = `${si ? c.en : c.si} · dhamma:concept/${c.id}`;
+          href = `https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${currentLang}`;
+        }
+      } else if (node.kind === "jataka") {
+        const j = (searchIndex.jatakas || []).find((x) => x.id === node.id);
+        if (j) {
+          title = `${si ? j.si : j.en} (${j.id.toUpperCase()})`;
+          subtitle = `${j.pi} · #${String(j.n).padStart(3, "0")} · dhamma:jataka/${j.id}`;
+          href = `https://dhamma-atlas-jataka.web.app/?story=${encodeURIComponent(j.id)}&lang=${currentLang}`;
+        }
+      } else if (node.kind === "place") {
+        const p = (searchIndex.places || []).find((x) => x.id === node.id);
+        if (p) {
+          title = `${si ? p.si : p.en} · ${p.pi}`;
+          subtitle = `${p.loc} · dhamma:place/${p.id}`;
+          href = `https://dhamma-atlas-historical.web.app/?place=${encodeURIComponent(p.id)}&lang=${currentLang}`;
+        }
+      }
+    }
+
+    cosmosInspector.innerHTML = `
+      <div>
+        <h3>${escapeHtml(title)}</h3>
+        <p>${escapeHtml(subtitle || "Click any glowing node above to inspect its verified record.")}</p>
+      </div>
+      <a class="btn btn-secondary" style="padding:0.44rem 0.95rem;font-size:0.78rem;white-space:nowrap;" href="${escapeHtml(href)}" target="_blank" rel="noopener">${si ? "විවෘත කරන්න ↗" : "Inspect ↗"}</a>
+    `;
+  }
+
+  function renderCosmos() {
+    if (!cosmosSvg) return;
+    cosmosSvg.innerHTML = "";
+    const byKey = new Map(COSMOS_NODES.map((n) => [n.key, n]));
+
+    // Subtle concentric sanctuary rings
+    for (const r of [64, 118, 166]) {
+      const ring = document.createElementNS(SVG_NS, "circle");
+      ring.setAttribute("class", "cosmos-ring");
+      ring.setAttribute("cx", "230");
+      ring.setAttribute("cy", "158");
+      ring.setAttribute("r", String(r));
+      cosmosSvg.appendChild(ring);
+    }
+
+    // Edges
+    for (const [aKey, bKey] of COSMOS_EDGES) {
+      const a = byKey.get(aKey);
+      const b = byKey.get(bKey);
+      if (!a || !b) continue;
+      const line = document.createElementNS(SVG_NS, "line");
+      const active = aKey === selectedCosmosKey || bKey === selectedCosmosKey;
+      line.setAttribute("class", active ? "cosmos-edge is-active" : "cosmos-edge");
+      line.setAttribute("x1", String(a.x));
+      line.setAttribute("y1", String(a.y));
+      line.setAttribute("x2", String(b.x));
+      line.setAttribute("y2", String(b.y));
+      cosmosSvg.appendChild(line);
+    }
+
+    // Interactive nodes
+    for (const n of COSMOS_NODES) {
+      const isSelected = n.key === selectedCosmosKey;
+      const g = document.createElementNS(SVG_NS, "g");
+      g.setAttribute("class", isSelected ? "cosmos-node is-selected" : "cosmos-node");
+      g.setAttribute("tabindex", "0");
+      g.setAttribute("role", "button");
+      g.setAttribute("aria-label", n.label);
+      g.setAttribute("aria-pressed", String(isSelected));
+
+      const color = cosmosNodeColor(n.kind);
+
+      const glow = document.createElementNS(SVG_NS, "circle");
+      glow.setAttribute("cx", String(n.x));
+      glow.setAttribute("cy", String(n.y));
+      glow.setAttribute("r", String(isSelected ? n.r + 9 : n.r + 4));
+      glow.setAttribute("fill", color);
+      glow.setAttribute("fill-opacity", isSelected ? "0.24" : "0.1");
+      g.appendChild(glow);
+
+      const core = document.createElementNS(SVG_NS, "circle");
+      core.setAttribute("class", "core");
+      core.setAttribute("cx", String(n.x));
+      core.setAttribute("cy", String(n.y));
+      core.setAttribute("r", String(isSelected ? n.r + 1.5 : n.r));
+      core.setAttribute("fill", color);
+      core.setAttribute("stroke", isSelected ? "#fff4dc" : "#140f0c");
+      core.setAttribute("stroke-width", isSelected ? "2" : "1.5");
+      g.appendChild(core);
+
+      const label = document.createElementNS(SVG_NS, "text");
+      label.setAttribute("x", String(n.x));
+      label.setAttribute("y", String(n.y + (n.y < 100 ? -13 : n.r + 16)));
+      label.setAttribute("text-anchor", "middle");
+      label.textContent = n.label;
+      g.appendChild(label);
+
+      const select = () => {
+        selectedCosmosKey = n.key;
+        renderCosmos();
+      };
+      g.addEventListener("click", select);
+      g.addEventListener("mouseenter", select);
+      g.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          select();
+        }
+      });
+      cosmosSvg.appendChild(g);
+    }
+
+    renderCosmosInspector();
   }
 
   function syncDynamicSearchCounts(counts) {
@@ -324,17 +513,17 @@
     folioEl.innerHTML = `
       <div class="folio-item">
         <p class="folio-label">${escapeHtml(dict.folioConcept)}</p>
-        <p class="folio-pali-big"><a href="https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${currentLang}" target="_blank" rel="noopener">${escapeHtml(c.pi)} · ${escapeHtml(si ? c.si : c.en)}</a></p>
-        <p class="folio-gloss">${escapeHtml(si ? c.en : c.si)} · <code>dhamma:concept/${escapeHtml(c.id)}</code> <a style="white-space:nowrap;margin-left:0.35rem;" href="https://dpdict.net/?q=${encodeURIComponent(dpdWord)}" target="_blank" rel="noopener">DPD ↗</a></p>
+        <p class="folio-title"><a href="https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${currentLang}" target="_blank" rel="noopener">${escapeHtml(si ? c.si : c.en)} · ${escapeHtml(c.pi)}</a></p>
+        <p class="folio-gloss">${escapeHtml(si ? c.en : c.si)} · <code>dhamma:concept/${escapeHtml(c.id)}</code> <a href="https://dpdict.net/?q=${encodeURIComponent(dpdWord)}" target="_blank" rel="noopener">DPD ↗</a></p>
       </div>
       <div class="folio-item">
         <p class="folio-label">${escapeHtml(dict.folioJataka)} · ${escapeHtml(j.id.toUpperCase())}</p>
-        <p class="folio-pali-big"><a href="https://dhamma-atlas-jataka.web.app/?story=${encodeURIComponent(j.id)}&lang=${currentLang}" target="_blank" rel="noopener">${escapeHtml(si ? j.si : j.en)}</a></p>
+        <p class="folio-title"><a href="https://dhamma-atlas-jataka.web.app/?story=${encodeURIComponent(j.id)}&lang=${currentLang}" target="_blank" rel="noopener">${escapeHtml(si ? j.si : j.en)}</a></p>
         <p class="folio-gloss">${escapeHtml(j.pi)} · #${String(j.n).padStart(3, "0")} · <code>dhamma:jataka/${escapeHtml(j.id)}</code></p>
       </div>
       <div class="folio-item">
         <p class="folio-label">${escapeHtml(dict.folioPlace)}</p>
-        <p class="folio-pali-big"><a href="https://dhamma-atlas-historical.web.app/?place=${encodeURIComponent(p.id)}&lang=${currentLang}" target="_blank" rel="noopener">${escapeHtml(si ? p.si : p.en)}</a></p>
+        <p class="folio-title"><a href="https://dhamma-atlas-historical.web.app/?place=${encodeURIComponent(p.id)}&lang=${currentLang}" target="_blank" rel="noopener">${escapeHtml(si ? p.si : p.en)}</a></p>
         <p class="folio-gloss">${escapeHtml(p.pi)} · ${escapeHtml(p.loc)} · <code>${escapeHtml(p.as.replace(/_/g, " "))}</code></p>
       </div>
     `;
@@ -349,9 +538,11 @@
     const originText = si ? entry.actual_origin_si : entry.actual_origin_en;
     const qUrl = `./verify/?q=${encodeURIComponent(entry.quote)}${si ? "&lang=si" : ""}`;
     quoteEl.innerHTML = `
-      <blockquote>“${escapeHtml(entry.quote)}”</blockquote>
-      <p class="quote-verdict-line"><strong>${escapeHtml(verdictPrefix)}</strong> ${escapeHtml(originText)}</p>
-      <a href="${qUrl}">${escapeHtml(dict.verifyInspect)}</a>
+      <div class="quote-spotlight">
+        <blockquote>“${escapeHtml(entry.quote)}”</blockquote>
+        <p><strong style="color:var(--gold-bright);">${escapeHtml(verdictPrefix)}</strong> ${escapeHtml(originText)}</p>
+        <a style="font-size:0.82rem;font-weight:600;color:var(--gold-bright);text-decoration:none;" href="${qUrl}">${escapeHtml(dict.verifyInspect)}</a>
+      </div>
     `;
   }
 
@@ -420,20 +611,21 @@
         let score = q ? 0 : scope === "verified" ? 40 : 0;
         if (q) {
           if (numQ !== null && j.n === numQ) score = 100;
-          if (j.id && j.id.toLowerCase() === qLower) score = 100;
-          const fields = [j.id || "", j.en, j.si, j.pi, ...(j.th || [])];
-          for (const f of fields) {
-            if (!f) continue;
-            const fl = String(f).normalize("NFC").toLowerCase();
-            const ff = fold(f);
-            if (fl === qLower || ff === qFold) score = Math.max(score, 95);
-            else if (fl.startsWith(qLower) || ff.startsWith(qFold)) score = Math.max(score, 60);
-            else if (fl.includes(qLower) || ff.includes(qFold)) score = Math.max(score, 30);
+          else if (j.id && j.id.toLowerCase() === qFold) score = 100;
+          else {
+            const fields = [j.id || "", j.en, j.si, j.pi];
+            for (const f of fields) {
+              if (!f) continue;
+              const fl = String(f).normalize("NFC").toLowerCase();
+              const ff = fold(f);
+              if (fl === qLower || ff === qFold) score = Math.max(score, 95);
+              else if (fl.startsWith(qLower) || ff.startsWith(qFold)) score = Math.max(score, 60);
+              else if (fl.includes(qLower) || ff.includes(qFold)) score = Math.max(score, 30);
+            }
           }
+          if (score > 0 && j.id) score += 8;
         }
-        if (score > 0) {
-          hits.push({ kind: j.id ? "jataka_verified" : "jataka_queued", score: score + (j.id ? 5 : 0), item: j });
-        }
+        if (score > 0) hits.push({ kind: "jataka", score, item: j });
       }
     }
 
@@ -441,9 +633,8 @@
       for (const p of index.places || []) {
         let score = q ? 0 : scope === "places" ? 40 : 0;
         if (q) {
-          const fields = [p.id, p.en, p.si, p.pi, p.pl, p.loc, p.r];
+          const fields = [p.id, p.en, p.si, p.pi, p.pl, p.loc];
           for (const f of fields) {
-            if (!f) continue;
             const fl = String(f).normalize("NFC").toLowerCase();
             const ff = fold(f);
             if (fl === qLower || ff === qFold) score = Math.max(score, 100);
@@ -451,7 +642,7 @@
             else if (fl.includes(qLower) || ff.includes(qFold)) score = Math.max(score, 35);
           }
         }
-        if (score > 0) hits.push({ kind: "place", score: score + 2, item: p });
+        if (score > 0) hits.push({ kind: "place", score, item: p });
       }
     }
 
@@ -459,10 +650,10 @@
     return hits;
   }
 
-  function runSearch() {
-    if (!searchInput || !searchIndex) return;
+  function renderSearch() {
+    if (!searchInput || !searchResults || !searchStatus) return;
     const q = searchInput.value.trim();
-    searchClear.hidden = !q;
+    if (searchClear) searchClear.hidden = !q;
 
     if (!q && activeScope !== "verified" && activeScope !== "places") {
       searchResults.hidden = true;
@@ -471,9 +662,14 @@
       return;
     }
 
-    const hits = rankUniversal(searchIndex, q, activeScope);
+    if (!searchIndex) {
+      searchStatus.textContent = I18N[currentLang].searchLoading;
+      return;
+    }
+
     const dict = I18N[currentLang];
     const si = currentLang === "si";
+    const hits = rankUniversal(searchIndex, q, activeScope);
 
     if (!hits.length) {
       searchResults.hidden = true;
@@ -482,81 +678,64 @@
       return;
     }
 
-    const shown = hits.slice(0, 12);
+    const shown = hits.slice(0, 18);
     searchStatus.textContent = si
-      ? `ගැළපීම් ${hits.length}න් ${shown.length}ක් පෙන්වයි`
-      : `Showing ${shown.length} of ${hits.length} matches`;
+      ? `ගැළපීම් ${fmt(hits.length)}ක් හමු විය (මුල් ${shown.length} පෙන්වයි)`
+      : `${fmt(hits.length)} matching record${hits.length === 1 ? "" : "s"} (showing top ${shown.length})`;
 
     searchResults.innerHTML = shown
       .map((h) => {
         if (h.kind === "sutta_ref") {
           const s = h.item;
-          const scUrl = `https://suttacentral.net/${encodeURIComponent(s.scSlug)}`;
-          return `<div class="result-row">
+          const href = `https://suttacentral.net/${encodeURIComponent(s.scSlug)}`;
+          return `<a class="result-item" href="${href}" target="_blank" rel="noopener">
             <div>
-              <a class="result-main" href="${scUrl}" target="_blank" rel="noopener">
-                <span class="result-title">${escapeHtml(si ? s.labelSi : s.labelEn)}</span>
-              </a>
-              <div class="result-meta"><code>dhamma:tipitaka/${escapeHtml(s.uid)}</code> · SuttaCentral · <a href="https://tipitaka.lk/" target="_blank" rel="noopener">Tipitaka.lk ↗</a></div>
+              <p class="result-title">${escapeHtml(si ? s.labelSi : s.labelEn)} · <code>${escapeHtml(s.uid.toUpperCase())}</code></p>
+              <p class="result-meta">${si ? "SuttaCentral මුල් පාලි සූත්‍රය වෙත යන්න" : "Open canonical Pāli discourse directly on SuttaCentral"} · dhamma:tipitaka/${escapeHtml(s.uid)}</p>
             </div>
-            <div class="result-kind">${escapeHtml(dict.badgeSuttaRef)}</div>
-          </div>`;
+            <span class="result-badge badge-sutta">${escapeHtml(dict.badgeSuttaRef)}</span>
+          </a>`;
         }
         if (h.kind === "concept") {
           const c = h.item;
           const href = `https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${currentLang}`;
-          const dpdWord = (c.al && c.al[0]) || c.id.replace(/_/g, " ");
-          const dpdUrl = `https://dpdict.net/?q=${encodeURIComponent(dpdWord)}`;
-          return `<div class="result-row">
+          return `<a class="result-item" href="${href}" target="_blank" rel="noopener">
             <div>
-              <a class="result-main" href="${href}" target="_blank" rel="noopener">
-                <span class="result-title">${escapeHtml(si ? c.si : c.en)}</span>
-                <span class="result-sub">${escapeHtml(c.pi)} · ${escapeHtml(si ? c.en : c.si)}</span>
-              </a>
-              <div class="result-meta"><code>dhamma:concept/${escapeHtml(c.id)}</code></div>
+              <p class="result-title">${escapeHtml(si ? c.si : c.en)} · ${escapeHtml(c.pi)}</p>
+              <p class="result-meta">${escapeHtml(si ? c.en : c.si)} · dhamma:concept/${escapeHtml(c.id)}</p>
             </div>
-            <div class="result-kind">${escapeHtml(dict.badgeTipitaka)}<a href="${dpdUrl}" target="_blank" rel="noopener">DPD ↗</a></div>
-          </div>`;
+            <span class="result-badge">${escapeHtml(dict.badgeTipitaka)}</span>
+          </a>`;
         }
-        if (h.kind === "place") {
-          const p = h.item;
-          const href = `https://dhamma-atlas-historical.web.app/?place=${encodeURIComponent(p.id)}&lang=${currentLang}`;
-          return `<div class="result-row">
+        if (h.kind === "jataka") {
+          const j = h.item;
+          const verified = Boolean(j.id);
+          const href = verified
+            ? `https://dhamma-atlas-jataka.web.app/?story=${encodeURIComponent(j.id)}&lang=${currentLang}`
+            : `https://dhamma-atlas-jataka.web.app/#library`;
+          const title = si ? j.si || j.en : j.en || j.si;
+          const sub = verified
+            ? `#${String(j.n).padStart(3, "0")} · ${j.id.toUpperCase()} · ${j.pi}`
+            : `#${String(j.n).padStart(3, "0")} · ${j.si || j.en}`;
+          return `<a class="result-item" href="${href}" target="_blank" rel="noopener">
             <div>
-              <a class="result-main" href="${href}" target="_blank" rel="noopener">
-                <span class="result-title">${escapeHtml(si ? p.si : p.en)}</span>
-                <span class="result-sub">${escapeHtml(p.pi)}</span>
-              </a>
-              <div class="result-meta">${escapeHtml(p.loc)} · ${escapeHtml(p.as.replace(/_/g, " "))}</div>
+              <p class="result-title">${escapeHtml(title)}</p>
+              <p class="result-meta">${escapeHtml(sub)}</p>
             </div>
-            <div class="result-kind">${escapeHtml(dict.badgeHistorical)}</div>
-          </div>`;
+            <span class="result-badge badge-jataka">${escapeHtml(
+              verified ? dict.badgeJatakaVerified : dict.badgeJatakaQueued
+            )}</span>
+          </a>`;
         }
-        const j = h.item;
-        const numLabel = "#" + String(j.n).padStart(3, "0");
-        if (h.kind === "jataka_verified") {
-          const href = `https://dhamma-atlas-jataka.web.app/?story=${encodeURIComponent(j.id)}&lang=${currentLang}`;
-          return `<div class="result-row">
-            <div>
-              <a class="result-main" href="${href}" target="_blank" rel="noopener">
-                <span class="result-title">${escapeHtml(si ? j.si : j.en)}</span>
-                <span class="result-sub">${escapeHtml(j.pi)}</span>
-              </a>
-              <div class="result-meta">${escapeHtml(j.id.toUpperCase())} · ${escapeHtml(numLabel)}</div>
-            </div>
-            <div class="result-kind">${escapeHtml(dict.badgeJatakaVerified)}</div>
-          </div>`;
-        }
-        return `<div class="result-row">
+        const p = h.item;
+        const href = `https://dhamma-atlas-historical.web.app/?place=${encodeURIComponent(p.id)}&lang=${currentLang}`;
+        return `<a class="result-item" href="${href}" target="_blank" rel="noopener">
           <div>
-            <a class="result-main" href="https://dhamma-atlas-jataka.web.app/#library" target="_blank" rel="noopener">
-              <span class="result-title">${escapeHtml(si && j.si ? j.si : j.en || j.si)}</span>
-              ${j.si && !si ? `<span class="result-sub">${escapeHtml(j.si)}</span>` : ""}
-            </a>
-            <div class="result-meta">${si ? "සිංහල නාමාවලිය " : "Sinhala Catalogue "}${escapeHtml(numLabel)}</div>
+            <p class="result-title">${escapeHtml(si ? p.si : p.en)} · ${escapeHtml(p.pi)}</p>
+            <p class="result-meta">${escapeHtml(p.loc)} · ${escapeHtml(p.as.replace(/_/g, " "))} · dhamma:place/${escapeHtml(p.id)}</p>
           </div>
-          <div class="result-kind">${escapeHtml(dict.badgeJatakaQueued)}</div>
-        </div>`;
+          <span class="result-badge badge-historical">${escapeHtml(dict.badgeHistorical)}</span>
+        </a>`;
       })
       .join("");
     searchResults.hidden = false;
@@ -565,15 +744,19 @@
   function applyTheme(theme) {
     currentTheme = theme === "light" ? "light" : "dark";
     root.setAttribute("data-theme", currentTheme);
-    themeBtn.setAttribute("aria-pressed", String(currentTheme === "light"));
-    themeIcon.textContent = currentTheme === "light" ? "☾" : "☀";
-    const span = themeBtn.querySelector("[data-i18n]");
-    if (span) {
-      const k = currentTheme === "light" ? "themeNight" : "themeDay";
-      span.setAttribute("data-i18n", k);
-      span.textContent = I18N[currentLang][k];
+    if (themeBtn) {
+      themeBtn.setAttribute("aria-pressed", String(currentTheme === "light"));
+      const span = themeBtn.querySelector("[data-i18n]");
+      if (span) {
+        const key = currentTheme === "light" ? "themeNight" : "themeDay";
+        span.setAttribute("data-i18n", key);
+        span.textContent = I18N[currentLang][key];
+      }
     }
-    try { localStorage.setItem("dhammaatlas_theme", currentTheme); } catch (_) {}
+    if (themeIcon) themeIcon.textContent = currentTheme === "light" ? "☾" : "☀";
+    try {
+      localStorage.setItem("dhammaatlas_theme", currentTheme);
+    } catch (_) {}
   }
 
   function applyLang(lang) {
@@ -581,19 +764,108 @@
     root.setAttribute("lang", currentLang);
     const dict = I18N[currentLang];
     document.querySelectorAll("[data-i18n]").forEach((el) => {
-      const k = el.getAttribute("data-i18n");
-      if (dict[k]) el.textContent = dict[k];
+      const key = el.getAttribute("data-i18n");
+      if (dict[key]) el.textContent = dict[key];
     });
     if (searchInput) searchInput.placeholder = dict.searchPlaceholder;
-    langButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === currentLang)));
+    langButtons.forEach((btn) => {
+      if (btn) btn.setAttribute("aria-pressed", String(btn.dataset.lang === currentLang));
+    });
     applyTheme(currentTheme);
+    renderCosmos();
     renderLiveFolio();
     renderLiveQuote();
-    if (searchInput && (searchInput.value.trim() || activeScope === "verified" || activeScope === "places")) {
-      runSearch();
-    }
-    try { localStorage.setItem("dhammaatlas_lang", currentLang); } catch (_) {}
+    renderSearch();
+    try {
+      localStorage.setItem("dhammaatlas_lang", currentLang);
+    } catch (_) {}
   }
+
+  async function loadPortalData() {
+    try {
+      const [statsRes, idxRes, misRes] = await Promise.all([
+        fetch("./stats.json", { cache: "no-cache" }),
+        fetch("./search-index.json", { cache: "no-cache" }),
+        fetch("./verify/misattributions.json", { cache: "no-cache" }),
+      ]);
+      if (statsRes.ok) applyStats(await statsRes.json());
+      if (idxRes.ok) {
+        searchIndex = await idxRes.json();
+        syncDynamicSearchCounts(searchIndex.counts);
+      }
+      if (misRes.ok) misattributions = await misRes.json();
+      renderCosmos();
+      renderLiveFolio();
+      renderLiveQuote();
+      renderSearch();
+    } catch (_) {
+      if (searchStatus && searchInput?.value.trim()) {
+        searchStatus.textContent = I18N[currentLang].searchError;
+      }
+    }
+  }
+
+  langButtons.forEach((btn) => {
+    if (btn) btn.addEventListener("click", () => applyLang(btn.dataset.lang));
+  });
+
+  if (themeBtn) {
+    themeBtn.addEventListener("click", () => {
+      applyTheme(currentTheme === "light" ? "dark" : "light");
+    });
+  }
+
+  if (copyBtn && mcpUrlEl && navigator.clipboard) {
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(mcpUrlEl.textContent.trim());
+        copyBtn.textContent = I18N[currentLang].copiedBtn;
+        setTimeout(() => {
+          copyBtn.textContent = I18N[currentLang].copyBtn;
+        }, 1600);
+      } catch (_) {}
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", renderSearch);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "/" && document.activeElement !== searchInput && !/INPUT|TEXTAREA/.test(document.activeElement?.tagName || "")) {
+        e.preventDefault();
+        searchInput.focus();
+      } else if (e.key === "Escape" && document.activeElement === searchInput) {
+        searchInput.value = "";
+        renderSearch();
+        searchInput.blur();
+      }
+    });
+  }
+
+  if (searchClear) {
+    searchClear.addEventListener("click", () => {
+      searchInput.value = "";
+      renderSearch();
+      searchInput.focus();
+    });
+  }
+
+  scopeButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeScope = btn.dataset.scope;
+      scopeButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.scope === activeScope)));
+      renderSearch();
+    });
+  });
+
+  tryButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      searchInput.value = btn.dataset.try;
+      activeScope = "all";
+      scopeButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.scope === "all")));
+      renderSearch();
+      searchInput.focus();
+    });
+  });
 
   const params = new URLSearchParams(window.location.search);
   let savedLang = null;
@@ -604,83 +876,13 @@
   } catch (_) {}
 
   currentTheme = savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
-  applyLang(params.get("lang") === "si" || params.get("lang") === "en" ? params.get("lang") : savedLang || "en");
+  const initialLang = params.get("lang") === "si" || params.get("lang") === "en" ? params.get("lang") : savedLang || "en";
 
-  langButtons.forEach((b) => b.addEventListener("click", () => applyLang(b.dataset.lang)));
-  themeBtn.addEventListener("click", () => applyTheme(currentTheme === "dark" ? "light" : "dark"));
-
-  if (copyBtn && mcpUrlEl) {
-    copyBtn.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(mcpUrlEl.textContent.trim());
-        copyBtn.textContent = I18N[currentLang].copiedBtn;
-        setTimeout(() => { copyBtn.textContent = I18N[currentLang].copyBtn; }, 1600);
-      } catch (_) {}
-    });
-  }
-
-  if (searchInput) {
-    searchInput.addEventListener("input", runSearch);
-    searchInput.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") {
-        searchInput.value = "";
-        runSearch();
-      }
-    });
-    searchClear.addEventListener("click", () => {
-      searchInput.value = "";
-      searchInput.focus();
-      runSearch();
-    });
-    scopeButtons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        activeScope = btn.dataset.scope;
-        scopeButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.scope === activeScope)));
-        runSearch();
-      });
-    });
-    tryButtons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        searchInput.value = btn.dataset.try;
-        searchInput.focus();
-        runSearch();
-      });
-    });
-    document.addEventListener("keydown", (e) => {
-      const isSlash = e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey;
-      const isCmdK = (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k";
-      if (isSlash || isCmdK) {
-        const tag = document.activeElement?.tagName;
-        if (isCmdK || (tag !== "INPUT" && tag !== "TEXTAREA" && tag !== "SELECT")) {
-          e.preventDefault();
-          searchInput.focus();
-          searchInput.scrollIntoView({ behavior: "smooth", block: "center" });
-        }
-      }
-    });
-  }
-
-  Promise.all([
-    fetch("./stats.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
-    fetch("./search-index.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
-    fetch("./verify/misattributions.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
-  ]).then(([stats, idx, mis]) => {
-    if (stats) applyStats(stats);
-    if (idx) {
-      searchIndex = idx;
-      if (idx.counts) syncDynamicSearchCounts(idx.counts);
-      renderLiveFolio();
-      if (searchInput && searchInput.value.trim()) runSearch();
-    }
-    if (mis) {
-      misattributions = mis;
-      renderLiveQuote();
-    }
-  });
+  applyTheme(currentTheme);
+  applyLang(initialLang);
+  loadPortalData();
 
   if ("serviceWorker" in navigator) {
-    window.addEventListener("load", () => {
-      navigator.serviceWorker.register("./sw.js").catch(() => {});
-    });
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
   }
 })();
