@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "tipitaka": {
-    "release": "v153",
-    "canonical_books": 13,
-    "physical_shards": 104,
-    "exact_receipts": 16820,
-    "verified_edges": 31823,
-    "semantic_claims": 1310,
-    "cross_text_hubs": 205,
-    "canonical_concepts": 243,
-    "completed_at": "2026-12-29T10:37:58.610033+00:00"
+    "release": "verified",
+    "canonical_books": 14,
+    "physical_shards": 107,
+    "exact_receipts": 17355,
+    "verified_edges": 33508,
+    "semantic_claims": 1364,
+    "cross_text_hubs": 206,
+    "canonical_concepts": 255,
+    "completed_at": "2026-12-30T12:07:13.105259+00:00"
   },
   "jataka": {
     "release": "v76",
