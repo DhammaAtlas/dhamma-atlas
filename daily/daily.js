@@ -120,9 +120,9 @@
         desc: si
           ? `බුද්ධ ජයන්ති ත්‍රිපිටක ග්‍රන්ථ හරහා ${concept.si} සංකල්පයේ සත්‍යාපිත මූලාශ්‍ර යොමු සහ Tipitaka.lk ද්විභාෂා පාඨ පරීක්ෂා කරන්න.`
           : `Inspect verified cross-book attestations, semantic claims, and bilingual Tipitaka.lk receipts for ${concept.en} across indexed Buddha Jayanthi Tipiṭaka books.`,
-        url: `https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(concept.id)}&lang=${currentLang}`,
+        url: `https://tipitaka.lankaatlas.org/?node=${encodeURIComponent(concept.id)}&lang=${currentLang}`,
         cta: dict.ctaTipitaka,
-        cite: `DhammaAtlas, "${concept.en} (${concept.pi})", Tipiṭaka Cosmos, URN: dhamma:concept/${concept.id}, https://dhamma-atlas-tipitaka.web.app/?node=${concept.id}`,
+        cite: `DhammaAtlas, "${concept.en} (${concept.pi})", Tipiṭaka Cosmos, URN: dhamma:concept/${concept.id}, https://tipitaka.lankaatlas.org/?node=${concept.id}`,
       },
       {
         kicker: `${dict.kJataka} (${jataka.id.toUpperCase()})`,
@@ -132,9 +132,9 @@
         desc: si
           ? `සිංහල නාමාවලි අංකය #${String(jataka.n).padStart(3, "0")}. පාලි ගාථා, අටුවා මූලාශ්‍ර සහ නූතන කියවීම් සාරාංශ වෙන් වෙන්ව බලන්න.`
           : `Sinhala Catalogue #${String(jataka.n).padStart(3, "0")}. Open the Puskola reader to inspect separated canonical Pāli stanzas, 1895 English commentary pins, and editorial artwork.`,
-        url: `https://dhamma-atlas-jataka.web.app/?story=${encodeURIComponent(jataka.id)}&lang=${currentLang}`,
+        url: `https://jataka.lankaatlas.org/?story=${encodeURIComponent(jataka.id)}&lang=${currentLang}`,
         cta: dict.ctaJataka,
-        cite: `DhammaAtlas, "${jataka.en} (${jataka.pi})", Jātaka Cosmos, URN: dhamma:jataka/${jataka.id}, https://dhamma-atlas-jataka.web.app/?story=${jataka.id}`,
+        cite: `DhammaAtlas, "${jataka.en} (${jataka.pi})", Jātaka Cosmos, URN: dhamma:jataka/${jataka.id}, https://jataka.lankaatlas.org/?story=${jataka.id}`,
       },
       {
         kicker: dict.kPlace,

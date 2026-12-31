@@ -2,7 +2,7 @@
 
 **Unified public landing portal for the DhammaAtlas ecosystem of citation-first Buddhist knowledge explorers.**
 
-- **Live Portal (Firebase Hosting):** https://dhamma-atlas-nibbana.web.app/
+- **Live Portal (Firebase Hosting):** https://dhamma.lankaatlas.org/
 - **Live Portal (GitHub Pages):** https://dhammaatlas.github.io/dhamma-atlas/
 - **GitHub Organization:** https://github.com/DhammaAtlas
 
@@ -17,8 +17,8 @@
 
 ## Public Explorers Linked
 
-- **[Tipiṭaka Cosmos](https://dhamma-atlas-tipitaka.web.app/)** ([`tipitaka-knowledge-graph`](https://github.com/DhammaAtlas/tipitaka-knowledge-graph)) — Buddha Jayanthi Tipiṭaka 3D/2D knowledge graph, bilingual receipts, and read-only MCP server.
-- **[Jātaka Cosmos](https://dhamma-atlas-jataka.web.app/)** ([`jataka-knowledge-graph`](https://github.com/DhammaAtlas/jataka-knowledge-graph)) — Sinhala-first 550-title Jātaka catalogue, Puskola manuscript reader, and Saṃsāra Thread explorer.
+- **[Tipiṭaka Cosmos](https://tipitaka.lankaatlas.org/)** ([`tipitaka-knowledge-graph`](https://github.com/DhammaAtlas/tipitaka-knowledge-graph)) — Buddha Jayanthi Tipiṭaka 3D/2D knowledge graph, bilingual receipts, and read-only MCP server.
+- **[Jātaka Cosmos](https://jataka.lankaatlas.org/)** ([`jataka-knowledge-graph`](https://github.com/DhammaAtlas/jataka-knowledge-graph)) — Sinhala-first 550-title Jātaka catalogue, Puskola manuscript reader, and Saṃsāra Thread explorer.
 - **[Tipiṭaka Release Assets](https://github.com/DhammaAtlas/tipitaka-release-assets)** — Versioned, quote-free, SHA-256-verified public graph datasets.
 
 ## Preview & sync locally

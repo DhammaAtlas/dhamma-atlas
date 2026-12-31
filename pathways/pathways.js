@@ -104,7 +104,7 @@
             const c = cMap.get(id);
             if (!c) return "";
             const label = si ? `${c.si} (${c.pi})` : `${c.en} (${c.pi})`;
-            const href = `https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(id)}&lang=${currentLang}`;
+            const href = `https://tipitaka.lankaatlas.org/?node=${encodeURIComponent(id)}&lang=${currentLang}`;
             return `<a class="path-pill" href="${href}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;
           })
           .join("");
@@ -114,7 +114,7 @@
             const j = jMap.get(id);
             if (!j) return "";
             const label = si ? `${j.si} (${id.toUpperCase()})` : `${j.en} (${id.toUpperCase()})`;
-            const href = `https://dhamma-atlas-jataka.web.app/?story=${encodeURIComponent(id)}&lang=${currentLang}`;
+            const href = `https://jataka.lankaatlas.org/?story=${encodeURIComponent(id)}&lang=${currentLang}`;
             return `<a class="path-pill" href="${href}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;
           })
           .join("");

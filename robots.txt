@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dhamma-atlas-nibbana.web.app/sitemap.xml
+Sitemap: https://dhamma.lankaatlas.org/sitemap.xml

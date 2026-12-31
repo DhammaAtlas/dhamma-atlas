@@ -136,7 +136,7 @@
           urn: `dhamma:concept/${c.id}`,
           title: `${c.en} (${c.pi} / ${c.si})`,
           container: "DhammaAtlas Tipiṭaka Cosmos",
-          url: `https://dhamma-atlas-tipitaka.web.app/?node=${c.id}`,
+          url: `https://tipitaka.lankaatlas.org/?node=${c.id}`,
           note: `URN: dhamma:concept/${c.id}`,
         };
       }
@@ -149,7 +149,7 @@
           urn: `dhamma:jataka/${j.id}`,
           title: `${j.en} (${j.pi} / ${j.si})`,
           container: "DhammaAtlas Jātaka Cosmos",
-          url: `https://dhamma-atlas-jataka.web.app/?story=${j.id}`,
+          url: `https://jataka.lankaatlas.org/?story=${j.id}`,
           note: `URN: dhamma:jataka/${j.id}; Sinhala Catalogue #${String(j.n).padStart(3, "0")}`,
         };
       }

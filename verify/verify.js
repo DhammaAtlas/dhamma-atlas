@@ -375,8 +375,8 @@
           kind: "concept",
           urn: `dhamma:concept/${c.id}`,
           title: `${c.en} · ${c.si} (${c.pi})`,
-          url: `https://dhamma-atlas-tipitaka.web.app/?node=${c.id}&lang=${currentLang}`,
-          bibtex: `@misc{dhammaatlas_concept_${c.id},\n  title = {${c.en} (${c.pi})},\n  author = {{DhammaAtlas}},\n  howpublished = {Tipiṭaka Cosmos Knowledge Graph},\n  url = {https://dhamma-atlas-tipitaka.web.app/?node=${c.id}},\n  note = {URN: dhamma:concept/${c.id}}\n}`,
+          url: `https://tipitaka.lankaatlas.org/?node=${c.id}&lang=${currentLang}`,
+          bibtex: `@misc{dhammaatlas_concept_${c.id},\n  title = {${c.en} (${c.pi})},\n  author = {{DhammaAtlas}},\n  howpublished = {Tipiṭaka Cosmos Knowledge Graph},\n  url = {https://tipitaka.lankaatlas.org/?node=${c.id}},\n  note = {URN: dhamma:concept/${c.id}}\n}`,
         };
       }
     }
@@ -394,9 +394,9 @@
             ? `${j.en} · ${j.si} (${j.id.toUpperCase()} / #${String(j.n).padStart(3, "0")})`
             : `Sinhala Catalogue #${String(j.n).padStart(3, "0")} · ${j.en || j.si} (Queued metadata slot)`,
           url: verified
-            ? `https://dhamma-atlas-jataka.web.app/?story=${j.id}&lang=${currentLang}`
-            : "https://dhamma-atlas-jataka.web.app/#library",
-          bibtex: `@misc{dhammaatlas_jataka_${verified ? j.id : j.n},\n  title = {${j.en || j.si}},\n  author = {{DhammaAtlas}},\n  howpublished = {Jātaka Cosmos},\n  url = {${verified ? `https://dhamma-atlas-jataka.web.app/?story=${j.id}` : "https://dhamma-atlas-jataka.web.app/#library"}}\n}`,
+            ? `https://jataka.lankaatlas.org/?story=${j.id}&lang=${currentLang}`
+            : "https://jataka.lankaatlas.org/#library",
+          bibtex: `@misc{dhammaatlas_jataka_${verified ? j.id : j.n},\n  title = {${j.en || j.si}},\n  author = {{DhammaAtlas}},\n  howpublished = {Jātaka Cosmos},\n  url = {${verified ? `https://jataka.lankaatlas.org/?story=${j.id}` : "https://jataka.lankaatlas.org/#library"}}\n}`,
         };
       }
     }
@@ -488,7 +488,7 @@
             sConcepts
               .map(
                 (c) =>
-                  `<a href="https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${currentLang}" target="_blank" rel="noopener noreferrer">${esc(si ? c.si : c.en)} (${esc(c.pi)})</a>`
+                  `<a href="https://tipitaka.lankaatlas.org/?node=${encodeURIComponent(c.id)}&lang=${currentLang}" target="_blank" rel="noopener noreferrer">${esc(si ? c.si : c.en)} (${esc(c.pi)})</a>`
               )
               .join(" · ")
           );
@@ -603,7 +603,7 @@
             ${concepts
               .map((c) => {
                 const dpdWord = (c.al && c.al[0]) || c.id.replace(/_/g, " ");
-                return `<span class="concept-pill"><a href="https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${currentLang}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;"><strong>${esc(si ? c.si : c.en)}</strong> <span>${esc(c.pi)} · ${esc(si ? c.en : c.si)}</span></a> · <a href="https://dpdict.net/?q=${encodeURIComponent(dpdWord)}" target="_blank" rel="noopener noreferrer" style="font-size:0.78rem;">DPD ↗</a></span>`;
+                return `<span class="concept-pill"><a href="https://tipitaka.lankaatlas.org/?node=${encodeURIComponent(c.id)}&lang=${currentLang}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;"><strong>${esc(si ? c.si : c.en)}</strong> <span>${esc(c.pi)} · ${esc(si ? c.en : c.si)}</span></a> · <a href="https://dpdict.net/?q=${encodeURIComponent(dpdWord)}" target="_blank" rel="noopener noreferrer" style="font-size:0.78rem;">DPD ↗</a></span>`;
               })
               .join("")}
           </div>
@@ -620,7 +620,7 @@
           <span class="verdict-tag tag-paraphrase">${esc(dict.tagNoMatch)}</span>
           <h2>${esc(dict.noMatchHeading)}</h2>
           <p>${esc(noMatchDetail)}</p>
-          <p>${esc(dict.noMatchTry)} <a href="https://dhamma-atlas-tipitaka.web.app/" target="_blank" rel="noopener noreferrer">Tipiṭaka Cosmos ↗</a> · <a href="https://tipitaka.lk/" target="_blank" rel="noopener noreferrer">Tipitaka.lk ↗</a> · <a href="https://suttacentral.net/" target="_blank" rel="noopener noreferrer">SuttaCentral ↗</a></p>
+          <p>${esc(dict.noMatchTry)} <a href="https://tipitaka.lankaatlas.org/" target="_blank" rel="noopener noreferrer">Tipiṭaka Cosmos ↗</a> · <a href="https://tipitaka.lk/" target="_blank" rel="noopener noreferrer">Tipitaka.lk ↗</a> · <a href="https://suttacentral.net/" target="_blank" rel="noopener noreferrer">SuttaCentral ↗</a></p>
         </article>
       `);
     }

@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://dhamma-atlas-nibbana.web.app/</loc>
+    <loc>https://dhamma.lankaatlas.org/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://dhamma-atlas-nibbana.web.app/pathways/</loc>
+    <loc>https://dhamma.lankaatlas.org/pathways/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://dhamma-atlas-nibbana.web.app/verify/</loc>
+    <loc>https://dhamma.lankaatlas.org/verify/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://dhamma-atlas-nibbana.web.app/daily/</loc>
+    <loc>https://dhamma.lankaatlas.org/daily/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dhamma-atlas-nibbana.web.app/developers/</loc>
+    <loc>https://dhamma.lankaatlas.org/developers/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dhamma-atlas-nibbana.web.app/llms.txt</loc>
+    <loc>https://dhamma.lankaatlas.org/llms.txt</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

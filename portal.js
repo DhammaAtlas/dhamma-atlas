@@ -319,7 +319,7 @@
     const si = currentLang === "si";
     let title = node.label;
     let subtitle = "";
-    let href = "https://dhamma-atlas-tipitaka.web.app/";
+    let href = "https://tipitaka.lankaatlas.org/";
 
     if (searchIndex) {
       if (node.kind === "concept") {
@@ -327,14 +327,14 @@
         if (c) {
           title = `${si ? c.si : c.en} · ${c.pi}`;
           subtitle = `${si ? c.en : c.si} · dhamma:concept/${c.id}`;
-          href = `https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${currentLang}`;
+          href = `https://tipitaka.lankaatlas.org/?node=${encodeURIComponent(c.id)}&lang=${currentLang}`;
         }
       } else if (node.kind === "jataka") {
         const j = (searchIndex.jatakas || []).find((x) => x.id === node.id);
         if (j) {
           title = `${si ? j.si : j.en} (${j.id.toUpperCase()})`;
           subtitle = `${j.pi} · #${String(j.n).padStart(3, "0")} · dhamma:jataka/${j.id}`;
-          href = `https://dhamma-atlas-jataka.web.app/?story=${encodeURIComponent(j.id)}&lang=${currentLang}`;
+          href = `https://jataka.lankaatlas.org/?story=${encodeURIComponent(j.id)}&lang=${currentLang}`;
         }
       } else if (node.kind === "place") {
         const p = (searchIndex.places || []).find((x) => x.id === node.id);
@@ -525,12 +525,12 @@
     folioEl.innerHTML = `
       <div class="folio-item">
         <p class="folio-label">${escapeHtml(dict.folioConcept)}</p>
-        <p class="folio-title"><a href="https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${currentLang}" target="_blank" rel="noopener">${escapeHtml(si ? c.si : c.en)} · ${escapeHtml(c.pi)}</a></p>
+        <p class="folio-title"><a href="https://tipitaka.lankaatlas.org/?node=${encodeURIComponent(c.id)}&lang=${currentLang}" target="_blank" rel="noopener">${escapeHtml(si ? c.si : c.en)} · ${escapeHtml(c.pi)}</a></p>
         <p class="folio-gloss">${escapeHtml(si ? c.en : c.si)} · <code>dhamma:concept/${escapeHtml(c.id)}</code> <a href="https://dpdict.net/?q=${encodeURIComponent(dpdWord)}" target="_blank" rel="noopener">DPD ↗</a></p>
       </div>
       <div class="folio-item">
         <p class="folio-label">${escapeHtml(dict.folioJataka)} · ${escapeHtml(j.id.toUpperCase())}</p>
-        <p class="folio-title"><a href="https://dhamma-atlas-jataka.web.app/?story=${encodeURIComponent(j.id)}&lang=${currentLang}" target="_blank" rel="noopener">${escapeHtml(si ? j.si : j.en)}</a></p>
+        <p class="folio-title"><a href="https://jataka.lankaatlas.org/?story=${encodeURIComponent(j.id)}&lang=${currentLang}" target="_blank" rel="noopener">${escapeHtml(si ? j.si : j.en)}</a></p>
         <p class="folio-gloss">${escapeHtml(j.pi)} · #${String(j.n).padStart(3, "0")} · <code>dhamma:jataka/${escapeHtml(j.id)}</code></p>
       </div>
       <div class="folio-item">
@@ -710,7 +710,7 @@
         }
         if (h.kind === "concept") {
           const c = h.item;
-          const href = `https://dhamma-atlas-tipitaka.web.app/?node=${encodeURIComponent(c.id)}&lang=${currentLang}`;
+          const href = `https://tipitaka.lankaatlas.org/?node=${encodeURIComponent(c.id)}&lang=${currentLang}`;
           return `<a class="result-item" href="${href}" target="_blank" rel="noopener">
             <div>
               <p class="result-title">${escapeHtml(si ? c.si : c.en)} · ${escapeHtml(c.pi)}</p>
@@ -723,8 +723,8 @@
           const j = h.item;
           const verified = Boolean(j.id);
           const href = verified
-            ? `https://dhamma-atlas-jataka.web.app/?story=${encodeURIComponent(j.id)}&lang=${currentLang}`
-            : `https://dhamma-atlas-jataka.web.app/#library`;
+            ? `https://jataka.lankaatlas.org/?story=${encodeURIComponent(j.id)}&lang=${currentLang}`
+            : `https://jataka.lankaatlas.org/#library`;
           const title = si ? j.si || j.en : j.en || j.si;
           const sub = verified
             ? `#${String(j.n).padStart(3, "0")} · ${j.id.toUpperCase()} · ${j.pi}`
