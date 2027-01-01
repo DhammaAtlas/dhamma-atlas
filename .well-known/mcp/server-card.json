@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "org.lankaatlas/dhamma-research-mcp",
+  "description": "Search Buddhist concepts, Jātaka stories, historical sites and a quote attribution ledger.",
+  "version": "0.5.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.lankaatlas.org/dhamma/mcp",
+      "supportedProtocolVersions": [
+        "2024-11-05"
+      ]
+    }
+  ],
+  "websiteUrl": "https://dhamma.lankaatlas.org/"
+}

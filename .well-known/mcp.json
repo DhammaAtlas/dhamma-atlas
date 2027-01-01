@@ -1,10 +1,31 @@
 {
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "version": "0.5.0",
   "schema_version": "1.0",
+  "protocolVersion": "2024-11-05",
+  "protocol_versions": [
+    "2024-11-05"
+  ],
+  "name": "org.lankaatlas/dhamma-research-mcp",
+  "serverInfo": {
+    "name": "dhamma-research-mcp",
+    "title": "DhammaAtlas Research MCP",
+    "version": "0.5.0"
+  },
   "organization": "DhammaAtlas",
   "website": "https://dhamma.lankaatlas.org/",
-  "policy": "Read-only, evidence-grounded MCP endpoint for approved Category B (DhammaAtlas) canonical Buddhist datasets. Independent Category C research platforms are intentionally excluded.",
-  "protocol_versions": ["2025-03-26", "2024-11-05"],
+  "description": "Search Buddhist concepts, Jātaka stories, historical sites and a quote attribution ledger.",
+  "documentationUrl": "https://dhamma.lankaatlas.org/developers/",
+  "authDocumentationUrl": "https://lankaatlas.org/auth.md",
   "transport": "streamable-http",
+  "authentication": {
+    "required": false,
+    "type": "none",
+    "documentation": "https://lankaatlas.org/auth.md"
+  },
+  "capabilities": {
+    "tools": {}
+  },
   "endpoints": [
     {
       "id": "dhamma",
@@ -19,6 +40,16 @@
       "category": "A",
       "url": "https://mcp.lankaatlas.org/mcp",
       "description": "URN resolution, 11-class evidence taxonomy, Epistemic Envelope validation, and EDEL contradiction detection."
+    }
+  ],
+  "policy": "Read-only public Buddhist reference data. Keep later interpretations separate from canonical evidence.",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.lankaatlas.org/dhamma/mcp",
+      "supportedProtocolVersions": [
+        "2024-11-05"
+      ]
     }
   ]
 }
