@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { prefersMarkdown, handleRequest } from "../worker.mjs";
+import { createDhammaAtlasWebMcpTools, registerDhammaAtlasWebMcp } from "../webmcp.js";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -42,7 +43,8 @@ test("DhammaAtlas worker negotiates text/markdown and isolates HTML cache with V
   assert.equal(mdRes.status, 200);
   assert.equal(mdRes.headers.get("content-type"), "text/markdown; charset=utf-8");
   assert.match(mdRes.headers.get("vary") || "", /\bAccept\b/i);
-  assert.equal(mdRes.headers.get("link"), '<https://dhamma.lankaatlas.org/>; rel="canonical"');
+  assert.match(mdRes.headers.get("link") || "", /rel="canonical"/);
+  assert.match(mdRes.headers.get("link") || "", /rel="api-catalog"/);
   assert.equal(mdRes.headers.get("content-signal"), "search=yes, ai-input=yes, ai-train=no");
   const body = await mdRes.text();
   assert.match(body, /DhammaAtlas/);
@@ -52,4 +54,43 @@ test("DhammaAtlas worker negotiates text/markdown and isolates HTML cache with V
   assert.equal(htmlRes.status, 200);
   assert.match(htmlRes.headers.get("content-type") || "", /text\/html/);
   assert.match(htmlRes.headers.get("vary") || "", /\bAccept\b/i);
+  assert.match(htmlRes.headers.get("link") || "", /rel="api-catalog"/);
+});
+
+test("DhammaAtlas MCP Server Card and WebMCP pilot pass schema and safety checks", async () => {
+  const mcpCard = JSON.parse(readFileSync(join(root, ".well-known", "mcp.json"), "utf8"));
+  const serverCard = JSON.parse(readFileSync(join(root, ".well-known", "mcp", "server-card.json"), "utf8"));
+  assert.equal(mcpCard.name, "org.lankaatlas/dhamma-research-mcp");
+  assert.equal(mcpCard.serverInfo.name, "dhamma-research-mcp");
+  assert.equal(mcpCard.authentication.required, false);
+  assert.equal(serverCard.name, mcpCard.name);
+  assert.equal(serverCard.version, mcpCard.serverInfo.version);
+  assert.equal(serverCard.remotes[0].url, mcpCard.endpoints[0].url);
+  assert.ok(serverCard.description.length <= 100);
+  assert.ok(!/waha\x72aka|\.internal/i.test(JSON.stringify(mcpCard)));
+
+  assert.equal(registerDhammaAtlasWebMcp(null), false);
+  const registered = [];
+  assert.equal(registerDhammaAtlasWebMcp({ registerTool: (t) => registered.push(t) }), true);
+  assert.equal(registered.length, 2);
+  assert.ok(registered.every(t => t.naturalLanguageProperties.inputSchema === t.inputSchema));
+  assert.ok(registered.every((t) => t.readOnlyHint === true));
+
+  const tools = createDhammaAtlasWebMcpTools({
+    fetchImpl: async () => new Response(readFileSync(join(root, "search-index.json")), { status: 200 }),
+  });
+  const res = await tools[0].execute({ query: "nibbana", limit: 5 });
+  assert.ok(res.count > 0 && res.count <= 5);
+  await assert.rejects(() => tools[0].execute({ query: "x".repeat(101) }));
+  await assert.rejects(() => tools[0].execute({ query: "a", url: "https://example.com" }));
+});
+
+test("invalid weights fall back to HTML and existing headers survive negotiation", async () => {
+  assert.equal(prefersMarkdown("text/markdown;q=no"), false);
+  const response = await handleRequest(new Request("https://lankaatlas.org/"), {
+    ASSETS: { fetch: () => new Response("", { headers: { Link: "</style.css>; rel=preload", Vary: "Origin", "Cache-Control": "no-cache" } }) },
+  });
+  assert.match(response.headers.get("link"), /preload/);
+  assert.equal(response.headers.get("vary"), "Origin, Accept");
+  assert.equal(response.headers.get("cache-control"), "no-cache");
 });
