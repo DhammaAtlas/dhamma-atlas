@@ -57,6 +57,11 @@
       openTipitaka: "Open Cosmos ↗",
       openJataka: "Open Library ↗",
       openAtlas: "Explore Map ↗",
+      openPuredhamma: "Open Cosmos ↗",
+      puredhammaDesc:
+        "Interactive 3D/2D constellation and reader for 855 PureDhamma.net English interpretive essays across 24 topic clusters, 188 Pāli concepts, and 678 cited Tipiṭaka Suttas.",
+      mEssays: "essays",
+      mSuttas: "suttas",
       cloudflareWord: "Cloudflare",
       sourceWord: "Source",
       mirrorWord: "Mirror",
@@ -156,6 +161,11 @@
       openTipitaka: "විවෘත කරන්න ↗",
       openJataka: "පුස්තකාලය ↗",
       openAtlas: "සිතියම බලන්න ↗",
+      openPuredhamma: "විවෘත කරන්න ↗",
+      puredhammaDesc:
+        "PureDhamma.net ඉංග්‍රීසි ධර්ම ලිපි 855ක්, තේමා කාණ්ඩ 24ක්, පාලි සංකල්ප 188ක් සහ ත්‍රිපිටක සූත්‍ර 678ක් සම්බන්ධ කරන 3D/2D විශ්ව සිතියම සහ පාඨකය.",
+      mEssays: "ලිපි",
+      mSuttas: "සූත්‍ර",
       cloudflareWord: "Cloudflare",
       sourceWord: "මූලාශ්‍ර කේතය",
       mirrorWord: "විකල්ප සබැඳිය",
