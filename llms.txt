@@ -12,6 +12,7 @@
 - Tipiṭaka Cosmos (13 indexed BJT Khuddaka Nikāya books, 214 canonical concepts): https://tipitaka.lankaatlas.org/
 - Jātaka Cosmos (550-title Sinhala catalogue, 30 verified illustrated stories, 48 Saṃsāra Thread stops): https://jataka.lankaatlas.org/
 - Buddhist Historical Atlas (30 evidence-tiered South & Southeast Asian sites + 9-stop Councils & Tipiṭaka transmission overlay): https://history.lankaatlas.org/
+- PureDhamma Cosmos (855 PureDhamma.net English interpretive essays, modern exposition distinct from canonical Pāli Tipiṭaka): https://puredhamma.lankaatlas.org/
 - GitHub Pages Mirrors: https://dhammaatlas.github.io/dhamma-atlas/ · https://dhammaatlas.github.io/jataka-knowledge-graph/ · https://dhammaatlas.github.io/buddhist-historical-atlas/
 
 ## Public Machine-Readable Data & Endpoints
