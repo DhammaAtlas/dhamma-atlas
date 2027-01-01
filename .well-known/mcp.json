@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "organization": "DhammaAtlas",
+  "website": "https://dhamma.lankaatlas.org/",
+  "policy": "Read-only, evidence-grounded MCP endpoint for approved Category B (DhammaAtlas) canonical Buddhist datasets. Independent Category C research platforms are intentionally excluded.",
+  "protocol_versions": ["2025-03-26", "2024-11-05"],
+  "transport": "streamable-http",
+  "endpoints": [
+    {
+      "id": "dhamma",
+      "name": "DhammaAtlas Research MCP",
+      "category": "B",
+      "url": "https://mcp.lankaatlas.org/dhamma/mcp",
+      "description": "11 read-only tools spanning Dhamma Ontology, Tipiṭaka Cosmos, Jātaka Cosmos, Buddhist Historical Atlas, URN resolution, and quote verification."
+    },
+    {
+      "id": "core",
+      "name": "LankaAtlas Federated Core MCP",
+      "category": "A",
+      "url": "https://mcp.lankaatlas.org/mcp",
+      "description": "URN resolution, 11-class evidence taxonomy, Epistemic Envelope validation, and EDEL contradiction detection."
+    }
+  ]
+}
