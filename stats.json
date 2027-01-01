@@ -3,13 +3,13 @@
   "tipitaka": {
     "release": "verified",
     "canonical_books": 14,
-    "physical_shards": 112,
-    "exact_receipts": 17692,
-    "verified_edges": 35379,
-    "semantic_claims": 1462,
-    "cross_text_hubs": 258,
+    "physical_shards": 120,
+    "exact_receipts": 17973,
+    "verified_edges": 36360,
+    "semantic_claims": 1549,
+    "cross_text_hubs": 267,
     "canonical_concepts": 281,
-    "completed_at": "2026-12-31T12:04:52.594732+00:00"
+    "completed_at": "2026-12-31T16:38:29.335297+00:00"
   },
   "jataka": {
     "release": "v76",
